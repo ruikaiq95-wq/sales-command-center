@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f1f2e9">
+  <title>Sales Command Center</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar" aria-label="Brief library">
+    <a class="brand" href="/" aria-label="Sales Command Center home"><span class="brand-mark" aria-hidden="true"></span><span>Sales Command Center</span></a>
+    <button id="new" class="new-button" type="button"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3.25v9.5M3.25 8h9.5"/></svg>New brief</button>
+    <button id="library-toggle" type="button" aria-controls="library" aria-expanded="false">Saved briefs</button>
+    <div id="library">
+      <div class="library-heading"><h2>Saved briefs</h2><span id="count">0</span></div>
+      <label class="sr-only" for="search">Search saved accounts</label>
+      <input id="search" type="search" placeholder="Search accounts…">
+      <nav id="accounts" aria-label="Saved accounts"></nav>
+      <button id="import" class="sidebar-action" type="button">Import a brief</button>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar">Pre-call workspace <span>Independent research workspace</span></header>
+    <noscript>Enable JavaScript in your browser to open and research briefs.</noscript>
+    <div id="message" role="status" hidden></div>
+    <div id="research-progress" role="status" hidden><strong id="research-account">Preparing brief</strong><span id="research-stage">Starting research…</span><button type="button" id="cancel-job">Cancel</button><div id="job-decision" hidden></div></div>
+    <section id="welcome">
+      <h1>Prepare for a call</h1>
+      <p class="lead">Turn an interested prospect’s website into a conversation plan.</p>
+      <form id="create-form" class="panel intake">
+        <label for="website">Company website</label>
+        <div class="input-row"><input id="website" name="website" required maxlength="2000" placeholder="company.com" inputmode="url" autocomplete="url" spellcheck="false"><button id="generate" class="primary" type="submit">Research account</button></div>
+        <label for="inbound-context">Inbound context (optional)</label>
+        <input id="inbound-context" name="context" maxlength="400" placeholder="e.g. VP Marketing — asked about ChatGPT visibility">
+        <fieldset class="modes"><legend>Prepare on this computer</legend><label><input type="radio" name="mode" value="Local AI" checked> Local AI</label><label><input type="radio" name="mode" value="Rules"> Rules only</label></fieldset>
+        <p class="hint">Reads the company’s public pages locally using your installed Qwen model (or Rules fallback). Click Deep Audit inside any brief to run a multi-track Antigravity audit.</p>
+        <button id="model-check" type="button">Check local model</button><p id="model-state" role="status"></p>
+      </form>
+      <article class="example panel"><div><h2>Offline examples</h2><p>Explore sample reports locally with no external calls.</p></div><div class="example-actions"><button id="example">HubSpot</button><button data-example="lodge">Lodge retail</button><button data-example="hybrid">Hybrid equipment</button><button data-example="mismatch">Palletry identity review</button></div></article>
+      <details class="panel usage-panel"><summary>Workspace usage (Local &amp; Antigravity)</summary><button id="usage-refresh">Show run summary</button><button id="usage-export">Export run data</button><div id="usage-results"></div></details>
+    </section>
+    <section id="brief" hidden>
+      <div class="brief-heading"><div><p id="view-kicker" class="eyebrow"></p><h1 id="brief-name"></h1><div id="brief-meta"></div><p id="report-context" hidden></p></div>
+        <div class="actions"><button id="enterprise-audit" class="primary" type="button" title="Run a Deep Audit in Antigravity pre-loaded with this account's evidence">Deep Audit</button><button id="copy-hubspot" type="button" title="Copy a concise account summary and your notes for HubSpot">Copy for HubSpot</button><button id="print" type="button">Print / PDF</button><button id="export" type="button" title="Download the full brief, including saved notes">Export JSON</button><button id="delete-brief" class="ghost-danger" type="button" title="Delete this saved brief">Delete</button></div>
+      </div>
+      <p id="brief-banner"></p>
+      <div class="view-switch" role="group" aria-label="Brief view"><button id="view-summary" aria-pressed="true">Pre-call summary</button><button id="view-report" aria-pressed="false">AEO Opportunity Report</button><button id="view-full" aria-pressed="false">Evidence &amp; sources</button></div>
+      <div class="brief-layout">
+        <div>
+          <section id="summary" aria-label="Pre-call summary"></section>
+          <section id="report" aria-label="AEO Opportunity Report" hidden></section><section id="full" aria-label="Evidence & sources" hidden><div id="sections"></div><div id="full-prompts"></div>
+            <section class="panel"><h2>Source register</h2><div id="sources"></div></section>
+          </section>
+        </div>
+        <aside class="brief-aside">
+          <section class="panel notes"><label for="notes">Preparation notes</label>
+            <textarea id="notes" rows="6" maxlength="20000" placeholder="Capture what you want to ask or follow up on."></textarea>
+            <button id="save-notes" class="primary" type="button">Save notes</button><p id="notes-state" class="hint" role="status"></p>
+          </section>
+          <section class="panel"><h2>Refresh research</h2><p class="hint">Save a new local version. Earlier versions keep their notes.</p><label class="compact-label">Preparation method <select id="again-mode"><option>Local AI</option><option>Rules</option></select></label><button id="research" type="button">Research again</button><button id="recheck" type="button">Recheck website only</button></section>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

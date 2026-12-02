@@ -1,0 +1,2138 @@
+{
+  "release": "1.5.0",
+  "evaluatedAt": "2026-11-26T15:39:21.218Z",
+  "runtime": "v24.22.1",
+  "platform": "darwin",
+  "architecture": "arm64",
+  "input": {
+    "mode": "replay",
+    "file": "windows-1.4.0.json"
+  },
+  "modelStatus": {
+    "ready": true,
+    "model": "qwen3.5:9b",
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "weightBytes": 6550825550,
+    "architecture": "qwen35",
+    "quantization": "Q4_K_M",
+    "message": "Local model installed · qwen3.5:9b. The saved brief shows which preparation method succeeded."
+  },
+  "ollamaVersion": "0.40.18",
+  "modelOptions": {
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "num_predict": 1600
+  },
+  "think": false,
+  "generationTimeoutMs": 300000,
+  "accounts": [
+    {
+      "url": "https://www.aloyoga.com/",
+      "company": "Alo Yoga",
+      "identity": "supported",
+      "collectMs": null,
+      "pages": [
+        "https://www.aloyoga.com/",
+        "https://www.aloyoga.com/collections/tops",
+        "https://www.aloyoga.com/collections/womens-sweatshirts-hoodies",
+        "https://www.aloyoga.com/collections/womens-leggings",
+        "https://www.aloyoga.com/collections/womens-jackets",
+        "https://www.aloyoga.com/collections/pants"
+      ],
+      "sources": [
+        {
+          "id": "web1",
+          "url": "https://www.aloyoga.com/",
+          "title": "ALO | 30% Off Sitewide",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+            "ALO | 30% Off Sitewide",
+            "NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now",
+            "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+            "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+            "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next"
+          ],
+          "families": [
+            "Tops",
+            "Leggings",
+            "Sports Bras",
+            "Shorts",
+            "Shoes",
+            "Pants",
+            "Jackets",
+            "Accessories",
+            "Sweatshirts",
+            "Outerwear"
+          ]
+        },
+        {
+          "id": "web2",
+          "url": "https://www.aloyoga.com/collections/tops",
+          "title": "Tops | 30% Off Sitewide | ALO",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Discover women s workout tops, tanks, tees and long-sleeve activewear designed for training, yoga and everyday wear.",
+            "Tops | 30% Off Sitewide | ALO"
+          ],
+          "families": []
+        },
+        {
+          "id": "web3",
+          "url": "https://www.aloyoga.com/collections/womens-sweatshirts-hoodies",
+          "title": "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Shop ALO women s hoodies and sweatshirts. Cropped styles, buttery-soft oversized pullovers and zip-ups designed for layering from studio to street",
+            "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO"
+          ],
+          "families": [
+            "Sweatshirts & Hoodies"
+          ]
+        },
+        {
+          "id": "web4",
+          "url": "https://www.aloyoga.com/collections/womens-leggings",
+          "title": "Leggings for Women | 30% Off Sitewide | ALO",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Shop women s yoga leggings at ALO. High-waist, flare, 7/8 and capri styles in Airbrush, Airlift and ALO Softsculpt. Find your perfect pair.",
+            "Leggings for Women | 30% Off Sitewide | ALO"
+          ],
+          "families": []
+        },
+        {
+          "id": "web5",
+          "url": "https://www.aloyoga.com/collections/womens-jackets",
+          "title": "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Layer up in premium women s jackets and outerwear. Shop street-ready puffers, sleek trench coats, bomber jackets, and active zip-ups.",
+            "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO"
+          ],
+          "families": [
+            "Jackets & Coats"
+          ]
+        },
+        {
+          "id": "web6",
+          "url": "https://www.aloyoga.com/collections/pants",
+          "title": "Pants & Trousers for Women | 30% Off Sitewide | ALO",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Transition effortlessly from studio to street. Shop ALO women s wide-leg pants, trousers and lounge styles in premium fabrics designed for every occasion.",
+            "Pants & Trousers for Women | 30% Off Sitewide | ALO"
+          ],
+          "families": []
+        }
+      ],
+      "gaps": [],
+      "versions": [
+        {
+          "requested": "Rules",
+          "actual": {
+            "method": "rules",
+            "detail": "Rules selected.",
+            "elapsedMs": 3
+          },
+          "placement": null,
+          "rejectedRows": [],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "confirmed",
+              "offerings": [
+                "Tops",
+                "Leggings",
+                "Sports Bras",
+                "Shorts",
+                "Shoes",
+                "Pants",
+                "Jackets",
+                "Accessories",
+                "Sweatshirts",
+                "Outerwear"
+              ]
+            }
+          },
+          "overview": [
+            "Business activity",
+            "Tops",
+            "Leggings",
+            "Sports Bras",
+            "Shorts",
+            "Shoes",
+            "Pants",
+            "Jackets",
+            "Accessories",
+            "Sweatshirts",
+            "Outerwear",
+            "Sweatshirts & Hoodies",
+            "Jackets & Coats"
+          ],
+          "questions": [
+            "What do shoppers need to know about Tops before they place an order?",
+            "What typically prompts someone to start comparing options for Leggings?",
+            "Which alternatives do buyers mention for Tops, and what do they compare first?",
+            "What question about Leggings would you want an AI assistant to answer accurately for a prospective buyer?",
+            "If we explored that question in a demo, what would make the result worth acting on?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Tops",
+                  "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Leggings",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sports Bras",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Shorts",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Shoes",
+                  "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Pants",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Jackets",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Accessories",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sweatshirts",
+                  "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Outerwear",
+                  "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sweatshirts & Hoodies",
+                  "text": "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO",
+                  "status": "verified",
+                  "sources": [
+                    "web3"
+                  ]
+                },
+                {
+                  "title": "Jackets & Coats",
+                  "text": "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO",
+                  "status": "verified",
+                  "sources": [
+                    "web5"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering Tops may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "What do shoppers need to know about Tops before they place an order?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What typically prompts someone to start comparing options for Leggings?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers mention for Tops, and what do they compare first?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What question about Leggings would you want an AI assistant to answer accurately for a prospective buyer?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 5",
+                  "text": "If we explored that question in a demo, what would make the result worth acting on?",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for Tops and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "confirmed",
+              "buyers": [
+                "individual shoppers"
+              ],
+              "offerings": [
+                "Tops",
+                "Leggings",
+                "Sports Bras",
+                "Shorts",
+                "Shoes",
+                "Pants",
+                "Jackets",
+                "Accessories",
+                "Sweatshirts",
+                "Outerwear"
+              ],
+              "salesMotion": "direct consumer purchasing",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [
+                {
+                  "sourceId": "web1",
+                  "claim": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com."
+                }
+              ],
+              "familyEvidence": [
+                {
+                  "offering": "Tops",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Leggings",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Sports Bras",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Shorts",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Shoes",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Pants",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Jackets",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Accessories",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Sweatshirts",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Outerwear",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            }
+          },
+          "humanEditingMinutes": null
+        },
+        {
+          "requested": "Local AI",
+          "actual": {
+            "method": "ollama",
+            "detail": "Prepared with the installed local model. Omitted 3 model row(s) during validation. Rules supplied the remaining discovery questions.",
+            "elapsedMs": 66059,
+            "model": "qwen3.5:9b",
+            "inputTokens": 1257,
+            "outputTokens": 378,
+            "inferenceMs": 66023,
+            "loadedBytes": 6452118812,
+            "vramBytes": 0
+          },
+          "placement": "CPU",
+          "rejectedRows": [
+            {
+              "kind": "family",
+              "row": 1,
+              "check": "label absent from selected passage",
+              "sourceId": "web1",
+              "passageId": "web1.p1",
+              "label": "Tops",
+              "quote": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com."
+            },
+            {
+              "kind": "discovery",
+              "row": 5,
+              "check": "question outside the AE discovery format",
+              "sourceId": "web1",
+              "passageId": "web1.p1"
+            },
+            {
+              "kind": "angle",
+              "row": 1,
+              "check": "invalid angle text or questions",
+              "sourceId": "web1",
+              "passageId": null
+            }
+          ],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "confirmed",
+              "offerings": [
+                "Tops",
+                "Leggings",
+                "Sports Bras",
+                "Shorts",
+                "Shoes",
+                "Pants",
+                "Jackets",
+                "Accessories",
+                "Sweatshirts",
+                "Outerwear"
+              ]
+            }
+          },
+          "overview": [
+            "Business activity",
+            "Tops",
+            "Leggings",
+            "Sports Bras",
+            "Shorts",
+            "Shoes",
+            "Pants",
+            "Jackets",
+            "Accessories",
+            "Sweatshirts",
+            "Outerwear",
+            "Sweatshirts & Hoodies",
+            "Jackets & Coats"
+          ],
+          "questions": [
+            "Which of your buyers rely on celeb-approved endorsements to choose ALO yoga pants over other brands?",
+            "What do people need to know about Airbrush or Airlift fabrics before comparing them with competitor leggings?",
+            "Which alternatives do buyers compare with ALO shorts and shoes when seeking wear-tested fit for workouts?",
+            "What would you want an AI assistant to explain about transitioning from studio to street in ALO wide-leg pants?",
+            "If we explored that question in a demo, what would make the result worth acting on?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Tops",
+                  "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Leggings",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sports Bras",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Shorts",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Shoes",
+                  "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Pants",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Jackets",
+                  "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Accessories",
+                  "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sweatshirts",
+                  "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Outerwear",
+                  "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Sweatshirts & Hoodies",
+                  "text": "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO",
+                  "status": "verified",
+                  "sources": [
+                    "web3"
+                  ]
+                },
+                {
+                  "title": "Jackets & Coats",
+                  "text": "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO",
+                  "status": "verified",
+                  "sources": [
+                    "web5"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering Tops may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "Which of your buyers rely on celeb-approved endorsements to choose ALO yoga pants over other brands?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What do people need to know about Airbrush or Airlift fabrics before comparing them with competitor leggings?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers compare with ALO shorts and shoes when seeking wear-tested fit for workouts?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What would you want an AI assistant to explain about transitioning from studio to street in ALO wide-leg pants?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web6"
+                  ]
+                },
+                {
+                  "title": "Question 5",
+                  "text": "If we explored that question in a demo, what would make the result worth acting on?",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for Tops and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "confirmed",
+              "buyers": [
+                "individual shoppers"
+              ],
+              "offerings": [
+                "Tops",
+                "Leggings",
+                "Sports Bras",
+                "Shorts",
+                "Shoes",
+                "Pants",
+                "Jackets",
+                "Accessories",
+                "Sweatshirts",
+                "Outerwear"
+              ],
+              "salesMotion": "direct consumer purchasing",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [
+                {
+                  "sourceId": "web1",
+                  "claim": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com."
+                }
+              ],
+              "familyEvidence": [
+                {
+                  "offering": "Tops",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Leggings",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Sports Bras",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Shorts",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Shoes",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Pants",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Jackets",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Accessories",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Sweatshirts",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "offering": "Outerwear",
+                  "buyers": [
+                    "individual shoppers"
+                  ],
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            }
+          },
+          "humanEditingMinutes": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.ta-hifi.de/",
+      "company": "T+A",
+      "identity": "supported",
+      "collectMs": null,
+      "pages": [
+        "https://www.ta-hifi.de/",
+        "https://www.ta-hifi.de/audiosysteme/",
+        "https://www.ta-hifi.de/lautsprecher/",
+        "https://www.ta-hifi.de/kopfhoerer/",
+        "https://www.ta-hifi.de/ta-why/",
+        "https://www.ta-hifi.de/zubehoer/"
+      ],
+      "sources": [
+        {
+          "id": "web1",
+          "url": "https://www.ta-hifi.de/",
+          "title": "Startseite — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "Startseite — T+A Engineering Emotion",
+            "Symphonia ← → Solitaire T Pro PS 3100 HV SDX 3100 HV A 3100 HV Symphonia Talis Capsule Collection Symphonia",
+            "Audiosysteme T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert. Unser Programm ist sehr umfangreich und besteht aus mehreren Geräteserien für verschiedenste Anforderungen und Ansprüche. Es umfasst höchstwertige Verstärker, Music Player und Einzelbausteine der absoluten Spitzenklasse für den High End-Kunden. Kompakte HiFi-Anlagen mit überragenden akustischen Eigenschaften für den audiophilen Musikliebhaber und ausgezeichn",
+            "Lautsprecher Wie bei den Audiosystemen wurden auch unsere Lautsprecherkonzepte für unterschiedlichste Anforderungen entwickelt: große Standmonitore mit einmaligen Technologien und absolutem High End-Anspruch. Ausgezeichnete Stand- und Regallautsprecher mittlerer Größe und elegante Kompaktlösungen mit hervorragendem Klang. Die Vielzahl der Ausführungen und Varianten erfüllen jeden Wunsch, die eingesetzten Technologien und Konzepte sind einzigartig. L",
+            "Kopfhörer Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an. Kopfhörer entdecken",
+            "Zubehör Audiosysteme können nur ihre volle Klangqualität erreichen, wenn auch das Zubehör, also zusätzliche Sonderausstattungen, wie z.B. Phonomodule, Audiokabel, Lautsprecherkabel, Netzleitungen und Steckerleisten auf dem gleichen, hohen Niveau sind wie die anderen Komponenten. T+A hat deshalb ein breites Zubehörprogramm entwickelt, das optimal auf die hohen Anforderungen unserer Geräte und Lautsprecher abgestimmt ist. Mehr Zubehör",
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden in aller Welt zu entwickeln. Mehr über T+A",
+            "Markt Hier finden Sie zum Beispiel interessante Angebote für Auslaufmodelle, Paketangebote oder B-Waren, die über viele unserer Fachhändler zu beziehen sind. Spezielle Angebote einzelner Fachhändler sind hier ebenfalls verfügbar. Markt besuchen",
+            "Support Haben Sie Fragen, die Ihr Fachhändler nicht beantworten oder klären kann? Benötigen Sie Unterstützung? Möchten Sie ein Gerät reparieren lassen? Wollen Sie die Software Ihres Gerätes aktualisieren? Suchen Sie Informationen zu ausgelaufenen Geräten? Dann finden Sie hier die Antworten und Hilfe. Es gibt eine direkte Infoline für telefonischen oder E-Mail Kontakt, Produktsupport mit Downloads von Prospekten, Bedienungsanleitungen, Software ",
+            "Händler T+A-Produkte werden aus gutem Grund nur über den qualifizierten Fachhandel vertrieben: Das enorme Potential unserer Geräte wird nur dann voll erschlossen, wenn diese perfekt installiert und aufgebaut werden. Lassen Sie sich deshalb von unseren kompetenten Fachhändlern beraten und erleben Sie T+A-Geräte in einer professionellen Vorführung. Finden Sie Ihren Händler über die Eingabe Ihrer Postleitzahl oder mit Hilfe der Landkarte. Bitte se",
+            "T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert. Unser Programm ist sehr umfangreich und besteht aus mehreren Geräteserien für verschiedenste Anforderungen und Ansprüche. Es umfasst höchstwertige Verstärker, Music Player und Einzelbausteine der absoluten Spitzenklasse für den High End-Kunden. Kompakte HiFi-Anlagen mit überragenden akustischen Eigenschaften für den audiophilen Musikliebhaber und ausgezeichnet klingende All-In-One-Lösungen für den anspruchsvollen Des",
+            "Audiosysteme entdecken",
+            "Wie bei den Audiosystemen wurden auch unsere Lautsprecherkonzepte für unterschiedlichste Anforderungen entwickelt: große Standmonitore mit einmaligen Technologien und absolutem High End-Anspruch. Ausgezeichnete Stand- und Regallautsprecher mittlerer Größe und elegante Kompaktlösungen mit hervorragendem Klang. Die Vielzahl der Ausführungen und Varianten erfüllen jeden Wunsch, die eingesetzten Technologien und Konzepte sind einzigartig.",
+            "Lautsprecher entdecken",
+            "Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an."
+          ],
+          "families": [
+            "Audiosysteme",
+            "Lautsprecher",
+            "Kopfhörer",
+            "Zubehör",
+            "Solitaire T Kopfhörer"
+          ]
+        },
+        {
+          "id": "web2",
+          "url": "https://www.ta-hifi.de/audiosysteme/",
+          "title": "Audiosysteme — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "Audiosysteme — T+A Engineering Emotion",
+            "HV-Serie Konsequent Zweikanal. Absolutes High-End. Genial. Sie ist der Entwicklungsträger, aus dem alle anderen Serien abgeleitet werden. Sie ist mit Technologien ausgestattet, über die nur T+A verfügt. Genießen Sie den makellosen Klang, das unglaubliche Niveau der Gehäuseverarbeitung, die grenzenlosen Leistungsreserven jeder Komponente. Mehr erfahren",
+            "R-Serie Puristisch. Edel. Audiophil. High-End. Die richtungsweisenden Technologien und Konzepte entstammen der HV-Serie und wurden auf die kompakte Bauweise der Gehäuse angepasst. Exklusive Materialien, auf höchstem Niveau verarbeitet, harmonieren perfekt mit den überragenden Klangeigenschaften der Geräte. Mehr erfahren",
+            "Serie 200 Kompromisslos. Fokussiert. Absolutes High End. Jedes Gerät dieser Serie kombiniert absolute Spezialisierung als Einzelbaustein mit beeindruckenden Leistungen im Serienverbund. Vier Referenzgeräte erlauben eine nahezu beliebige Kombination einzigartiger Technologien für ultimative Musikwiedergabe. Mehr erfahren",
+            "Symphonia Universell. Futuristisch. Retro. Dieses Gerät basiert auf 40 Jahren Erfahrung und kombiniert Universalität mit individueller Höchstleistung zu einem Gesamtkunstwerk. Mehr erfahren",
+            "Caruso Serie Kompakt. Intuitiv. Emotional. Caruso Systeme kombinieren intuitive Bedienerfahrung mit faszinierendem Klang und einer branchenführenden Ausstattungsvielfalt. Mehr erfahren",
+            "CALA Modern. Innovativ. Puristisch. Unverwechselbar gestaltete Multi-Media Receiver mit edlem Gehäuse Design und kraftvollen Verstärkern. High-Res Streaming, Musikdienste, Internet-, DAB+ und FM-Radio, vielfältige analoge und digitale Anschlussmöglichkeiten. Mehr erfahren",
+            "Konsequent Zweikanal. Absolutes High-End. Genial. Sie ist der Entwicklungsträger, aus dem alle anderen Serien abgeleitet werden. Sie ist mit Technologien ausgestattet, über die nur T+A verfügt. Genießen Sie den makellosen Klang, das unglaubliche Niveau der Gehäuseverarbeitung, die grenzenlosen Leistungsreserven jeder Komponente.",
+            "Puristisch. Edel. Audiophil. High-End. Die richtungsweisenden Technologien und Konzepte entstammen der HV-Serie und wurden auf die kompakte Bauweise der Gehäuse angepasst. Exklusive Materialien, auf höchstem Niveau verarbeitet, harmonieren perfekt mit den überragenden Klangeigenschaften der Geräte.",
+            "Kompromisslos. Fokussiert. Absolutes High End. Jedes Gerät dieser Serie kombiniert absolute Spezialisierung als Einzelbaustein mit beeindruckenden Leistungen im Serienverbund. Vier Referenzgeräte erlauben eine nahezu beliebige Kombination einzigartiger Technologien für ultimative Musikwiedergabe.",
+            "Universell. Futuristisch. Retro. Dieses Gerät basiert auf 40 Jahren Erfahrung und kombiniert Universalität mit individueller Höchstleistung zu einem Gesamtkunstwerk.",
+            "Kompakt. Intuitiv. Emotional. Caruso Systeme kombinieren intuitive Bedienerfahrung mit faszinierendem Klang und einer branchenführenden Ausstattungsvielfalt.",
+            "Modern. Innovativ. Puristisch. Unverwechselbar gestaltete Multi-Media Receiver mit edlem Gehäuse Design und kraftvollen Verstärkern. High-Res Streaming, Musikdienste, Internet-, DAB+ und FM-Radio, vielfältige analoge und digitale Anschlussmöglichkeiten.",
+            "Anzeige nach: Serien / Typen HV-Serie R-Serie Serie 200 Symphonia Caruso CALA ← → HV-Serie Konsequent Zweikanal. Absolutes High-End. Genial. Sie ist der Entwicklungsträger, aus dem alle anderen Serien abgeleitet werden. Sie ist mit Technologien ausgestattet, über die nur T+A verfügt. Genießen Sie den makellosen Klang, das unglaubliche Niveau der Gehäuseverarbeitung, die grenzenlosen Leistungsreserven jeder Komponente. Mehr erfahren R-Se"
+          ],
+          "families": []
+        },
+        {
+          "id": "web3",
+          "url": "https://www.ta-hifi.de/lautsprecher/",
+          "title": "Lautsprecher — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "Lautsprecher — T+A Engineering Emotion",
+            "Solitaire S Einzigartiges Konzept. Innovativste Technik. Ästhetische Konstruktion. Alle Solitaire Lautsprecher verbinden Dynamik, Pegelfestigkeit, Feinzeichnung, Natürlichkeit mit verblüffender Spielfreude und audiophiler Abstimmung. Einzigartige Hochton-Magnetostaten machen diese Lautsprecher zu mehr als gewöhnlichen Lautsprechern: Sie werden zu Instrumenten für Enthusiasten und Genießer gleichermaßen. Mehr erfahren",
+            "Talis Statement Pieces. Aufregend elegantes Design. DIE Kombination aus Look und Sound. Unsere Talis Lautsprecher definieren eine komplett eigene Klasse, indem sie T+As kompromisslose Ansprüche an audiophilen Klang mit einem skulptural eleganten Design vereinen. Beispiellos gearbeitete Aluminiumgehäuse, ein neues Magnesiumhochtonsystem, weiterentwickelte Frequenzweichen und bewährte StarStabilizerChassis in neuem Design machen die Talis zu Ku",
+            "Criterion Verfeinerte Konzepte. Aufregend neues Design. Maximale Spielfreude. Die Criterion Lautsprecher definieren eine komplett eigene Klasse, indem sie die Idee hinter unserer Solitaire Serie mit der neusten Generation unseres seit 40 Jahren weltweit anerkannten Transmissionlinesystems vereinen und beides in eine neue Designform bringen. Mit ihrer vom klassischen Art déco inspirierten Form und einmaligen T+A Technologien werden sie zu audiophi",
+            "Pulsar Lifestyle goes Audiophile. Die Speaker für alle, die sich nicht mehr entscheiden wollen müssen, was sie mehr lieben: Technologie, Design oder vor allem Klang. Mit von der Bundesregierung als besonders innovativ ausgezeichneten Technologien, einem elegant zurückhaltenden Design und einer spielfreudig audiophilen Abstimmung machen alle Pulsar Lautsprecher den typischen T+A Klang erlebbar: Die Vision hinter der Aufnahme wird auf breiter Bü",
+            "Einzigartiges Konzept. Innovativste Technik. Ästhetische Konstruktion. Alle Solitaire Lautsprecher verbinden Dynamik, Pegelfestigkeit, Feinzeichnung, Natürlichkeit mit verblüffender Spielfreude und audiophiler Abstimmung. Einzigartige Hochton-Magnetostaten machen diese Lautsprecher zu mehr als gewöhnlichen Lautsprechern: Sie werden zu Instrumenten für Enthusiasten und Genießer gleichermaßen. Mehr erfahren",
+            "Statement Pieces. Aufregend elegantes Design. DIE Kombination aus Look und Sound. Unsere Talis Lautsprecher definieren eine komplett eigene Klasse, indem sie T+As kompromisslose Ansprüche an audiophilen Klang mit einem skulptural eleganten Design vereinen. Beispiellos gearbeitete Aluminiumgehäuse, ein neues Magnesiumhochtonsystem, weiterentwickelte Frequenzweichen und bewährte StarStabilizerChassis in neuem Design machen die Talis zu Kunstwerken: Technisch, optisch und klanglich. Für all jene, d",
+            "Verfeinerte Konzepte. Aufregend neues Design. Maximale Spielfreude. Die Criterion Lautsprecher definieren eine komplett eigene Klasse, indem sie die Idee hinter unserer Solitaire Serie mit der neusten Generation unseres seit 40 Jahren weltweit anerkannten Transmissionlinesystems vereinen und beides in eine neue Designform bringen. Mit ihrer vom klassischen Art déco inspirierten Form und einmaligen T+A Technologien werden sie zu audiophilen Kunstwerken.",
+            "Lifestyle goes Audiophile. Die Speaker für alle, die sich nicht mehr entscheiden wollen müssen, was sie mehr lieben: Technologie, Design oder vor allem Klang. Mit von der Bundesregierung als besonders innovativ ausgezeichneten Technologien, einem elegant zurückhaltenden Design und einer spielfreudig audiophilen Abstimmung machen alle Pulsar Lautsprecher den typischen T+A Klang erlebbar: Die Vision hinter der Aufnahme wird auf breiter Bühne mit ausdruckstark präzisem Bass, klaren Mitten sowie sei",
+            "Anzeige nach: Serien / Typen Solitaire Talis Criterion Pulsar ← → Solitaire S Einzigartiges Konzept. Innovativste Technik. Ästhetische Konstruktion. Alle Solitaire Lautsprecher verbinden Dynamik, Pegelfestigkeit, Feinzeichnung, Natürlichkeit mit verblüffender Spielfreude und audiophiler Abstimmung. Einzigartige Hochton-Magnetostaten machen diese Lautsprecher zu mehr als gewöhnlichen Lautsprechern: Sie werden zu Instrumenten für Enthusia"
+          ],
+          "families": []
+        },
+        {
+          "id": "web4",
+          "url": "https://www.ta-hifi.de/kopfhoerer/",
+          "title": "Kopfhörer und Kopfhörerverstärker — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "Kopfhörer und Kopfhörerverstärker — T+A Engineering Emotion",
+            "Solitaire P Solitaire P-SE Kopfhörer Einzigartige Konzepte. Edelste Materialien. Überragender Klang. Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen. Mehr erfahren",
+            "Solitaire T Kopfhörer Universelle Nutzbarkeit. Edelste Materialien. Einzigartiger Klang. Diese dynamischen Kopfhörer folgen keinen Konventionen, sondern setzen eigene Standards: Die Kombination neuester Technologien mit langjähriger Erfahrung macht aus unseren Kopfhörern mehr als audiophile Kopfhörer, mehr als Reisekopfhörer, mehr als Headsets: Sie sind Begleiter für jede Situation. Mehr erfahren",
+            "Kopfhörer­verstärker Ultimative Technologie. Einmaliges Konzept. Überragende Performance. Dieser Vollverstärker erfüllt höchste professionelle und audiophile Anforderungen. Das Beste, was einen Kopfhörer antreiben kann. Mehr erfahren",
+            "Einzigartige Konzepte. Edelste Materialien. Überragender Klang. Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen.",
+            "Universelle Nutzbarkeit. Edelste Materialien. Einzigartiger Klang. Diese dynamischen Kopfhörer folgen keinen Konventionen, sondern setzen eigene Standards: Die Kombination neuester Technologien mit langjähriger Erfahrung macht aus unseren Kopfhörern mehr als audiophile Kopfhörer, mehr als Reisekopfhörer, mehr als Headsets: Sie sind Begleiter für jede Situation.",
+            "Ultimative Technologie. Einmaliges Konzept. Überragende Performance. Dieser Vollverstärker erfüllt höchste professionelle und audiophile Anforderungen. Das Beste, was einen Kopfhörer antreiben kann.",
+            "Anzeige nach: Serien / Typen Solitaire P Serie Solitaire T Serie Kopfhörerverstärker ← → Solitaire P Solitaire P-SE Kopfhörer Einzigartige Konzepte. Edelste Materialien. Überragender Klang. Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen. Mehr erfahren Solitaire T Kopfhörer Universelle Nutzbarkeit. Edelst"
+          ],
+          "families": [
+            "Solitaire P Solitaire P-SE Kopfhörer",
+            "Kopfhörer­verstärker"
+          ]
+        },
+        {
+          "id": "web5",
+          "url": "https://www.ta-hifi.de/ta-why/",
+          "title": "T+A Why — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "T+A Why — T+A Engineering Emotion",
+            "Eigentlich sind wir Wissenschaftler.... Seit 1978 treibt uns die Neugier an. Diese Firma wurde gegründet, mit dem Wunsch, den Rahmen des Möglichen jeden Tag ein kleines Stück weiter zu verschieben. Es war der Wunsch, nicht generisches Wissen zu nutzen, sondern neues Wissen zu schaffen. Es war der Wunsch, technologischem Fortschritt nicht nur zu folgen, sondern selbst den Fortschritt zu gestalten. Um diesem Anspruch gerecht zu werden, entwickeln unsere 15 Designer und Entwickl",
+            "Für Generationen Wir sind ein Familienunternehmen, geführt durch die Eigentümer. Wenn man die Antwort sucht, warum T+A Geräte so besonders sind, dann kann man sie in genau diesem Umstand finden: Wir haben die Freiheit, unsere Überzeugungen umzusetzen. Einen Fokus auf Jahrzehnte zu legen und nicht nur auf Quartale. Genau diese Unabhängigkeit ist es, die uns befähigt, langfristige Ideen zu verwirklichen. So nahmen wir uns drei Jahre Zeit, das erste Gerät ",
+            "Innovation & Fortschritt Von digitaler Signalverarbeitung und Aktiveinheiten in Lautsprechern bis zum ersten DSD 1024-fähigen Player der Welt: Wir können mit Stolz sagen, dass unser Glaube an Wissenschaft T+A zu einem der führenden und innovativsten HiFi-Unternehmen der Welt gemacht hat. Der Glaube an Wissenschaft führt uns ebenso bei der Auswahl jeder einzelnen Komponente: Ihre Position wird exakt berechnet, damit sie alle genau dort den Widerstand aufbauen, d",
+            "Produktion Wir glauben, dass Ideen nur so gut wie ihre Umsetzung sind: Deshalb legen wir in unserer Produktion Wert auf die Einhaltung neuster wissenschaftlicher Qualitätsstandards. Anstelle von Fließbändern leben wir einen Manufakturcharakter: In kleinen Gruppen kontrollieren und montieren unsere Spezialisten jedes Werkstück von Hand und setzen so die Theorie durch Anwendung in die Praxis um. Mit dieser Arbeitsform geht vor allem eines einher: Ze",
+            "Design In all unserem Handeln folgen wir unserer Designrichtline der zeitlosen Reduktion: ein T+A Gerät soll stets zeitlos und nie altmodisch aussehen. Über 40 Jahre haben unsere Designer eine Formensprache entwickelt, deren Progressivität daher gerade in ihrer Einfachheit liegt: langgezogene Schulterlinien, in den High End-Serien von charakteristischen Kühlkörpern unterbrochen, lassen die Geräte elegant und gestreckt wirken. Kühlelemente tran",
+            "Service In unserer Vorstellung soll das Erlebnis eines T+A Gerätes über Zeit und Raum hinausgehen. Wenn Produkte richtig entwickelt sind, werden sie mehr als eine reine HiFi Anlage: Sie werden zu Begleitern unseres Lebens. Wir glauben an Langlebigkeit und die Erhaltung von Produkten. Wir glauben, dass die mit einem Gerät verbundenen Momente nicht einfach ignoriert werden können. Deshalb setzen wir unsere Energie nicht nur in die Entwicklung und",
+            "Seit 1978 treibt uns die Neugier an. Diese Firma wurde gegründet, mit dem Wunsch, den Rahmen des Möglichen jeden Tag ein kleines Stück weiter zu verschieben. Es war der Wunsch, nicht generisches Wissen zu nutzen, sondern neues Wissen zu schaffen. Es war der Wunsch, technologischem Fortschritt nicht nur zu folgen, sondern selbst den Fortschritt zu gestalten.",
+            "Um diesem Anspruch gerecht zu werden, entwickeln unsere 15 Designer und Entwickler jedes Gerät im Herforder Stammhaus selbst. Begonnen mit der Konstruktion, über jede einzelne Platine bis hin zum Softwarecode, der die Summe der Bestandteile zu einem großen Ganzen werden lässt, entstehen unsere Geräte in Herford und sind von dem Glauben durchdrungen, aus dem diese Firma gegründet wurde und der uns alle jeden Tag antreibt.",
+            "Wir bauen keine Massenware, wir bauen Schätze der Akustik, wir bauen Herzklopfen, Gänsehaut und Begeisterung.",
+            "Wir sind ein Familienunternehmen, geführt durch die Eigentümer. Wenn man die Antwort sucht, warum T+A Geräte so besonders sind, dann kann man sie in genau diesem Umstand finden: Wir haben die Freiheit, unsere Überzeugungen umzusetzen. Einen Fokus auf Jahrzehnte zu legen und nicht nur auf Quartale. Genau diese Unabhängigkeit ist es, die uns befähigt, langfristige Ideen zu verwirklichen. So nahmen wir uns drei Jahre Zeit, das erste Gerät unserer HV Serie zur Perfektion zu entwickeln. Deshalb finde",
+            "Zeitgleich manifestiert sich unsere Überzeugung als Familienunternehmen auch in der Förderung des Nachwuchses. Über unsere Teilnahme am Deutschlandstipendium entstanden enge Verbindungen zu Hochschulen und Universitäten aus dem TU 9 Verbund. So begleiten wir begabte junge Nachwuchskräfte in den Bereichen der Elektrotechnik, Physik, Informatik und Marketing während des Studiums und ermöglichen ihnen Karrierechancen in unseren Fachabteilungen. Durch die enge wissenschaftliche Kooperation mit diese",
+            "Von digitaler Signalverarbeitung und Aktiveinheiten in Lautsprechern bis zum ersten DSD 1024-fähigen Player der Welt: Wir können mit Stolz sagen, dass unser Glaube an Wissenschaft T+A zu einem der führenden und innovativsten HiFi-Unternehmen der Welt gemacht hat.",
+            "Der Glaube an Wissenschaft führt uns ebenso bei der Auswahl jeder einzelnen Komponente: Ihre Position wird exakt berechnet, damit sie alle genau dort den Widerstand aufbauen, die Kraft entfalten oder den Strom verstärken, wo es optimal für die Klangwiedergabe ist. In der Optimierung akzeptieren wir keine Grenzen, kein „gut genug“, sondern nur die optimale Lösung.",
+            "Wir glauben, dass Ideen nur so gut wie ihre Umsetzung sind: Deshalb legen wir in unserer Produktion Wert auf die Einhaltung neuster wissenschaftlicher Qualitätsstandards. Anstelle von Fließbändern leben wir einen Manufakturcharakter: In kleinen Gruppen kontrollieren und montieren unsere Spezialisten jedes Werkstück von Hand und setzen so die Theorie durch Anwendung in die Praxis um."
+          ],
+          "families": []
+        },
+        {
+          "id": "web6",
+          "url": "https://www.ta-hifi.de/zubehoer/",
+          "title": "Zubehör — T+A Engineering Emotion",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Eigentlich sind wir Wissenschaftler … … denn T+A bedeutet Theorie und Anwendung in Sachen Audio-Technik. Das heißt wir erdenken, fertigen und optimieren HiFi-Komponenten höchster Qualität mit dem Ziel, vollendete High-End-Produkte für unsere Kunden i",
+            "Zubehör — T+A Engineering Emotion",
+            "Zubehör Konsequent. Perfekt. Funktionell. Audiosysteme können nur ihre volle Klangqualität erreichen, wenn auch das Zubehör, also zusätzliche Sonderausstattungen, wie z.B. Phonomodule, Audiokabel, Lautsprecherkabel, Netzleitungen und Steckerleisten auf dem gleichen, hohen Niveau sind wie die anderen Komponenten. Deshalb hat T+A ein breites Zubehörprogramm entwickelt, das optimal auf die hohen Anforderungen unserer Geräte und Lautsprecher abgest",
+            "Netzsteckerleisten Wirklich perfekt wird der Netzanschluss einer hochwertigen Anlage erst durch die Verwendung einer High End-Steckerleiste wie unserer Power Bar. Sie ist die zentrale Filter- und Schutzeinrichtung für die gesamte HiFi-Anlage und verhindert wirkungsvoll, dass sich einzelne Komponenten der Anlage gegenseitig stören oder Störungen von der Steckdose in die Anlage gelangen können. Es gibt Steckdosen für analoge, digital gesteuerte und volldigi",
+            "Kabel Die Aufgabenstellung an ein hochwertiges Audiokabel ist grundsätzlich anders als bei einem Lautsprecherkabel oder als bei einem Netzkabel. Die zu übertragenden Signale bewegen sich bei Audiokabeln im Bereich von Millivolt und die fließenden Ströme sind relativ gering. Hingegen haben Lautsprecherkabel die schwierige Aufgabe, hohe Leistungen über relativ große Entfernungen zu übertragen, ohne dabei das Signal zu verfälschen, während Netzk",
+            "Kopfhörerkabel und Zubehör Die Klangqualität eines Kopfhörers wird stark durch die verwendeten Kabel bestimmt. Ihr Aufbau und Design kann den Unterschied zwischen einem guten und einem großartigen Klangerlebnis machen. Modifizierte Ohrpolster ermöglichen andere tonale Abstimmungen. HCP 4.4 Kopfhörerkabel für den Solitaire P HCP 6.3 Kopfhörerkabel für den Solitaire P HCP XLR-4 Kopfhörerkabel für den Solitaire P HCSE 4.4 Kopfhörerkabel für den Solitaire P-Se HCSE 6",
+            "Einbaumodule Der Funktionsumfang vieler T+A Geräte kann durch den Einbau von Modulplatinen oder die Verwendung von Zubehörsets erweitert werden. PH HV MM PH HV MC Phonomodul HV-Serie PHE P / PA R MM PHE P / PA R MC Phonomodul R-Serie 2000 PHE MM PHE MC Phonomodul E-Serie, R-Serie 1260 PHE-G R MM PHE-G R MC Phonomodul Plattenspieler G 2000 R, G 1260 R VVM Vorverstärkermodul E-Serie APM APM Klangregel/ Signalprozessormodul HV-Serie HDMI HDMI-Modul PA1",
+            "Fernbedienungen F3001 Infrarotfernbedienung HV Serie F3100 Infrarotfernbedienung HV Serie FM8 Infrarotfernbedienung Serie 8 SRC 1 Infrarotfernbedienung E-, R Serie mit Streaming Client FM11 Infrarotfernbedienung PA 1100 E FM Caruso Infrarotfernbedienung Caruso FM 200 Infrarotfernbedienung FM 200",
+            "Fernbedienungssets In der Regel werden komplette T+A Anlagen über den Multi Media Player der jeweiligen Serie fernbedient. Die Verstärker Powerplant und PA 1000 E der E-Serie haben keinen eingebauten Infrarotempfänger und können für den Stand Alone Betrieb mit einem Fernbedienungsset, bestehend aus Fernbedienungsgeber und Infrarotempfänger, ausgestattet werden. Für ausgelaufene Serien (R-12xx und V-) sind passende Sets verfügbar.",
+            "Plattenspielerzubehör H 2000 PB 10 AG 10",
+            "Konsequent. Perfekt. Funktionell. Audiosysteme können nur ihre volle Klangqualität erreichen, wenn auch das Zubehör, also zusätzliche Sonderausstattungen, wie z.B. Phonomodule, Audiokabel, Lautsprecherkabel, Netzleitungen und Steckerleisten auf dem gleichen, hohen Niveau sind wie die anderen Komponenten. Deshalb hat T+A ein breites Zubehörprogramm entwickelt, das optimal auf die hohen Anforderungen unserer Geräte und Lautsprecher abgestimmt ist.",
+            "Wirklich perfekt wird der Netzanschluss einer hochwertigen Anlage erst durch die Verwendung einer High End-Steckerleiste wie unserer Power Bar. Sie ist die zentrale Filter- und Schutzeinrichtung für die gesamte HiFi-Anlage und verhindert wirkungsvoll, dass sich einzelne Komponenten der Anlage gegenseitig stören oder Störungen von der Steckdose in die Anlage gelangen können. Es gibt Steckdosen für analoge, digital gesteuerte und volldigitale Geräte. Die Power Bars sind mit einer Polungsanzeige zu",
+            "Die Aufgabenstellung an ein hochwertiges Audiokabel ist grundsätzlich anders als bei einem Lautsprecherkabel oder als bei einem Netzkabel. Die zu übertragenden Signale bewegen sich bei Audiokabeln im Bereich von Millivolt und die fließenden Ströme sind relativ gering. Hingegen haben Lautsprecherkabel die schwierige Aufgabe, hohe Leistungen über relativ große Entfernungen zu übertragen, ohne dabei das Signal zu verfälschen, während Netzkabel die hochfrequenten Störungen und Einflüsse der Spannung",
+            "Die Klangqualität eines Kopfhörers wird stark durch die verwendeten Kabel bestimmt. Ihr Aufbau und Design kann den Unterschied zwischen einem guten und einem großartigen Klangerlebnis machen. Modifizierte Ohrpolster ermöglichen andere tonale Abstimmungen.",
+            "Kopfhörerkabel für den Solitaire P",
+            "Kopfhörerkabel für den Solitaire P-Se"
+          ],
+          "families": [
+            "Kopfhörerkabel und Zubehör"
+          ]
+        }
+      ],
+      "gaps": [],
+      "versions": [
+        {
+          "requested": "Rules",
+          "actual": {
+            "method": "rules",
+            "detail": "Rules selected.",
+            "elapsedMs": 3
+          },
+          "placement": null,
+          "rejectedRows": [],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "not established",
+              "offerings": []
+            }
+          },
+          "overview": [
+            "Business activity",
+            "Audiosysteme",
+            "Lautsprecher",
+            "Kopfhörer",
+            "Zubehör",
+            "Solitaire T Kopfhörer",
+            "Solitaire P Solitaire P-SE Kopfhörer",
+            "Kopfhörer­verstärker",
+            "Kopfhörerkabel und Zubehör"
+          ],
+          "questions": [
+            "For Audiosysteme, who pays you directly and who ultimately uses it?",
+            "What typically prompts someone to start comparing options for Lautsprecher?",
+            "Which alternatives do buyers mention for Audiosysteme, and what do they compare first?",
+            "What question about Lautsprecher would you want an AI assistant to answer accurately for a prospective buyer?",
+            "If we explored that question in a demo, what would make the result worth acting on?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Skip to Content Audiosysteme Lautsprecher Kopfhörer Zubehör Händler Unternehmen News Markt Support Kontakt Distributoren Awards Shop Jobs English Solitaire T Pro PS 3100 HV SDX 3100 HV A 3100 HV Symphonia Talis Capsule Collection Symphonia &#8592; &#8594; Solitaire T Pro PS 3100 HV SDX 3100 HV A 3100 HV Symphonia Talis Capsule Collection Symphonia Audiosysteme T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Audiosysteme",
+                  "text": "Audiosysteme T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert. Unser Programm ist sehr umfangreich und besteht aus mehreren Geräteserien für verschiedenste Anforderungen und Ansprüche. Es umfasst höchstwertige Verstärker, Music Player und Einzelbausteine der absoluten Spitzenklasse für den High End-Kunden. Kompakte HiFi-Anlagen mit überragenden akustischen Eigenschaften für den audiophilen Musikliebhaber und ausgezeichn",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Lautsprecher",
+                  "text": "Lautsprecher Wie bei den Audiosystemen wurden auch unsere Lautsprecherkonzepte für unterschiedlichste Anforderungen entwickelt: große Standmonitore mit einmaligen Technologien und absolutem High End-Anspruch. Ausgezeichnete Stand- und Regallautsprecher mittlerer Größe und elegante Kompaktlösungen mit hervorragendem Klang. Die Vielzahl der Ausführungen und Varianten erfüllen jeden Wunsch, die eingesetzten Technologien und Konzepte sind einzigartig. L",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Kopfhörer",
+                  "text": "Kopfhörer Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an. Kopfhörer entdecken",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Zubehör",
+                  "text": "Zubehör Audiosysteme können nur ihre volle Klangqualität erreichen, wenn auch das Zubehör, also zusätzliche Sonderausstattungen, wie z.B. Phonomodule, Audiokabel, Lautsprecherkabel, Netzleitungen und Steckerleisten auf dem gleichen, hohen Niveau sind wie die anderen Komponenten. T+A hat deshalb ein breites Zubehörprogramm entwickelt, das optimal auf die hohen Anforderungen unserer Geräte und Lautsprecher abgestimmt ist. Mehr Zubehör",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Solitaire T Kopfhörer",
+                  "text": "Kopfhörer Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an. Kopfhörer entdecken",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Solitaire P Solitaire P-SE Kopfhörer",
+                  "text": "Solitaire P Solitaire P-SE Kopfhörer Einzigartige Konzepte. Edelste Materialien. Überragender Klang. Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen. Mehr erfahren",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Kopfhörer­verstärker",
+                  "text": "Kopfhörer­verstärker Ultimative Technologie. Einmaliges Konzept. Überragende Performance. Dieser Vollverstärker erfüllt höchste professionelle und audiophile Anforderungen. Das Beste, was einen Kopfhörer antreiben kann. Mehr erfahren",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Kopfhörerkabel und Zubehör",
+                  "text": "Kopfhörerkabel und Zubehör Die Klangqualität eines Kopfhörers wird stark durch die verwendeten Kabel bestimmt. Ihr Aufbau und Design kann den Unterschied zwischen einem guten und einem großartigen Klangerlebnis machen. Modifizierte Ohrpolster ermöglichen andere tonale Abstimmungen. HCP 4.4 Kopfhörerkabel für den Solitaire P HCP 6.3 Kopfhörerkabel für den Solitaire P HCP XLR-4 Kopfhörerkabel für den Solitaire P HCSE 4.4 Kopfhörerkabel für den Solitaire P-Se HCSE 6",
+                  "status": "verified",
+                  "sources": [
+                    "web6"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering Audiosysteme may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "For Audiosysteme, who pays you directly and who ultimately uses it?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What typically prompts someone to start comparing options for Lautsprecher?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers mention for Audiosysteme, and what do they compare first?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What question about Lautsprecher would you want an AI assistant to answer accurately for a prospective buyer?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 5",
+                  "text": "If we explored that question in a demo, what would make the result worth acting on?",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for Audiosysteme and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            }
+          },
+          "humanEditingMinutes": null
+        },
+        {
+          "requested": "Local AI",
+          "actual": {
+            "method": "rules",
+            "detail": "Rules used. Ollama returned HTTP 500.",
+            "elapsedMs": 32359
+          },
+          "placement": null,
+          "rejectedRows": [],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "not established",
+              "offerings": []
+            }
+          },
+          "overview": [
+            "Business activity",
+            "Audiosysteme",
+            "Lautsprecher",
+            "Kopfhörer",
+            "Zubehör",
+            "Solitaire T Kopfhörer",
+            "Solitaire P Solitaire P-SE Kopfhörer",
+            "Kopfhörer­verstärker",
+            "Kopfhörerkabel und Zubehör"
+          ],
+          "questions": [
+            "For Audiosysteme, who pays you directly and who ultimately uses it?",
+            "What typically prompts someone to start comparing options for Lautsprecher?",
+            "Which alternatives do buyers mention for Audiosysteme, and what do they compare first?",
+            "What question about Lautsprecher would you want an AI assistant to answer accurately for a prospective buyer?",
+            "If we explored that question in a demo, what would make the result worth acting on?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Skip to Content Audiosysteme Lautsprecher Kopfhörer Zubehör Händler Unternehmen News Markt Support Kontakt Distributoren Awards Shop Jobs English Solitaire T Pro PS 3100 HV SDX 3100 HV A 3100 HV Symphonia Talis Capsule Collection Symphonia &#8592; &#8594; Solitaire T Pro PS 3100 HV SDX 3100 HV A 3100 HV Symphonia Talis Capsule Collection Symphonia Audiosysteme T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert.",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Audiosysteme",
+                  "text": "Audiosysteme T+A entwickelt und produziert alles, was audiophile Musiklieb­haber begeistert. Unser Programm ist sehr umfangreich und besteht aus mehreren Geräteserien für verschiedenste Anforderungen und Ansprüche. Es umfasst höchstwertige Verstärker, Music Player und Einzelbausteine der absoluten Spitzenklasse für den High End-Kunden. Kompakte HiFi-Anlagen mit überragenden akustischen Eigenschaften für den audiophilen Musikliebhaber und ausgezeichn",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Lautsprecher",
+                  "text": "Lautsprecher Wie bei den Audiosystemen wurden auch unsere Lautsprecherkonzepte für unterschiedlichste Anforderungen entwickelt: große Standmonitore mit einmaligen Technologien und absolutem High End-Anspruch. Ausgezeichnete Stand- und Regallautsprecher mittlerer Größe und elegante Kompaktlösungen mit hervorragendem Klang. Die Vielzahl der Ausführungen und Varianten erfüllen jeden Wunsch, die eingesetzten Technologien und Konzepte sind einzigartig. L",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Kopfhörer",
+                  "text": "Kopfhörer Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an. Kopfhörer entdecken",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Zubehör",
+                  "text": "Zubehör Audiosysteme können nur ihre volle Klangqualität erreichen, wenn auch das Zubehör, also zusätzliche Sonderausstattungen, wie z.B. Phonomodule, Audiokabel, Lautsprecherkabel, Netzleitungen und Steckerleisten auf dem gleichen, hohen Niveau sind wie die anderen Komponenten. T+A hat deshalb ein breites Zubehörprogramm entwickelt, das optimal auf die hohen Anforderungen unserer Geräte und Lautsprecher abgestimmt ist. Mehr Zubehör",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Solitaire T Kopfhörer",
+                  "text": "Kopfhörer Die Solitaire P und Solitaire T Kopfhörer sowie der Kopfhörerverstärker HA 200 stellen den Auftakt eines kompletten Kopfhörerkonzeptes von T+A dar. Mit ihren reduzierten Designs zitieren die Solitaire P und Solitaire T Kopfhörer und der HA 200 die ikonischen T+A High End-Serien und sprechen, wie alle T+A Geräte, Schöngeister und Genießer von Musik, Innovation und moderner Handwerkskunst gleichermaßen an. Kopfhörer entdecken",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Solitaire P Solitaire P-SE Kopfhörer",
+                  "text": "Solitaire P Solitaire P-SE Kopfhörer Einzigartige Konzepte. Edelste Materialien. Überragender Klang. Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen. Mehr erfahren",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Kopfhörer­verstärker",
+                  "text": "Kopfhörer­verstärker Ultimative Technologie. Einmaliges Konzept. Überragende Performance. Dieser Vollverstärker erfüllt höchste professionelle und audiophile Anforderungen. Das Beste, was einen Kopfhörer antreiben kann. Mehr erfahren",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Kopfhörerkabel und Zubehör",
+                  "text": "Kopfhörerkabel und Zubehör Die Klangqualität eines Kopfhörers wird stark durch die verwendeten Kabel bestimmt. Ihr Aufbau und Design kann den Unterschied zwischen einem guten und einem großartigen Klangerlebnis machen. Modifizierte Ohrpolster ermöglichen andere tonale Abstimmungen. HCP 4.4 Kopfhörerkabel für den Solitaire P HCP 6.3 Kopfhörerkabel für den Solitaire P HCP XLR-4 Kopfhörerkabel für den Solitaire P HCSE 4.4 Kopfhörerkabel für den Solitaire P-Se HCSE 6",
+                  "status": "verified",
+                  "sources": [
+                    "web6"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering Audiosysteme may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "For Audiosysteme, who pays you directly and who ultimately uses it?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What typically prompts someone to start comparing options for Lautsprecher?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers mention for Audiosysteme, and what do they compare first?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What question about Lautsprecher would you want an AI assistant to answer accurately for a prospective buyer?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 5",
+                  "text": "If we explored that question in a demo, what would make the result worth acting on?",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for Audiosysteme and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            }
+          },
+          "humanEditingMinutes": null
+        }
+      ]
+    },
+    {
+      "url": "https://www.vitsoe.com/",
+      "company": "Vitsœ",
+      "identity": "supported",
+      "collectMs": null,
+      "pages": [
+        "https://www.vitsoe.com/us",
+        "https://www.vitsoe.com/us/606",
+        "https://www.vitsoe.com/us/620",
+        "https://www.vitsoe.com/us/621",
+        "https://www.vitsoe.com/us/about",
+        "https://www.vitsoe.com/us/help/delivery"
+      ],
+      "sources": [
+        {
+          "id": "web1",
+          "url": "https://www.vitsoe.com/us",
+          "title": "Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Furniture for thinking people. Since 1959 we have made furniture that allows you to live better, with less. Designed by Dieter Rams, made in Britain.",
+            "Vitsœ",
+            "606 Universal Shelving System Intelligent, modular furniture designed by Dieter Rams in 1960 and made by Vitsœ ever since. Start small. Add to it. Reconfigure it. Take it with you when you move… Learn more",
+            "620 Chair Programme Start with an armchair. Add another to make a sofa. Partner with a footstool. Learn more",
+            "621 Table The companion to a Vitsœ armchair… or any chair, bed or sofa. Learn more",
+            "Why Vitsœ? Discover our ethos",
+            "Honest pricing For 65 years we have stood up to a world that deliberately designs products to have a limited useful life. As our furniture is a kit of parts, you can start small, add to it and take it with you when you move. We do not pander to fashion: our timeless designs work well and look good in every conceivable kind of interior. We make, sell and deliver our furniture directly to you, worldwide. We charge a single, fair, honest price.",
+            "Lifelong service Whether planning your first shelving system, moving it to a new home, or reupholstering your decades-old chair, our planning team will give you expert help and advice. Meet our team of experts",
+            "What our customers say “There’s something quietly reassuring in buying something you can be certain will outlive you.” Read more from our customers",
+            "Sufficiency: why Vitsœ doesn’t do Black Friday A letter from Mark Adams on sufficiency, and why there is still no Black Friday at Vitsœ.",
+            "The beautiful everyday New York photographer Ethan Barber has spent ten years seeing the city in a way others overlook",
+            "Chapter two Camilla, finding solace with clay and soil.",
+            "The company of books Céline Leterme and Jon Dowling, co-founders of Counterprint Books",
+            "Intelligent, modular furniture designed by Dieter Rams in 1960 and made by Vitsœ ever since.",
+            "Start small. Add to it. Reconfigure it. Take it with you when you move…",
+            "Start with an armchair. Add another to make a sofa. Partner with a footstool."
+          ],
+          "families": [
+            "606 Universal Shelving System",
+            "620 Chair Programme",
+            "621 Table"
+          ]
+        },
+        {
+          "id": "web2",
+          "url": "https://www.vitsoe.com/us/606",
+          "title": "606 Universal Shelving System | Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "A modular shelving system for your changing life. Start small. Add to it. Take it with you when you move. Reconfigure it. Hand it on. Design Dieter Rams in 1960 and made by Vitsœ ever since",
+            "606 Universal Shelving System | Vitsœ",
+            "606 Universal Shelving System Designed by Dieter Rams in 1960 and made by Vitsœ ever since As the original and only maker of Dieter Rams’s 606 Universal Shelving System, we sell directly to all customers worldwide – ensuring a fair and honest price for everyone. Start small. Add to it. Take it with you. Reconfigure it. Hand it on.",
+            "Modular furniture for your changing life Modular furniture for your changing life The 606 Universal Shelving System is a kit of parts which can evolve and adapt to different environments and spaces. No two orders are the same . You can buy a single shelf or an entire library. Your personal planning service Whether placing your first order, or moving to a new home, each shelving system is planned precisely for your needs by a dedicated personal designer. We call this person a ‘planner’. Available",
+            "Adaptable Adaptable At the core of the 606 Universal Shelving System is the aluminium E-Track. Shelves, cabinets and tables are simply hung with a pin from the E-Tracks – without the need for tools. Shelves can be hung in three different orientations: upright, upside-down, or rotated vertically for use as a magnetic ‘pinboard’. A perfect fit There are two available ‘bay’ widths – narrow and wide – which can combine and repeat to fit almost any available sp",
+            "Timeless Timeless Gallery Gallery Period or modern The 606 Universal Shelving System was conceived to be timeless. Its discreet, adaptable design works well and looks good in every conceivable kind of interior, old or new. Whether you live in a 19th-century townhouse or a contemporary architectural masterpiece, 606 suits homes (and offices) of all shapes and sizes, no matter the setting. Watch living with Vitsœ Close &#xe5cd Living with Vitsœ ... ... for",
+            "A design classic A design classic “Design classic” and the adjective “designer” are over-used. But the 606 Universal Shelving System is the work of Dieter Rams. Rams created 606 for Vitsœ in 1960 at the age of 28, going on to become one of the foremost industrial designers of the 20th century. We are proud of him and his work – and we are delighted that many respected commentators regard our self-effacing shelving system as a design classic. Dieter Rams Exclusive worldw",
+            "Versatile Versatile The inherent adaptability of 606 allows it to be installed on almost any type of wall – or even in spaces without a wall. E-Tracks can be added together lengthways. They can also be attached to X-Posts to avoid wall obstructions, or to form a compressed floor-to-ceiling system. Structure",
+            "Wall mounted If you have a clear, solid or gypsum-board wall, you can securely attach an E-Track directly to it.",
+            "Semi-wall mounted If your wall is obstructed or uneven, the E-Track can be attached to an X-Post and placed in front of it.",
+            "Compressed An E-Track is attached to one or both sides of the X-Post, and compressed between the floor and ceiling.",
+            "Free-standing An E-Track is attached to both sides of an H-Post which stands on a pair of stabilizing feet.",
+            "Transcending fashion Transcending fashion We do not pander to fashion: our products and colors will never become obsolete. You can add to your shelving system after many years, safe in the knowledge that the same colors will be available. Therefore our shelving system is intentionally limited to six color-combinations and four individual colors: off-white, black, silver and beech. Off-white Off-white Black Black Silver Silver Off-white and beech Off-white and beech Black and be",
+            "Built to last Built to last Much of the furniture Vitsœ ever made is still in use today. How do we know? Because we see it in our loyal customers’ homes and offices time and again. For more than 65 years the idea has always been that our adaptable and faithful furniture encourages customers to start by buying only what they need, adding to it as their lives develop … and even handing it on to the next generation. In short, Vitsœ grows with you. “Well. When I get t",
+            "What is the cost? What is the cost? You are making a genuine life-long investment. The most frequently heard comment from Vitsœ’s new customers is: “I wish I had done this sooner” . For example, if your order costs $1,040 , over 10 years that’s $104 a year, or $2 a week . That’s less than your streaming service... All prices depend on configuration 840 to 990 USD 1,850 to 2,030 USD Prices that hold We regularly see 606 components selling on the second-hand market for arou",
+            "Responsible delivery Responsible delivery For a product that lasts a lifetime, a bit of extra time for delivery shouldn’t cost the earth. We deliver direct to your door via land or sea (delivery charges included). We only send by air when it cannot be avoided. Making it We make our furniture in our purpose-built production building , and send it to over 80 countries. Our team takes unusual care to ensure your order arrives as thoughtfully packed as possible."
+          ],
+          "families": []
+        },
+        {
+          "id": "web3",
+          "url": "https://www.vitsoe.com/us/620",
+          "title": "620 Chair Programme | Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "An armchair that becomes a modular sofa – and back again. Dieter Rams designed the 620 Chair Programme in 1962; we make it to last a lifetime and more.",
+            "620 Chair Programme | Vitsœ",
+            "620 Chair Programme A lounge chair that becomes a sofa, hand-made by Vitsœ since 1962",
+            "Start with an lounge chair... Low-back lounge chair with feet and castors (linen upholstery: marine)",
+            "...add another to make a sofa... Configure your 620",
+            "...and take a seat Dieter Rams designed the 620 Chair Programme as a modular kit of parts. Separate chairs can become a sofa; a low back can be changed for a high back; and a swivel base can replace castors and feet. Rams speaks of “wanting to achieve the comfort of a classic armchair while remaining visually light”.",
+            "Low or high back? Your modular lounge chairs and sofas are available with interchangeable low or high backs. The choice is yours. High-back reading chair with footstool and low-back lounge (linen upholstery: loden)",
+            "Linen or Leather? Whether you choose the robust softness of linen or the durable patina of leather, the true delight of the 620 comes when you take a seat. Both are natural materials, one being the woven product of zero-waste agriculture, the other being an ancient example of the use of a by-product. They are available in a limited colour palette to ensure certainty of future supply. All upholstery can be swapped or replaced without needing to return cha",
+            "Swivel, or feet and castors? The reassuring swoosh of the swivel base is a delight to experience. It will make you smile – while allowing your conversation to flow from chair to chair. With feet and castors the 620 chairs can be easily relocated: castors at the front, and feet (for hard or soft floors) at the back. Just lift the back to move. Simple.",
+            "Add a footstool Made with the same coil-sprung interior as the chair, the footstool adds to the comfort – either for feet or unexpected visitors. Choose your footstool",
+            "Your kit of parts Our customers tell us there is a certain quiet joy to assembling their chair. Hopefully you will share this while becoming aware of how simply your chair can be adapted and added to over the years. All achieved using one simple tool.",
+            "Built to last Your 620 is a comfortable, modern chair, built to last a lifetime and more. The highest-quality materials – many hidden from view – are used throughout to achieve a degree of satisfaction that often surprises the first-time sitter. Your 620 is a comfortable, modern chair, built to last a lifetime and more. The highest-quality materials – many hidden from view – are used throughout to achieve a degree of satisfaction that often surprises",
+            "What our customers say “How delighted we are with the glorious Dieter Rams chair. Now that I have ‘parked’ myself in it for the last couple of days, I can write you with genuine experience that the chair is as comfortable as it is beautiful.”",
+            "Rich heritage Dieter Rams was 30-years-old when he designed the 620 Chair Programme for Vitsœ in 1962. Using pioneering materials and a concept of modular adaptability, Rams created a chair engineered to outlive its owner. Just seven years after it first appeared on the market, 620 was copied. Legal action commenced, and in 1973 the 620 Chair Programme was granted copyright protection. The court substantiated: “The design of this chair is a personal,",
+            "Why 620? The signs are all around us. Nature is showing its contempt for our disrespectful, disposable way of life. Increasingly we have a responsibility to buy fewer items of better quality – and to make them last longer. Ideally we should buy them directly from the makers, where we are sure of the provenance – and the value-for-money. The 620 chair represents the pinnacle of Vitsœ’s six-decade determination to make, sell and support its produc",
+            "Explore the options What appears to be a handsome solitary lounge chair turns out to be a chair programme with multifarious possibilities. Configure your 620"
+          ],
+          "families": [
+            "Start with an lounge chair..."
+          ]
+        },
+        {
+          "id": "web4",
+          "url": "https://www.vitsoe.com/us/621",
+          "title": "621 Table | Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "A nesting pair of side tables in off-white or black. Designed by Dieter Rams in 1962, re-engineered with him in 2014. Made by Vitsœ.",
+            "621 Table | Vitsœ",
+            "621 design history and details How Dieter Rams’s deceptively simple table was re-engineered",
+            "A universal companion A universal companion A nesting pair of off-white 621 Tables, ideal companions to any armchair or sofa",
+            "\"An arrangement of surfaces\" The wherever-you-need-it table Dieter Rams designed the 621 Table for Vitsœ in 1962, not only as the partner to the 620 Chair Programme , but as a series of large and small surfaces that can be used almost universally. The table was re-engineered with Rams in 2014 for modern manufacturing. Tellingly, Rams does not like it called a table; he prefers, \"an arrangement of surfaces.\" Typically, he is correct.",
+            "A meticulous finish A meticulous finish Dieter Rams has spent his career striving to make plastic “a noble and long-living material”. Often he talks about the care and attention taken to achieve a superior surface quality. The precise injection-moulding of the 621 Table is meticulously hand-finished in two coats of finely textured paint that ensure the table has the tactile quality for which Rams is revered with his hand-held devices. The textured surface is anti-static (dust",
+            "Adjustable feet for stability Adjustable feet for stability Rams always intended the table to have adjustable feet, so great care was taken over this addition. The resulting feet can be adjusted to 4mm in height. Even the apparently flat surface of the underside of the foot is, in fact, slightly convex to compensate for a floor's imperfections. The feet can also be removed easily if you habitually use the table turned on its side – or your floor is level. The feet can be adjusted by 1/8 inches i",
+            "Faithfulness Faithfulness The re-engineering started with Rams's original hand-drawn blueprints. 3D-modeling was used to translate them for modern injection-molding techniques. Once modeled, the table's details were 3D-printed to ensure their faithfulness to the original blueprints. Throughout the design process, the hands of Dieter Rams were the ultimate test: within seconds he could relay if any further changes were needed. Ultimately he declared himself “over",
+            "What our customers say What our customers say “The tables look as good as they perform: elegant, simple, adaptable and robust.”",
+            "Surprisingly useful The 621 Table has been designed to fulfil a surprising range of everyday needs. Turned on one side it slides over a sofa to become a tray and arranged in rows it is a table that grows. While it might be tempting, 621 is not intended for use as a stool, step or seat. Buy now",
+            "Dieter Rams designed the 621 Table for Vitsœ in 1962, not only as the partner to the 620 Chair Programme , but as a series of large and small surfaces that can be used almost universally. The table was re-engineered with Rams in 2014 for modern manufacturing.",
+            "Tellingly, Rams does not like it called a table; he prefers, \"an arrangement of surfaces.\" Typically, he is correct.",
+            "Dieter Rams has spent his career striving to make plastic “a noble and long-living material”. Often he talks about the care and attention taken to achieve a superior surface quality.",
+            "The precise injection-moulding of the 621 Table is meticulously hand-finished in two coats of finely textured paint that ensure the table has the tactile quality for which Rams is revered with his hand-held devices.",
+            "Rams always intended the table to have adjustable feet, so great care was taken over this addition.",
+            "The resulting feet can be adjusted to 4mm in height. Even the apparently flat surface of the underside of the foot is, in fact, slightly convex to compensate for a floor's imperfections."
+          ],
+          "families": [
+            "\"An arrangement of surfaces\" The wherever-you-need-it table"
+          ]
+        },
+        {
+          "id": "web5",
+          "url": "https://www.vitsoe.com/us/about",
+          "title": "About us | Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "For more than 65 years Vitsœ has made long-living furniture systems designed by Dieter Rams.",
+            "About us | Vitsœ",
+            "What is Vitsœ? Since 1959 Vitsœ has made long-living furniture, always striving to be better rather than newer",
+            "Ethos For more than 65 years it has been Vitsœ's goal to make long-living furniture. We have consistently stood up to a world that has favored new over better. With single-minded determination we have not only designed and made furniture that lasts for generations but we have striven to support it with our very best customer service. Learn more",
+            "History Vitsœ was the name of the company's founder, Niels Vitsœ. Together with Otto Zapf he established Vitsœ in 1959 to realize the furniture designs of Dieter Rams. Since 1995 the company's worldwide production building has been based in the United Kingdom. Learn more",
+            "Dieter Rams Born in 1932, Dieter Rams is one of the foremost industrial designers of the 20th century. For his entire career Rams has worked almost exclusively for two companies: Braun, the German electrical products company and, to this day, Vitsœ. Today he is cited by a new generation of designers as a key influence on their work that is shaping the 21st century. Learn more",
+            "Good design Vitsœ stands for the inordinate power of good design in everything it does, both in its business and its furniture. Back in the late 1970s Dieter Rams became troubled by the state of the world around him. In response he wrote his ten principles for good design and thereby struck a deep mark in his bench. Learn more Subscribe to our occasional newsletter You will only hear from us when we have something of interest to share. Subscribe",
+            "For more than 65 years it has been Vitsœ's goal to make long-living furniture.",
+            "We have consistently stood up to a world that has favored new over better. With single-minded determination we have not only designed and made furniture that lasts for generations but we have striven to support it with our very best customer service.",
+            "Vitsœ was the name of the company's founder, Niels Vitsœ. Together with Otto Zapf he established Vitsœ in 1959 to realize the furniture designs of Dieter Rams.",
+            "Since 1995 the company's worldwide production building has been based in the United Kingdom.",
+            "Born in 1932, Dieter Rams is one of the foremost industrial designers of the 20th century.",
+            "For his entire career Rams has worked almost exclusively for two companies: Braun, the German electrical products company and, to this day, Vitsœ. Today he is cited by a new generation of designers as a key influence on their work that is shaping the 21st century.",
+            "Vitsœ stands for the inordinate power of good design in everything it does, both in its business and its furniture.",
+            "Back in the late 1970s Dieter Rams became troubled by the state of the world around him. In response he wrote his ten principles for good design and thereby struck a deep mark in his bench.",
+            "You will only hear from us when we have something of interest to share."
+          ],
+          "families": []
+        },
+        {
+          "id": "web6",
+          "url": "https://www.vitsoe.com/us/help/delivery",
+          "title": "Delivery | Payments, delivery & returns | Vitsœ",
+          "accessed": "2026-11-25",
+          "excerpts": [
+            "Learn more about how Vitsoe delivers swiftly and safely.",
+            "Delivery | Payments, delivery & returns | Vitsœ",
+            "Delivery How we deliver safely and securely",
+            "Timing and charges where you live Select your country Choose your country Argentina Australia Austria Bahrain Belgium Brazil Bulgaria Canada China Colombia Costa Rica Croatia Cyprus Czech Republic Denmark Estonia Finland France Georgia Germany Greece Guernsey Hong Kong Hungary Iceland India Indonesia Ireland Italy Japan Jersey Kuwait Latvia Lebanon Lithuania Luxembourg Macao Malaysia Malta Mexico Monaco Mozambique Netherlands New Zealand Nigeria Norway Peru Philippines ",
+            "Important notes Local tax Included – the prices you see already include local tax. Added at checkout – we add local tax, such as VAT or sales tax, once you have given your delivery address. For 606, you will see it in your My Vitsœ account once your planner has prepared your drawing. Paid on arrival – we do not collect local tax with your order. Your country charges it when your order arrives, and the local shipping agent will contact you to arrange pa",
+            "Delivering your order At your door Deliveries always arrive with you on a weekday, Monday to Friday. You will know the date of your delivery in advance, either through your planner or via the courier. The courier will only be able to deliver your parcel to the main entrance of your address; they will not be able to bring the goods inside. We insure your goods for each delivery and take responsibility for the transport of the goods until you sign for them. Th",
+            "Country: Argentina",
+            "Sales tax: Paid on arrival",
+            "Shipping costs: Added at checkout",
+            "Import fees: Paid on arrival",
+            "Transit time: 4 to 6 weeks",
+            "Country: Australia",
+            "Sales tax: Paid on arrival*",
+            "Shipping costs: Included",
+            "Transit time: 9 to 12 weeks",
+            "Sales tax: Included"
+          ],
+          "families": []
+        }
+      ],
+      "gaps": [],
+      "versions": [
+        {
+          "requested": "Rules",
+          "actual": {
+            "method": "rules",
+            "detail": "Rules selected.",
+            "elapsedMs": 3
+          },
+          "placement": null,
+          "rejectedRows": [],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "not established",
+              "offerings": []
+            }
+          },
+          "overview": [
+            "Business activity",
+            "606 Universal Shelving System",
+            "620 Chair Programme",
+            "621 Table",
+            "Start with an lounge chair...",
+            "\"An arrangement of surfaces\" The wherever-you-need-it table"
+          ],
+          "questions": [
+            "For 606 Universal Shelving System, who pays you directly and who ultimately uses it?",
+            "What typically prompts someone to start comparing options for 620 Chair Programme?",
+            "Which alternatives do buyers mention for 606 Universal Shelving System, and what do they compare first?",
+            "What question about 620 Chair Programme would you want an AI assistant to answer accurately for a prospective buyer?",
+            "If we explored that question in a demo, what would make the result worth acting on?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Reload Skip to content Vitsœ Home About us Introduction Ethos History Dieter Rams Good design 606 Universal Shelving System Introduction Gallery Structure Shelves and prices How to start 620 Chair Programme Introduction Configure and buy 621 Table Introduction Configure and buy Search Log in to My Vitsœ Contact us Voice Careers United Kingdom Deutschland / Österreich / Schweiz United States of America / Canada 日本 Europe Rest of World Close Main M",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "606 Universal Shelving System",
+                  "text": "606 Universal Shelving System Intelligent, modular furniture designed by Dieter Rams in 1960 and made by Vitsœ ever since. Start small. Add to it. Reconfigure it. Take it with you when you move… Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "620 Chair Programme",
+                  "text": "620 Chair Programme Start with an armchair. Add another to make a sofa. Partner with a footstool. Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "621 Table",
+                  "text": "621 Table The companion to a Vitsœ armchair… or any chair, bed or sofa. Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Start with an lounge chair...",
+                  "text": "Start with an lounge chair... Low-back lounge chair with feet and castors (linen upholstery: marine)",
+                  "status": "verified",
+                  "sources": [
+                    "web3"
+                  ]
+                },
+                {
+                  "title": "\"An arrangement of surfaces\" The wherever-you-need-it table",
+                  "text": "\"An arrangement of surfaces\" The wherever-you-need-it table Dieter Rams designed the 621 Table for Vitsœ in 1962, not only as the partner to the 620 Chair Programme , but as a series of large and small surfaces that can be used almost universally. The table was re-engineered with Rams in 2014 for modern manufacturing. Tellingly, Rams does not like it called a table; he prefers, \"an arrangement of surfaces.\" Typically, he is correct.",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering 606 Universal Shelving System may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "For 606 Universal Shelving System, who pays you directly and who ultimately uses it?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What typically prompts someone to start comparing options for 620 Chair Programme?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers mention for 606 Universal Shelving System, and what do they compare first?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What question about 620 Chair Programme would you want an AI assistant to answer accurately for a prospective buyer?",
+                  "status": "hypothesis",
+                  "sources": []
+                },
+                {
+                  "title": "Question 5",
+                  "text": "If we explored that question in a demo, what would make the result worth acting on?",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for 606 Universal Shelving System and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            }
+          },
+          "humanEditingMinutes": null
+        },
+        {
+          "requested": "Local AI",
+          "actual": {
+            "method": "ollama",
+            "detail": "Prepared with the installed local model. Omitted 1 model row(s) during validation.",
+            "elapsedMs": 58443,
+            "model": "qwen3.5:9b",
+            "inputTokens": 2432,
+            "outputTokens": 274,
+            "inferenceMs": 58410,
+            "loadedBytes": 6452118812,
+            "vramBytes": 0
+          },
+          "placement": "CPU",
+          "rejectedRows": [
+            {
+              "kind": "family",
+              "row": 3,
+              "check": "label absent from selected passage",
+              "sourceId": "web4",
+              "passageId": "web4.p3",
+              "label": "621 Table",
+              "quote": "621 design history and details How Dieter Rams’s deceptively simple table was re-engineered"
+            }
+          ],
+          "channels": {
+            "B2B": {
+              "status": "not established",
+              "offerings": []
+            },
+            "B2C": {
+              "status": "not established",
+              "offerings": []
+            }
+          },
+          "overview": [
+            "Business activity",
+            "606 Universal Shelving System",
+            "620 Chair Programme",
+            "621 Table",
+            "Start with an lounge chair...",
+            "\"An arrangement of surfaces\" The wherever-you-need-it table"
+          ],
+          "questions": [
+            "Who pays you directly for the 606 Universal Shelving System, and how do they compare it to other modular shelving options before choosing Vitsœ?",
+            "What do people need to know about the 620 Chair Programme's modularity when deciding if it fits their evolving living space needs?",
+            "Which alternatives do buyers compare with the 621 Table when looking for a universal companion surface that adapts to any chair or sofa?",
+            "What would you want an AI assistant to explain about Vitsœ's long-living ethos to convince a buyer seeking furniture that lasts generations?",
+            "What would make a ChatFeatured demo on the 606 system valuable for your team, specifically regarding how customers evaluate its adaptability against competitors?"
+          ],
+          "sections": [
+            {
+              "title": "Company overview",
+              "items": [
+                {
+                  "title": "Business activity",
+                  "text": "Reload Skip to content Vitsœ Home About us Introduction Ethos History Dieter Rams Good design 606 Universal Shelving System Introduction Gallery Structure Shelves and prices How to start 620 Chair Programme Introduction Configure and buy 621 Table Introduction Configure and buy Search Log in to My Vitsœ Contact us Voice Careers United Kingdom Deutschland / Österreich / Schweiz United States of America / Canada 日本 Europe Rest of World Close Main M",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "606 Universal Shelving System",
+                  "text": "606 Universal Shelving System Intelligent, modular furniture designed by Dieter Rams in 1960 and made by Vitsœ ever since. Start small. Add to it. Reconfigure it. Take it with you when you move… Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "620 Chair Programme",
+                  "text": "620 Chair Programme Start with an armchair. Add another to make a sofa. Partner with a footstool. Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "621 Table",
+                  "text": "621 Table The companion to a Vitsœ armchair… or any chair, bed or sofa. Learn more",
+                  "status": "verified",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Start with an lounge chair...",
+                  "text": "Start with an lounge chair... Low-back lounge chair with feet and castors (linen upholstery: marine)",
+                  "status": "verified",
+                  "sources": [
+                    "web3"
+                  ]
+                },
+                {
+                  "title": "\"An arrangement of surfaces\" The wherever-you-need-it table",
+                  "text": "\"An arrangement of surfaces\" The wherever-you-need-it table Dieter Rams designed the 621 Table for Vitsœ in 1962, not only as the partner to the 620 Chair Programme , but as a series of large and small surfaces that can be used almost universally. The table was re-engineered with Rams in 2014 for modern manufacturing. Tellingly, Rams does not like it called a table; he prefers, \"an arrangement of surfaces.\" Typically, he is correct.",
+                  "status": "verified",
+                  "sources": [
+                    "web4"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Competitive landscape",
+              "items": [
+                {
+                  "title": "Competitive evidence needed",
+                  "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "AEO opportunity hypotheses",
+              "items": [
+                {
+                  "title": "Buyer research moment",
+                  "text": "A buyer considering 606 Universal Shelving System may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discovery preparation",
+              "items": [
+                {
+                  "title": "Question 1",
+                  "text": "Who pays you directly for the 606 Universal Shelving System, and how do they compare it to other modular shelving options before choosing Vitsœ?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web1"
+                  ]
+                },
+                {
+                  "title": "Question 2",
+                  "text": "What do people need to know about the 620 Chair Programme's modularity when deciding if it fits their evolving living space needs?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web3"
+                  ]
+                },
+                {
+                  "title": "Question 3",
+                  "text": "Which alternatives do buyers compare with the 621 Table when looking for a universal companion surface that adapts to any chair or sofa?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web4"
+                  ]
+                },
+                {
+                  "title": "Question 4",
+                  "text": "What would you want an AI assistant to explain about Vitsœ's long-living ethos to convince a buyer seeking furniture that lasts generations?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web5"
+                  ]
+                },
+                {
+                  "title": "Question 5",
+                  "text": "What would make a ChatFeatured demo on the 606 system valuable for your team, specifically regarding how customers evaluate its adaptability against competitors?",
+                  "status": "hypothesis",
+                  "sources": [
+                    "web2"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Demo preparation",
+              "items": [
+                {
+                  "title": "Demo direction",
+                  "text": "Select a proposed buyer question for 606 Universal Shelving System and confirm what the buyer wants to investigate in ChatFeatured.",
+                  "status": "hypothesis",
+                  "sources": []
+                }
+              ]
+            },
+            {
+              "title": "Commercial qualification",
+              "items": [
+                {
+                  "title": "Commercial unknown",
+                  "text": "Which buying decision and next action would matter for this account?",
+                  "status": "missing",
+                  "sources": []
+                }
+              ]
+            }
+          ],
+          "buyerEvidence": {
+            "B2B": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "Which requirements put a supplier on the buyer’s shortlist?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            },
+            "B2C": {
+              "status": "not established",
+              "buyers": [],
+              "offerings": [],
+              "salesMotion": "",
+              "unknowns": [
+                "What information helps an individual buyer choose before ordering?"
+              ],
+              "evidence": [],
+              "familyEvidence": []
+            }
+          },
+          "humanEditingMinutes": null
+        }
+      ]
+    }
+  ]
+}

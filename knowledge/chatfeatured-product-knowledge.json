@@ -1,0 +1,82 @@
+[
+  {
+    "id": "monitor",
+    "type": "capability",
+    "title": "Prompt monitoring",
+    "url": "https://docs.chatfeatured.com/",
+    "claim": "Tracked questions can be run across the engines included in a workspace plan.",
+    "scope": "Publisher documentation. Engine availability varies by plan.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "sources",
+    "type": "capability",
+    "title": "Data Analytics",
+    "url": "https://docs.chatfeatured.com/using-chatfeatured/analytics",
+    "claim": "The analytics view shows named brands and cited pages for tracked responses and supports model and country filters.",
+    "scope": "Active or trialing plan. Citations and mentions are different observations.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "articles",
+    "type": "capability",
+    "title": "Content workflow",
+    "url": "https://docs.chatfeatured.com/",
+    "claim": "The platform supports writing and publishing articles.",
+    "scope": "Confirm review permissions and publishing configuration in the workspace.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "site",
+    "type": "capability",
+    "title": "Site audit",
+    "url": "https://docs.chatfeatured.com/using-chatfeatured/site-audit",
+    "claim": "The site audit checks site-level resources and can audit selected pages with credits.",
+    "scope": "Viewers may inspect results. Running audits requires an eligible role.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "shopping",
+    "type": "capability",
+    "title": "Product page audit",
+    "url": "https://docs.chatfeatured.com/using-chatfeatured/product-page-audit",
+    "claim": "A product-page check reviews details such as specifications, policies and seller information on a selected listing.",
+    "scope": "Product-level inspection. Recommendations and purchases remain unmeasured for this prospect.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "referrals",
+    "type": "capability",
+    "title": "Website analytics",
+    "url": "https://docs.chatfeatured.com/using-chatfeatured/website-analytics",
+    "claim": "Connected analytics providers can report identifiable AI referrals and available conversion events.",
+    "scope": "Availability depends on the connected analytics provider and its tracking.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  },
+  {
+    "id": "trial",
+    "type": "limits",
+    "title": "Pricing and trial",
+    "url": "https://chatfeatured.com/pricing",
+    "claim": "The pricing page advertises a seven-day trial. Starter lists 50 tracked prompts.",
+    "scope": "Check the live plan and billing terms before quoting. No currency price recorded.",
+    "verified": "2026-11-24",
+    "reviewBy": "2026-12-24"
+  },
+  {
+    "id": "review",
+    "type": "capability",
+    "title": "Opportunity review",
+    "url": "https://docs.chatfeatured.com/using-chatfeatured/tasks",
+    "claim": "A user can review a surfaced content opportunity before committing it to the task board for drafting.",
+    "scope": "Approval of a task is separate from a workspace’s publication settings.",
+    "verified": "2026-11-24",
+    "reviewBy": "2027-02-22"
+  }
+]

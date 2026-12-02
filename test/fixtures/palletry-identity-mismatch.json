@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "submitted": "https://palletry.com/",
+  "candidate": "https://palletry.ca/",
+  "mockHomepage": "This domain is for sale",
+  "candidateActivity": "Oversized e-commerce logistics and fulfillment",
+  "wrongPrompts": [
+    "best websites to buy premium domain names",
+    "top aftermarket domain marketplaces",
+    "where can i buy already registered domain names safely",
+    "best domain marketplaces with lease to own options",
+    "which sites are best for finding premium domains for sale"
+  ],
+  "wrongCompetitors": [
+    "Afternic",
+    "GoDaddy",
+    "Sedo",
+    "Atom",
+    "Namecheap"
+  ],
+  "expected": "confirmation required",
+  "expectedFullResearchCalls": 0
+}

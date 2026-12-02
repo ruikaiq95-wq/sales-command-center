@@ -1,0 +1,239 @@
+{
+  "description": "Fresh 1.4 prompt replay against the archived public excerpts. The original November 25 model rows were not retained.",
+  "modelStatus": {
+    "ready": true,
+    "model": "qwen3.5:9b",
+    "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "message": "Local AI ready · qwen3.5:9b"
+  },
+  "modelOptions": {
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "num_predict": 1600
+  },
+  "platform": "darwin",
+  "node": "v24.22.1",
+  "ollama": "0.40.18",
+  "transportTimeoutMs": 420000,
+  "accounts": [
+    {
+      "url": "https://www.aloyoga.com/",
+      "company": "Alo Yoga",
+      "actual": {
+        "method": "rules",
+        "detail": "Rules used. Model offering lacks a matching source passage.",
+        "elapsedMs": 76793
+      },
+      "rejectedFamilies": [
+        {
+          "sourceId": "web1",
+          "label": "Sports Bras",
+          "quote": "Shop the best yoga wear & accessories for yoga and working out.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web1",
+          "label": "Shorts",
+          "quote": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web1",
+          "label": "Shoes",
+          "quote": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.ta-hifi.de/",
+      "company": "T+A",
+      "actual": {
+        "method": "rules",
+        "detail": "Rules used. Model offering lacks a matching source passage.",
+        "elapsedMs": 119689
+      },
+      "rejectedFamilies": [
+        {
+          "sourceId": "web2",
+          "label": "Audiosysteme",
+          "quote": "Unser Programm ist sehr umfangreich und besteht aus mehreren Geräteserien für verschiedenste Anforderungen und Ansprüche. Es umfasst höchstwertige Verstärker, Music Player und Einzelbausteine der absoluten Spitzenklas",
+          "failedChecks": [
+            "quote absent from cited source",
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "HV-Serie",
+          "quote": "Sie ist der Entwicklungsträger, aus dem alle anderen Serien abgeleitet werden. Sie ist mit Technologien ausgestattet, über die nur T+A verfügt.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "R-Serie",
+          "quote": "Die richtungsweisenden Technologien und Konzepte entstammen der HV-Serie und wurden auf die kompakte Bauweise der Gehäuse angepasst.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "Serie 200",
+          "quote": "Jedes Gerät dieser Serie kombiniert absolute Spezialisierung als Einzelbaustein mit beeindruckenden Leistungen im Serienverbund.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "Symphonia",
+          "quote": "Dieses Gerät basiert auf 40 Jahren Erfahrung und kombiniert Universalität mit individueller Höchstleistung zu einem Gesamtkunstwerk.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web3",
+          "label": "Solitaire S",
+          "quote": "Alle Solitaire Lautsprecher verbinden Dynamik, Pegelfestigkeit, Feinzeichnung, Natürlichkeit mit verblüffender Spielfreude und audiophiler Abstimmung.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web3",
+          "label": "Criterion",
+          "quote": "Die Criterion Lautsprecher definieren eine komplett eigene Klasse, indem sie die Idee hinter unserer Solitaire Serie mit der neusten Generation unseres seit 40 Jahren weltweit anerkannten Transmissionlinesystems vereinen.",
+          "failedChecks": [
+            "quote absent from cited source"
+          ]
+        },
+        {
+          "sourceId": "web3",
+          "label": "Pulsar",
+          "quote": "Die Speaker für alle, die sich nicht mehr entscheiden wollen müssen, was sie mehr lieben: Technologie, Design oder vor allem Klang.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web4",
+          "label": "Solitaire P",
+          "quote": "Diese Planar-Magnetischen Kopfhörer sind Meisterwerke, die ein technisch überlegenes Konzept mit neuesten Technologien, höchster Fertigungsqualität und typischem T+A Design vereinen.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web4",
+          "label": "Solitaire T",
+          "quote": "Diese dynamischen Kopfhörer folgen keinen Konventionen, sondern setzen eigene Standards: Die Kombination neuester Technologien mit langjähriger Erfahrung macht aus unseren Kopfhörern mehr als audiophile Kopfhörer.",
+          "failedChecks": [
+            "quote absent from cited source",
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web4",
+          "label": "Kopfhörerverstärker",
+          "quote": "Dieser Vollverstärker erfüllt höchste professionelle und audiophile Anforderungen. Das Beste, was einen Kopfhörer antreiben kann.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vitsoe.com/",
+      "company": "Vitsœ",
+      "actual": {
+        "method": "rules",
+        "detail": "Rules used. Model offering lacks a matching source passage.",
+        "elapsedMs": 119989
+      },
+      "rejectedFamilies": [
+        {
+          "sourceId": "web1",
+          "label": "606 Universal Shelving System",
+          "quote": "Intelligent, modular furniture designed by Dieter Rams in 1960 and made by Vitsœ ever since. Start small. Add to it. Reconfigure it.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "606 Universal Shelving System",
+          "quote": "A modular shelving system for your changing life. Start small. Add to it. Take it with you when you move. Reconfigure it.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web1",
+          "label": "620 Chair Programme",
+          "quote": "Start with an armchair. Add another to make a sofa. Partner with a footstool.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web1",
+          "label": "621 Table",
+          "quote": "The companion to a Vitsœ armchair… or any chair, bed or sofa.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web4",
+          "label": "621 Table",
+          "quote": "A nesting pair of side tables in off-white or black. Designed by Dieter Rams in 1962, re-engineered with him in 2014.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "Modular furniture for your changing life",
+          "quote": "Modular furniture for your changing life. The 606 Universal Shelving System is a kit of parts which can evolve and adapt to different environments and spaces.",
+          "failedChecks": [
+            "quote absent from cited source"
+          ]
+        },
+        {
+          "sourceId": "web4",
+          "label": "Universal companion surfaces",
+          "quote": "\"An arrangement of surfaces\" The wherever-you-need-it table Dieter Rams designed the 621 Table for Vitsœ in 1962, not only as the partner to the 620 Chair Programme , but as a series of large and small surfaces that can be used almost universally.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "Adaptable aluminium E-Track system",
+          "quote": "At the core of the 606 Universal Shelving System is the aluminium E-Track. Shelves, cabinets and tables are simply hung with a pin from the E-Tracks – without the need for tools.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        },
+        {
+          "sourceId": "web2",
+          "label": "Timeless design",
+          "quote": "The 606 Universal Shelving System was conceived to be timeless. Its discreet, adaptable design works well and looks good in every conceivable kind of interior, old or new.",
+          "failedChecks": [
+            "label absent from quote"
+          ]
+        }
+      ]
+    }
+  ]
+}

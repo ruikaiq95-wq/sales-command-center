@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "company": "Palletry · identity review",
+  "website": "https://palletry.com/",
+  "notes": "",
+  "sources": [],
+  "sections": [
+    {
+      "title": "Company overview",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Competitive landscape",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "AEO opportunity hypotheses",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Discovery preparation",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        },
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        },
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        },
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        },
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Demo preparation",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Commercial qualification",
+      "items": [
+        {
+          "title": "Await identity confirmation",
+          "text": "Confirm the official logistics business and website before drawing conclusions.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "origin": "example",
+  "researchedAt": "2026-11-24",
+  "identity": {
+    "submitted": "https://palletry.com/",
+    "resolved": "https://palletry.com/",
+    "approved": null,
+    "canonical": null,
+    "state": "conflicting",
+    "name": "Palletry",
+    "activity": "",
+    "reason": "Synthetic regression. The saved report concerns domain marketplaces. It cannot establish the logistics company’s visibility.",
+    "checkedAt": "2026-11-24",
+    "evidence": [],
+    "candidates": [
+      "https://palletry.ca/"
+    ]
+  },
+  "websiteChecks": []
+}

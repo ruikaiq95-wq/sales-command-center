@@ -1,0 +1,14 @@
+Return one JSON object with schemaVersion 1, company, website (approved URL), notes:"", sources, sections, buyerChannels, competitorMap, promptMap and optional coverageNote. Do not include app identity, checks, telemetry, product library or historical records.
+
+sources: [{id,title,url,accessed:"YYYY-MM-DD",publisher?,published?,scope?}]. Use stable short IDs. published may be a year, month or full date. Record actual access dates here. Write facts before citation details and preserve dates intrinsic to the claim.
+
+sections: [{title,items:[{title,text,status,sources:[IDs]}]}]. Use exactly these titles in order: Company overview; Competitive landscape; AEO opportunity hypotheses; Discovery preparation; Demo preparation; Commercial qualification. Exactly five discovery questions. Give the other sections 1–5 concise items, using the structured records for detail. Status is verified, hypothesis, missing or provided. Verified claims require an opened supporting source. Describe unresolved candidates and limitations explicitly.
+
+buyerChannels has B2B and B2C keys. Each has {status,buyers,offerings,salesMotion,evidence:[{sourceId,claim}],unknowns}. buyers and offerings are short string lists. Status is confirmed, plausible, not established or explicitly excluded. Confirmation and exclusion require relevant first-party evidence. For plausible channels give a validation question. For each confirmed channel include:
+- category: short evidenced umbrella category.
+- familyEvidence: [{offering,buyers:[labels],sources:[IDs]}]. Use exact labels from that channel. Each family needs its own prospect source, which may be a shared catalogue page.
+- prep: {buyer,offering,sources,openers:[two questions],moment,mechanism,outcome,unknown,question,demoPrompt}. Use one exact buyer and family label, cite its prospect source, identify a hypothetical purchasing moment, possible mechanism and outcome. Include a tailored question to test the uncertainty. demoPrompt matches a question in promptMap.
+
+competitorMap: [{name,relationship,reason,overlaps:[{channel,offerings:[exact family labels]}],sources:[IDs]}]. Relationship is direct, category-specific or adjacent/substitute. Include the relevant prospect family references and a source documenting the alternative. Scope each overlap to the confirmed channel. Keep unverified candidates in narrative only.
+
+promptMap: [{channel,text,stage,branded,buyer,offering,families:[exact family labels],geography,rationale,priority,sources:[IDs],competitor?}]. Use a confirmed buyer label, first-party family references and a short qualitative priority reason. Leave geography empty unless supported. If comparing a competitor, use its exact mapped name and cite the alternative as well. Put the most commercially useful questions first. A sparse account may warrant fewer. coverageNote is one short account-specific limitation. Omit unsupported optional content. Return JSON only.

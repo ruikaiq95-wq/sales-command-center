@@ -1,0 +1,52 @@
+{
+  "date": null,
+  "account": null,
+  "website": null,
+  "offeringScope": null,
+  "intendedIdentity": null,
+  "sourceChecks": [],
+  "expectedChannels": {
+    "B2B": null,
+    "B2C": null
+  },
+  "arm": null,
+  "model": null,
+  "effort": null,
+  "coldOrRepeat": null,
+  "elapsedSeconds": null,
+  "humanActiveSeconds": null,
+  "retrievalSeconds": null,
+  "inputTokens": null,
+  "cachedInputTokens": null,
+  "outputTokens": null,
+  "reasoningTokens": null,
+  "searchActions": null,
+  "identityCorrect": null,
+  "channelMisses": null,
+  "channelFalsePositives": null,
+  "failed": null,
+  "claimReview": {
+    "supported": null,
+    "unsupported": null,
+    "ambiguous": null,
+    "notChecked": null
+  },
+  "ratings": {
+    "competitors": null,
+    "buyingMoments": null,
+    "marketFit": null,
+    "discovery": null,
+    "demoUsefulness": null
+  },
+  "corrections": [],
+  "unsupportedPromises": [],
+  "reviewerNotes": null,
+  "requestedEffort": null,
+  "configuredEffort": null,
+  "reportedEffort": null,
+  "officialFamilies": [],
+  "coveredFamilies": [],
+  "unsupportedOverlaps": [],
+  "channelInconsistencies": [],
+  "repeatedPrompts": []
+}

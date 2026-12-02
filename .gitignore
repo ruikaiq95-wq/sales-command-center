@@ -1,0 +1,6 @@
+data/
+*.log
+local-research-benchmark-*.json
+docs/visuals/
+.DS_Store
+Thumbs.db

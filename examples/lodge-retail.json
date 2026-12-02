@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "company": "Lodge Cast Iron · retail shop",
+  "website": "https://www.lodgecastiron.com/",
+  "notes": "",
+  "sources": [
+    {
+      "id": "skillets",
+      "title": "Lodge Cast Iron · Skillets",
+      "url": "https://www.lodgecastiron.com/collections/skillets",
+      "accessed": "2026-11-24"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Company overview",
+      "items": [
+        {
+          "title": "Retail offering",
+          "text": "The Lodge online store sells cast iron skillets directly to shoppers. Its skillet collection lists sizes, materials and prices and links to checkout.",
+          "status": "verified",
+          "sources": [
+            "skillets"
+          ]
+        },
+        {
+          "title": "Example scope",
+          "text": "This example covers the public retail shop. The share of sales from other channels is unknown.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Competitive landscape",
+      "items": [
+        {
+          "title": "Comparison set",
+          "text": "Ask which other skillets or brands shoppers compare. A competitor shortlist has not been established.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "AEO opportunity hypotheses",
+      "items": [
+        {
+          "title": "Product comparison",
+          "text": "A first-time shopper might ask how size or material affects their choice of skillet. Which comparison would the team want to explore?",
+          "status": "hypothesis",
+          "sources": [
+            "skillets"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discovery preparation",
+      "items": [
+        {
+          "title": "Business challenge",
+          "text": "What questions do first-time shoppers ask when choosing a skillet?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Commercial value",
+          "text": "Which action would tell you a comparison helped a shopper choose?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Existing workflow",
+          "text": "How does the retail team learn where new customers first discovered the store?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Decision criteria",
+          "text": "What evidence would justify testing a product comparison page?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Buying process",
+          "text": "Who would own a small test and when would they review the results?",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Demo preparation",
+      "items": [
+        {
+          "title": "Suggested demo path",
+          "text": "Pick one skillet comparison question with the buyer. Use sample results to discuss which product details a shopper would need.",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Commercial qualification",
+      "items": [
+        {
+          "title": "Attribution",
+          "text": "Confirm whether a product-page visit can be connected to a later order and which channels the store can identify.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

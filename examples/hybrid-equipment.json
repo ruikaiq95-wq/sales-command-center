@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "company": "Ridgefield Equipment",
+  "website": "https://ridgefield.example",
+  "notes": "",
+  "sources": [
+    {
+      "id": "trade",
+      "title": "Commercial program · synthetic fixture",
+      "url": "https://ridgefield.example/trade",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "shop",
+      "title": "Residential store · synthetic fixture",
+      "url": "https://ridgefield.example/shop",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "cedar",
+      "title": "Cedar Facility Supply catalogue · synthetic fixture",
+      "url": "https://cedar.example/catalogue",
+      "accessed": "2026-11-24",
+      "scope": "Fictional alternative for the B2B exercise"
+    },
+    {
+      "id": "birch",
+      "title": "Birch Home Fitness catalogue · synthetic fixture",
+      "url": "https://birch.example/catalogue",
+      "accessed": "2026-11-24",
+      "scope": "Fictional alternative for the B2C exercise"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Company overview",
+      "items": [
+        {
+          "title": "Commercial program",
+          "text": "Ridgefield supplies commercial strength equipment to gyms through a volume quote program.",
+          "status": "verified",
+          "sources": [
+            "trade"
+          ]
+        },
+        {
+          "title": "Residential store",
+          "text": "Ridgefield sells adjustable training benches directly to individuals through its online store.",
+          "status": "verified",
+          "sources": [
+            "shop"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Competitive landscape",
+      "items": [
+        {
+          "title": "Supplier comparison",
+          "text": "Ask which suppliers appear on a facility buyer’s shortlist.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "AEO opportunity hypotheses",
+      "items": [
+        {
+          "title": "Two buying moments",
+          "text": "A facility operator may compare procurement options. A home buyer may compare bench configurations.",
+          "status": "hypothesis",
+          "sources": [
+            "trade",
+            "shop"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discovery preparation",
+      "items": [
+        {
+          "title": "Challenge",
+          "text": "Which buyer group should we discuss first?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Value",
+          "text": "Which customer action would matter most?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Workflow",
+          "text": "How do you learn where customers first heard about your equipment?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Decision",
+          "text": "What would make a comparison useful to a buyer?",
+          "status": "hypothesis",
+          "sources": []
+        },
+        {
+          "title": "Timing",
+          "text": "Who would review evidence from a small test?",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Demo preparation",
+      "items": [
+        {
+          "title": "Proposed demo",
+          "text": "Select a supplier or product comparison with the buyer and inspect sample sources.",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Commercial qualification",
+      "items": [
+        {
+          "title": "Attribution",
+          "text": "Confirm who owns quote requests and shop order attribution.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "origin": "example",
+  "researchedAt": "2026-11-24",
+  "identity": {
+    "submitted": "https://ridgefield.example",
+    "resolved": "https://ridgefield.example",
+    "approved": "https://ridgefield.example",
+    "canonical": null,
+    "state": "supported",
+    "name": "Ridgefield Equipment",
+    "activity": "Manufactures strength equipment and training benches.",
+    "reason": "Simulated company pages describe its commercial and residential programs.",
+    "checkedAt": "2026-11-24",
+    "evidence": [
+      {
+        "url": "https://ridgefield.example/trade",
+        "title": "Synthetic trade program",
+        "excerpt": "Strength equipment for fitness facilities."
+      }
+    ],
+    "candidates": []
+  },
+  "buyerChannels": {
+    "B2B": {
+      "status": "confirmed",
+      "buyers": [
+        "commercial gym operators"
+      ],
+      "offerings": [
+        "commercial strength equipment"
+      ],
+      "salesMotion": "volume quote",
+      "evidence": [
+        {
+          "sourceId": "trade",
+          "claim": "Ridgefield supplies commercial strength equipment to gyms through a volume quote program."
+        }
+      ],
+      "unknowns": [
+        "What criteria decide which suppliers receive a request for a quote?"
+      ],
+      "familyEvidence": [
+        {
+          "offering": "commercial strength equipment",
+          "buyers": [
+            "commercial gym operators"
+          ],
+          "sources": [
+            "trade"
+          ]
+        }
+      ],
+      "category": "commercial strength equipment",
+      "prep": {
+        "buyer": "commercial gym operators",
+        "offering": "commercial strength equipment",
+        "sources": [
+          "trade"
+        ],
+        "openers": [
+          "When an operator plans a strength-floor refit, how do suppliers get onto the quote list?",
+          "Which equipment requirements do operators compare before they contact your team?"
+        ],
+        "moment": "Gym operators sourcing commercial strength equipment may compare suppliers before issuing a volume quote request.",
+        "mechanism": "A supplier comparison in an AI-assisted shortlist could influence which catalogues a facility manager opens.",
+        "outcome": "A qualified facility quote request.",
+        "unknown": "How facility operators build their quote lists.",
+        "question": "Which information moved the last facility buyer from comparison to requesting a volume quote?",
+        "demoPrompt": "Which suppliers should commercial gym operators consider for commercial strength equipment?"
+      }
+    },
+    "B2C": {
+      "status": "confirmed",
+      "buyers": [
+        "home gym owners"
+      ],
+      "offerings": [
+        "adjustable training benches"
+      ],
+      "salesMotion": "online store order",
+      "evidence": [
+        {
+          "sourceId": "shop",
+          "claim": "Ridgefield sells adjustable training benches directly to individuals through its online store."
+        }
+      ],
+      "unknowns": [
+        "Which product details help a shopper choose a bench?"
+      ],
+      "familyEvidence": [
+        {
+          "offering": "adjustable training benches",
+          "buyers": [
+            "home gym owners"
+          ],
+          "sources": [
+            "shop"
+          ]
+        }
+      ],
+      "category": "adjustable training benches",
+      "prep": {
+        "buyer": "home gym owners",
+        "offering": "adjustable training benches",
+        "sources": [
+          "shop"
+        ],
+        "openers": [
+          "What do home buyers ask about a bench before adding it to their cart?",
+          "Which listing details help a shopper choose a bench for a small room?"
+        ],
+        "moment": "Home gym owners comparing adjustable training benches may check space requirements before visiting a listing.",
+        "mechanism": "An AI-assisted product comparison could lead a shopper to inspect the bench specifications on the product page.",
+        "outcome": "A product-page visit followed by a possible order.",
+        "unknown": "Which bench details shoppers use to narrow the options.",
+        "question": "How did the last first-time customer decide the bench fit their space?",
+        "demoPrompt": "Which product specifications should I check before ordering adjustable training benches?"
+      }
+    }
+  },
+  "websiteChecks": [
+    {
+      "kind": "Homepage",
+      "url": "https://ridgefield.example",
+      "status": "observed",
+      "detail": "Synthetic response. Commercial and residential programs appear in the fixture.",
+      "httpStatus": 200,
+      "checkedAt": "2026-11-24"
+    }
+  ],
+  "coverageNote": "Synthetic trade and retail programme pages cover two buying motions. Confirm additional equipment lines in discovery.",
+  "competitorMap": [
+    {
+      "name": "Cedar Facility Supply",
+      "relationship": "category-specific",
+      "overlaps": [
+        {
+          "channel": "B2B",
+          "offerings": [
+            "commercial strength equipment"
+          ]
+        }
+      ],
+      "reason": "Both fixture catalogues offer strength equipment to facilities requesting quotes.",
+      "sources": [
+        "trade",
+        "cedar"
+      ]
+    },
+    {
+      "name": "Birch Home Fitness",
+      "relationship": "category-specific",
+      "overlaps": [
+        {
+          "channel": "B2C",
+          "offerings": [
+            "adjustable training benches"
+          ]
+        }
+      ],
+      "reason": "Both fixture shops list adjustable benches for individual buyers.",
+      "sources": [
+        "shop",
+        "birch"
+      ]
+    }
+  ],
+  "promptMap": [
+    {
+      "channel": "B2B",
+      "buyer": "commercial gym operators",
+      "offering": "commercial strength equipment",
+      "families": [
+        "commercial strength equipment"
+      ],
+      "sources": [
+        "trade"
+      ],
+      "stage": "Supplier discovery",
+      "text": "Which suppliers should commercial gym operators consider for commercial strength equipment?",
+      "branded": false,
+      "geography": "",
+      "rationale": "Start with the decision that precedes a quote or order.",
+      "priority": "Discuss supplier selection in discovery."
+    },
+    {
+      "channel": "B2B",
+      "buyer": "commercial gym operators",
+      "offering": "commercial strength equipment",
+      "families": [
+        "commercial strength equipment"
+      ],
+      "sources": [
+        "trade"
+      ],
+      "stage": "Requirements",
+      "text": "What strength-floor requirements should a facility include in a volume quote request?",
+      "branded": false,
+      "geography": "",
+      "rationale": "Explore a second buying stage.",
+      "priority": "Discuss supplier selection in discovery."
+    },
+    {
+      "channel": "B2B",
+      "buyer": "commercial gym operators",
+      "offering": "commercial strength equipment",
+      "families": [
+        "commercial strength equipment"
+      ],
+      "sources": [
+        "trade"
+      ],
+      "stage": "Brand evaluation",
+      "text": "What should I ask Ridgefield Equipment before requesting a facility quote?",
+      "branded": true,
+      "geography": "",
+      "rationale": "Use after the buyer has identified a specific option.",
+      "priority": "Discuss supplier selection in discovery."
+    },
+    {
+      "channel": "B2C",
+      "buyer": "home gym owners",
+      "offering": "adjustable training benches",
+      "families": [
+        "adjustable training benches"
+      ],
+      "sources": [
+        "shop"
+      ],
+      "stage": "Product requirements",
+      "text": "Which product specifications should I check before ordering adjustable training benches?",
+      "branded": false,
+      "geography": "",
+      "rationale": "Start with the decision that precedes a quote or order.",
+      "priority": "Discuss the residential purchase in discovery."
+    },
+    {
+      "channel": "B2C",
+      "buyer": "home gym owners",
+      "offering": "adjustable training benches",
+      "families": [
+        "adjustable training benches"
+      ],
+      "sources": [
+        "shop"
+      ],
+      "stage": "Category discovery",
+      "text": "Which brands should I consider for an adjustable bench in a home gym?",
+      "branded": false,
+      "geography": "",
+      "rationale": "Explore a second buying stage.",
+      "priority": "Discuss the residential purchase in discovery."
+    },
+    {
+      "channel": "B2C",
+      "buyer": "home gym owners",
+      "offering": "adjustable training benches",
+      "families": [
+        "adjustable training benches"
+      ],
+      "sources": [
+        "shop"
+      ],
+      "stage": "Brand evaluation",
+      "text": "What should I check about Ridgefield Equipment’s bench before placing an order?",
+      "branded": true,
+      "geography": "",
+      "rationale": "Use after the buyer has identified a specific option.",
+      "priority": "Discuss the residential purchase in discovery."
+    }
+  ]
+}

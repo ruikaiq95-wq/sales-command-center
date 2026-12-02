@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "company": "Alo Yoga",
+  "website": "https://alo-fixture.example.com/",
+  "notes": "",
+  "sources": [
+    {
+      "id": "women",
+      "title": "women’s yoga apparel · fictional evidence",
+      "url": "https://alo-fixture.example.com/women",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "men",
+      "title": "men’s clothing · fictional evidence",
+      "url": "https://alo-fixture.example.com/men",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "lounge",
+      "title": "loungewear · fictional evidence",
+      "url": "https://alo-fixture.example.com/lounge",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "gear",
+      "title": "yoga equipment · fictional evidence",
+      "url": "https://alo-fixture.example.com/gear",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "shoes",
+      "title": "footwear · fictional evidence",
+      "url": "https://alo-fixture.example.com/shoes",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "accessories",
+      "title": "accessories · fictional evidence",
+      "url": "https://alo-fixture.example.com/accessories",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "care",
+      "title": "personal care · fictional evidence",
+      "url": "https://alo-fixture.example.com/care",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "lulu",
+      "title": "lululemon · fictional evidence",
+      "url": "https://lulu.example/lulu",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "vuori",
+      "title": "Vuori · fictional evidence",
+      "url": "https://vuori.example/vuori",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    },
+    {
+      "id": "manduka",
+      "title": "Manduka · fictional evidence",
+      "url": "https://manduka.example/manduka",
+      "accessed": "2026-11-24",
+      "publisher": "Fixture catalogue",
+      "scope": "Synthetic regression only"
+    }
+  ],
+  "buyerChannels": {
+    "B2C": {
+      "status": "confirmed",
+      "buyers": [
+        "individual shoppers"
+      ],
+      "offerings": [
+        "women’s yoga apparel",
+        "men’s clothing",
+        "loungewear",
+        "yoga equipment",
+        "footwear",
+        "accessories",
+        "personal care"
+      ],
+      "salesMotion": "direct online checkout",
+      "evidence": [
+        {
+          "sourceId": "women",
+          "claim": "The synthetic shop lists women’s yoga apparel for individual shoppers."
+        },
+        {
+          "sourceId": "men",
+          "claim": "The synthetic shop lists men’s clothing for individual shoppers."
+        },
+        {
+          "sourceId": "lounge",
+          "claim": "The synthetic shop lists loungewear for individual shoppers."
+        },
+        {
+          "sourceId": "gear",
+          "claim": "The synthetic shop lists yoga equipment for individual shoppers."
+        },
+        {
+          "sourceId": "shoes",
+          "claim": "The synthetic shop lists footwear for individual shoppers."
+        },
+        {
+          "sourceId": "accessories",
+          "claim": "The synthetic shop lists accessories for individual shoppers."
+        },
+        {
+          "sourceId": "care",
+          "claim": "The synthetic shop lists personal care for individual shoppers."
+        }
+      ],
+      "unknowns": [
+        "Which families do shoppers compare across brands?"
+      ],
+      "category": "yoga and lifestyle products",
+      "familyEvidence": [
+        {
+          "offering": "women’s yoga apparel",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "women"
+          ]
+        },
+        {
+          "offering": "men’s clothing",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "men"
+          ]
+        },
+        {
+          "offering": "loungewear",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "lounge"
+          ]
+        },
+        {
+          "offering": "yoga equipment",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "gear"
+          ]
+        },
+        {
+          "offering": "footwear",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "shoes"
+          ]
+        },
+        {
+          "offering": "accessories",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "accessories"
+          ]
+        },
+        {
+          "offering": "personal care",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "care"
+          ]
+        }
+      ]
+    },
+    "B2B": {
+      "status": "not established",
+      "buyers": [],
+      "offerings": [],
+      "salesMotion": "",
+      "evidence": [],
+      "unknowns": []
+    }
+  },
+  "competitorMap": [
+    {
+      "name": "lululemon",
+      "relationship": "category-specific",
+      "overlaps": [
+        {
+          "channel": "B2C",
+          "offerings": [
+            "women’s yoga apparel",
+            "men’s clothing"
+          ]
+        }
+      ],
+      "reason": "Both fixture catalogues list women’s yoga apparel and men’s clothing for individual buyers.",
+      "sources": [
+        "women",
+        "men",
+        "lulu"
+      ]
+    },
+    {
+      "name": "Vuori",
+      "relationship": "category-specific",
+      "overlaps": [
+        {
+          "channel": "B2C",
+          "offerings": [
+            "men’s clothing",
+            "loungewear"
+          ]
+        }
+      ],
+      "reason": "Both fixture catalogues list men’s clothing and loungewear for individual buyers.",
+      "sources": [
+        "men",
+        "lounge",
+        "vuori"
+      ]
+    },
+    {
+      "name": "Manduka",
+      "relationship": "category-specific",
+      "overlaps": [
+        {
+          "channel": "B2C",
+          "offerings": [
+            "yoga equipment"
+          ]
+        }
+      ],
+      "reason": "Both fixture catalogues list yoga equipment for individual buyers.",
+      "sources": [
+        "gear",
+        "manduka"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Company overview",
+      "items": [
+        {
+          "title": "Catalogue",
+          "text": "Alo Yoga offers yoga apparel, equipment, footwear and other lifestyle products to individual shoppers.",
+          "status": "verified",
+          "sources": [
+            "women",
+            "men",
+            "lounge",
+            "gear",
+            "shoes",
+            "accessories",
+            "care"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Competitive landscape",
+      "items": [
+        {
+          "title": "Context",
+          "text": "The synthetic alternative catalogues cover different product families.",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AEO opportunity hypotheses",
+      "items": [
+        {
+          "title": "Context",
+          "text": "Shoppers may compare equipment requirements before ordering.",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discovery preparation",
+      "items": [
+        {
+          "title": "Discovery",
+          "text": "Which families matter for the next demo?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        },
+        {
+          "title": "Discovery",
+          "text": "How do shoppers pick a shortlist?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        },
+        {
+          "title": "Discovery",
+          "text": "Which sources do buyers trust?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        },
+        {
+          "title": "Discovery",
+          "text": "What details help a shopper choose?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        },
+        {
+          "title": "Discovery",
+          "text": "Which action would the merchandising team want to understand?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Demo preparation",
+      "items": [
+        {
+          "title": "Context",
+          "text": "Use one proposed equipment question in the demo.",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Commercial qualification",
+      "items": [
+        {
+          "title": "Context",
+          "text": "Which family is commercially important to validate first?",
+          "status": "hypothesis",
+          "sources": [
+            "gear"
+          ]
+        }
+      ]
+    }
+  ],
+  "coverageNote": "This mocked catalogue is a sample for testing. Its ranges and competitor overlaps do not describe a current audited catalogue."
+}

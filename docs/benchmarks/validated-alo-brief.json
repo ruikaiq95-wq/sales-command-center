@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "company": "Alo Yoga",
+  "website": "https://www.aloyoga.com/",
+  "mode": "local",
+  "preparation": {
+    "method": "ollama",
+    "detail": "Prepared with the installed local model. Omitted 3 model row(s) during validation. Rules supplied the remaining discovery questions.",
+    "elapsedMs": 59586,
+    "model": "qwen3.5:9b",
+    "inputTokens": 1260,
+    "outputTokens": 333,
+    "inferenceMs": 59545,
+    "loadedBytes": 6452118812,
+    "vramBytes": 0
+  },
+  "buyerChannels": {
+    "B2B": {
+      "status": "not established",
+      "buyers": [],
+      "offerings": [],
+      "salesMotion": "",
+      "unknowns": [
+        "Which requirements put a supplier on the buyer’s shortlist?"
+      ],
+      "evidence": [],
+      "familyEvidence": []
+    },
+    "B2C": {
+      "status": "confirmed",
+      "buyers": [
+        "individual shoppers"
+      ],
+      "offerings": [
+        "Tops",
+        "Leggings",
+        "Sports Bras",
+        "Shorts",
+        "Shoes",
+        "Pants",
+        "Jackets",
+        "Accessories",
+        "Sweatshirts",
+        "Outerwear"
+      ],
+      "salesMotion": "direct consumer purchasing",
+      "unknowns": [
+        "What information helps an individual buyer choose before ordering?"
+      ],
+      "evidence": [
+        {
+          "sourceId": "web1",
+          "claim": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com."
+        }
+      ],
+      "familyEvidence": [
+        {
+          "offering": "Tops",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Leggings",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Sports Bras",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Shorts",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Shoes",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Pants",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Jackets",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Accessories",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Sweatshirts",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "offering": "Outerwear",
+          "buyers": [
+            "individual shoppers"
+          ],
+          "sources": [
+            "web1"
+          ]
+        }
+      ]
+    }
+  },
+  "coverageNote": "Reviewed 6 official pages. Offering coverage follows the available excerpts.",
+  "sources": [
+    {
+      "id": "web1",
+      "title": "ALO | 30% Off Sitewide",
+      "url": "https://www.aloyoga.com/",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+        "ALO | 30% Off Sitewide",
+        "NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now",
+        "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+        "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+        "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next"
+      ]
+    },
+    {
+      "id": "web2",
+      "title": "Tops | 30% Off Sitewide | ALO",
+      "url": "https://www.aloyoga.com/collections/tops",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Discover women s workout tops, tanks, tees and long-sleeve activewear designed for training, yoga and everyday wear.",
+        "Tops | 30% Off Sitewide | ALO"
+      ]
+    },
+    {
+      "id": "web3",
+      "title": "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO",
+      "url": "https://www.aloyoga.com/collections/womens-sweatshirts-hoodies",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Shop ALO women s hoodies and sweatshirts. Cropped styles, buttery-soft oversized pullovers and zip-ups designed for layering from studio to street",
+        "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO"
+      ]
+    },
+    {
+      "id": "web4",
+      "title": "Leggings for Women | 30% Off Sitewide | ALO",
+      "url": "https://www.aloyoga.com/collections/womens-leggings",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Shop women s yoga leggings at ALO. High-waist, flare, 7/8 and capri styles in Airbrush, Airlift and ALO Softsculpt. Find your perfect pair.",
+        "Leggings for Women | 30% Off Sitewide | ALO"
+      ]
+    },
+    {
+      "id": "web5",
+      "title": "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO",
+      "url": "https://www.aloyoga.com/collections/womens-jackets",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Layer up in premium women s jackets and outerwear. Shop street-ready puffers, sleek trench coats, bomber jackets, and active zip-ups.",
+        "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO"
+      ]
+    },
+    {
+      "id": "web6",
+      "title": "Pants & Trousers for Women | 30% Off Sitewide | ALO",
+      "url": "https://www.aloyoga.com/collections/pants",
+      "accessed": "2026-11-25",
+      "excerpts": [
+        "Transition effortlessly from studio to street. Shop ALO women s wide-leg pants, trousers and lounge styles in premium fabrics designed for every occasion.",
+        "Pants & Trousers for Women | 30% Off Sitewide | ALO"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Company overview",
+      "items": [
+        {
+          "title": "Business activity",
+          "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Tops",
+          "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Leggings",
+          "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Sports Bras",
+          "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Shorts",
+          "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Shoes",
+          "text": "TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Pants",
+          "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Jackets",
+          "text": "Women's Men's Last Few Gifts Best sellers New In Sets Shoes Pants Jackets Accessories NEW TO ALO? Women's Men's Last Few Shoes Shorts New In Best sellers Sets Gifts Sports Bras Pants Leggings Accessories NEW TO ALO? SHOP NOW Previous Next Join Now Shop Now TRENDING NOW New Arrivals Sweatshirts Outerwear Pants TRENDING NOW Pants Tops Sweatshirts Shoes Shop Gifts SHOP Gifts Previous Next",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Accessories",
+          "text": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Sweatshirts",
+          "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Outerwear",
+          "text": "TRENDING NOW New Arrivals Sweatshirts Outerwear Pants",
+          "status": "verified",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Sweatshirts & Hoodies",
+          "text": "Sweatshirts & Hoodies for Women | 30% Off Sitewide | ALO",
+          "status": "verified",
+          "sources": [
+            "web3"
+          ]
+        },
+        {
+          "title": "Jackets & Coats",
+          "text": "Outerwear | Jackets & Coats for Women | 30% Off Sitewide | ALO",
+          "status": "verified",
+          "sources": [
+            "web5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Competitive landscape",
+      "items": [
+        {
+          "title": "Competitive evidence needed",
+          "text": "Confirm the alternative’s own offering and paying buyers before recording a supported overlap.",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "AEO opportunity hypotheses",
+      "items": [
+        {
+          "title": "Buyer research moment",
+          "text": "A buyer considering Tops may compare requirements before contacting a seller. Confirm the actual research path in discovery.",
+          "status": "hypothesis",
+          "sources": [
+            "web1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discovery preparation",
+      "items": [
+        {
+          "title": "Question 1",
+          "text": "Which of your buyers discover celeb-approved yoga pants or wear-tested leggings when searching for studio-to-street activewear?",
+          "status": "hypothesis",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Question 2",
+          "text": "What do people need to know about Airbrush and Airlift fabric technologies before choosing Alo Yoga's high-waist leggings?",
+          "status": "hypothesis",
+          "sources": [
+            "web4"
+          ]
+        },
+        {
+          "title": "Question 3",
+          "text": "Which alternatives do buyers compare with Alo's wide-leg trousers when transitioning from studio workouts to street style?",
+          "status": "hypothesis",
+          "sources": [
+            "web6"
+          ]
+        },
+        {
+          "title": "Question 4",
+          "text": "What would you want an AI assistant to explain about the difference between wear-tested fit and standard sizing for your leggings?",
+          "status": "hypothesis",
+          "sources": [
+            "web1"
+          ]
+        },
+        {
+          "title": "Question 5",
+          "text": "If we explored that question in a demo, what would make the result worth acting on?",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Demo preparation",
+      "items": [
+        {
+          "title": "Demo direction",
+          "text": "Select a proposed buyer question for Tops and confirm what the buyer wants to investigate in ChatFeatured.",
+          "status": "hypothesis",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "title": "Commercial qualification",
+      "items": [
+        {
+          "title": "Commercial unknown",
+          "text": "Which buying decision and next action would matter for this account?",
+          "status": "missing",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "notes": "",
+  "origin": "local",
+  "id": "df8003a0-ffb2-436c-99f6-ed68b6e14ec5",
+  "createdAt": "2026-11-26T15:47:32.929Z",
+  "updatedAt": "2026-11-26T15:47:32.929Z",
+  "researchedAt": "2026-11-26T15:47:32.929Z",
+  "identity": {
+    "name": "Alo Yoga",
+    "activity": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com.",
+    "state": "supported",
+    "submitted": "https://www.aloyoga.com/",
+    "resolved": "https://www.aloyoga.com/",
+    "approved": "https://www.aloyoga.com/",
+    "canonical": null,
+    "reason": "Replayed the identity and sources from a public benchmark.",
+    "checkedAt": "2026-11-25",
+    "evidence": [
+      {
+        "url": "https://www.aloyoga.com/",
+        "title": "ALO | 30% Off Sitewide",
+        "excerpt": "Shop the best yoga wear & accessories for yoga and working out. Wear-tested by yogis for the best fit. Shop celeb-approved yoga pants, workout tights, leggings, capris & lounge for women & men at aloyoga.com."
+      }
+    ],
+    "candidates": [],
+    "originalInput": "https://www.aloyoga.com/"
+  },
+  "websiteChecks": [],
+  "productFacts": [
+    {
+      "id": "monitor",
+      "url": "https://docs.chatfeatured.com/",
+      "title": "Prompt monitoring",
+      "claim": "Tracked questions can be run across the engines included in a workspace plan.",
+      "scope": "Publisher documentation. Engine availability varies by plan.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "sources",
+      "url": "https://docs.chatfeatured.com/using-chatfeatured/analytics",
+      "title": "Data Analytics",
+      "claim": "The analytics view shows named brands and cited pages for tracked responses and supports model and country filters.",
+      "scope": "Active or trialing plan. Citations and mentions are different observations.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "articles",
+      "url": "https://docs.chatfeatured.com/",
+      "title": "Content workflow",
+      "claim": "The platform supports writing and publishing articles.",
+      "scope": "Confirm review permissions and publishing configuration in the workspace.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "site",
+      "url": "https://docs.chatfeatured.com/using-chatfeatured/site-audit",
+      "title": "Site audit",
+      "claim": "The site audit checks site-level resources and can audit selected pages with credits.",
+      "scope": "Viewers may inspect results. Running audits requires an eligible role.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "shopping",
+      "url": "https://docs.chatfeatured.com/using-chatfeatured/product-page-audit",
+      "title": "Product page audit",
+      "claim": "A product-page check reviews details such as specifications, policies and seller information on a selected listing.",
+      "scope": "Product-level inspection. Recommendations and purchases remain unmeasured for this prospect.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "referrals",
+      "url": "https://docs.chatfeatured.com/using-chatfeatured/website-analytics",
+      "title": "Website analytics",
+      "claim": "Connected analytics providers can report identifiable AI referrals and available conversion events.",
+      "scope": "Availability depends on the connected analytics provider and its tracking.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    },
+    {
+      "id": "trial",
+      "url": "https://chatfeatured.com/pricing",
+      "title": "Pricing and trial",
+      "claim": "The pricing page advertises a seven-day trial. Starter lists 50 tracked prompts.",
+      "scope": "Check the live plan and billing terms before quoting. No currency price recorded.",
+      "verified": "2026-11-24",
+      "reviewBy": "2026-12-24",
+      "type": "limits"
+    },
+    {
+      "id": "review",
+      "url": "https://docs.chatfeatured.com/using-chatfeatured/tasks",
+      "title": "Opportunity review",
+      "claim": "A user can review a surfaced content opportunity before committing it to the task board for drafting.",
+      "scope": "Approval of a task is separate from a workspace’s publication settings.",
+      "verified": "2026-11-24",
+      "reviewBy": "2027-02-22",
+      "type": "capability"
+    }
+  ]
+}

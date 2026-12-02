@@ -1,0 +1,191 @@
+[
+  {
+    "host": "wlmouse.com",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "competitors": [
+      {
+        "name": "Logitech G",
+        "product": "PRO X SUPERLIGHT 2",
+        "url": "https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse.910-006628",
+        "claim": "Logitech markets PRO X SUPERLIGHT 2 as a wireless gaming mouse designed with professional gamers."
+      },
+      {
+        "name": "Razer",
+        "product": "Viper V3 Pro",
+        "url": "https://www.razer.com/gaming-mice/razer-viper-v3-pro",
+        "claim": "Razer markets Viper V3 Pro as a lightweight wireless esports mouse."
+      },
+      {
+        "name": "Finalmouse",
+        "product": "UltralightX",
+        "url": "https://www.youtube.com/watch?v=zpHl3lH5664",
+        "claim": "Finalmouse’s 2023 official UltralightX announcement describes a lightweight wireless mouse in three sizes. Historical product evidence; current range and availability need checking."
+      }
+    ],
+    "community": [
+      {
+        "title": "Choosing a Beast size and grip fit",
+        "url": "https://www.reddit.com/r/MouseReview/comments/1p5sv8y/wlmouse_beast_size_reccommendation/",
+        "summary": "A prospective buyer asks which Beast size suits their hands; replies discuss grip style and the manufacturer’s sizing guide.",
+        "prompt": "How should I choose a WLmouse Beast size for my hand size and grip style?",
+        "discovery": "Where do customers still struggle to choose a mouse size or grip fit, and how do you measure whether your size guide resolves that uncertainty?"
+      },
+      {
+        "title": "Battery, polling rate and maintenance tradeoffs",
+        "url": "https://www.reddit.com/r/MouseReview/comments/1bn8una/wlmouse_beast_x_review_after_1_month/",
+        "summary": "An older Beast X owner review discusses battery experience at different polling rates, shell cleaning and fit. These are individual reports about an older model, not verified defects or current specifications.",
+        "prompt": "What battery-life and cleaning tradeoffs should I investigate before choosing a lightweight gaming mouse?",
+        "discovery": "Which battery-life, polling-rate or maintenance questions recur before purchase, and which product pages answer them?"
+      }
+    ]
+  },
+  {
+    "host": "qwertykeys.com",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "channel": "B2C",
+    "offeringPattern": "keyboard",
+    "categoryLabel": "mechanical keyboards",
+    "exclusionNote": " No overlap is asserted for switches, keycaps or spare parts.",
+    "competitors": [
+      {
+        "name": "Keychron",
+        "product": "Custom Mechanical Keyboards",
+        "url": "https://www.keychron.com/",
+        "claim": "Keychron specializes in designing and building custom mechanical keyboards for Mac, Windows and Phones."
+      },
+      {
+        "name": "Mode Designs",
+        "product": "Sonnet & Encore Mechanical Keyboards",
+        "url": "https://modedesigns.com/",
+        "claim": "Mode Designs builds custom mechanical keyboards tuned for sound, feel and desk aesthetics across Mac, Windows and Linux."
+      },
+      {
+        "name": "MonsGeek",
+        "product": "M Series Aluminum Keyboards & Barebones",
+        "url": "https://www.monsgeek.com/",
+        "claim": "MonsGeek markets enthusiast-level aluminum barebone and magnetic-switch mechanical keyboards."
+      }
+    ],
+    "community": []
+  },
+  {
+    "host": "*",
+    "idPrefix": "cat-mouse-",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "channel": "B2C",
+    "offeringPattern": "gaming (?:mouse|mice)",
+    "categoryLabel": "gaming mice",
+    "exclusionNote": " Category-level verified overlap; confirm the prospect's actual shortlist.",
+    "competitors": [
+      {
+        "name": "Logitech G",
+        "product": "PRO X SUPERLIGHT 2",
+        "url": "https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse.910-006628",
+        "claim": "Logitech markets PRO X SUPERLIGHT 2 as a lightweight wireless gaming mouse designed with professional gamers."
+      },
+      {
+        "name": "Razer",
+        "product": "Viper V3 Pro",
+        "url": "https://www.razer.com/gaming-mice/razer-viper-v3-pro",
+        "claim": "Razer markets Viper V3 Pro as a lightweight wireless esports mouse."
+      },
+      {
+        "name": "Finalmouse",
+        "product": "UltralightX",
+        "url": "https://www.youtube.com/watch?v=zpHl3lH5664",
+        "claim": "Finalmouse's official UltralightX announcement describes a lightweight wireless mouse in three sizes."
+      }
+    ],
+    "community": []
+  },
+  {
+    "host": "*",
+    "idPrefix": "cat-kbd-",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "channel": "B2C",
+    "offeringPattern": "keyboard",
+    "categoryLabel": "mechanical keyboards",
+    "exclusionNote": " Category-level verified overlap; confirm the prospect's actual shortlist.",
+    "competitors": [
+      {
+        "name": "Keychron",
+        "product": "Custom Mechanical Keyboards",
+        "url": "https://www.keychron.com/",
+        "claim": "Keychron specializes in designing and building custom mechanical keyboards for Mac, Windows and Phones."
+      },
+      {
+        "name": "Mode Designs",
+        "product": "Sonnet & Encore Mechanical Keyboards",
+        "url": "https://modedesigns.com/",
+        "claim": "Mode Designs builds custom mechanical keyboards tuned for sound, feel and desk aesthetics."
+      },
+      {
+        "name": "MonsGeek",
+        "product": "M Series Aluminum Keyboards & Barebones",
+        "url": "https://www.monsgeek.com/",
+        "claim": "MonsGeek markets enthusiast-level aluminum barebone and magnetic-switch mechanical keyboards."
+      }
+    ],
+    "community": []
+  },
+  {
+    "host": "*",
+    "idPrefix": "cat-ai-sales-",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "channel": "B2B",
+    "offeringPattern": "ai (?:sales|outbound|bdr|sdr) agent|sales outreach|outbound automation|lead generation",
+    "categoryLabel": "AI sales and outbound agents",
+    "exclusionNote": " Category-level verified overlap; confirm the prospect's actual shortlist.",
+    "competitors": [
+      {
+        "name": "Apollo.io",
+        "product": "AI Sales Platform",
+        "url": "https://www.apollo.io/",
+        "claim": "Apollo is an AI sales platform combining B2B data, intelligence, and outbound execution for go-to-market teams."
+      },
+      {
+        "name": "Artisan",
+        "product": "AI BDR & Outbound Platform",
+        "url": "https://www.artisan.co/",
+        "claim": "Artisan automates outbound sales with an AI-first platform powered by AI BDRs."
+      },
+      {
+        "name": "11x",
+        "product": "AI Sales Agents",
+        "url": "https://www.11x.ai/",
+        "claim": "11x builds AI sales agents that work inbound leads and outbound sales territories."
+      }
+    ],
+    "community": []
+  },
+  {
+    "host": "*",
+    "idPrefix": "cat-audio-",
+    "reviewed": "2026-11-26",
+    "reviewBy": "2027-02-24",
+    "channel": "B2C",
+    "offeringPattern": "iems?|headphones?|earphones?",
+    "categoryLabel": "IEMs and audiophile headphones",
+    "exclusionNote": " Category-level verified overlap; confirm the prospect's actual shortlist.",
+    "competitors": [
+      {
+        "name": "FiiO",
+        "product": "Hi-Res IEMs, Headphones & DACs",
+        "url": "https://www.fiio.com/",
+        "claim": "FiiO designs and sells high-resolution digital audio products including IEMs, headphones, and portable DAC/amps."
+      },
+      {
+        "name": "TRUTHEAR",
+        "product": "In-Ear Monitors (IEMs)",
+        "url": "https://truthear.com/",
+        "claim": "TRUTHEAR designs and sells enthusiast in-ear monitors (IEMs) and personal audio accessories."
+      }
+    ],
+    "community": []
+  }
+]
