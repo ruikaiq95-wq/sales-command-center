@@ -26,7 +26,7 @@ A local-first, zero-dependency pre-call preparation workspace built for Account 
    - *Executive Hook & Pulse* → *Market & Competitive Context* → *Commercial Hypothesis & Collapsed Demo Prompt Pack (1 prompt per category, expandable, 1-click copy all)* → *Demonstration & Discovery Plan* → *Technical Deep Audit Tear-Down* (3-column Scorecard with inline `Why it helps` / `Why fix` callouts) → collapsible *Website Signals* & *Sources*.
    - **One-click Deep Audit integration:** Clicking **Deep Audit** dispatches a 3-track agentic audit (*Technical & Crawlability*, *Branded Accuracy & Entity*, *Off-Site Authority & Social*) and automatically merges verified findings into **Pre-call summary** and **AEO Opportunity Report** with zero repeated sections.
 3. **Evidence & Sources** — Complete source register with access dates, excerpts, an evidence breakdown bar, and local run diagnostics.
-4. **One-Click Workflows** — **Copy for HubSpot**, clean **Print / PDF** export, portable JSON export/import, and offline sample briefs.
+4. **One-Click Workflows** — Clean **Print / PDF** export and portable JSON export/import.
 
 ---
 
@@ -56,7 +56,7 @@ Then open **http://127.0.0.1:4318** (or double-click `Launch Sales Command Cente
 ```bash
 ollama pull qwen3.5:9b
 ```
-Click **Check local model** in the app. Without Ollama running, **Rules only** mode works out of the box—and the included **Offline examples** (*HubSpot*, *Lodge*, *Hybrid equipment*, *Palletry*) let you explore every view immediately with zero network calls.
+Click **Check local model** in the app. Without Ollama running, **Rules only** mode works out of the box.
 
 ### Run Tests
 ```bash

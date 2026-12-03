@@ -551,7 +551,7 @@ main {
   accent-color: var(--ink);
 }
 
-.hint, .example p, #brief-banner, #brief-meta {
+.hint, #brief-banner, #brief-meta {
   color: var(--muted);
   font-size: 0.85rem;
   line-height: 1.55;
@@ -566,24 +566,6 @@ main {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   color: var(--muted);
-}
-
-.example {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  background: var(--bone);
-  border-color: var(--rule);
-  margin-top: 16px;
-}
-
-.example p { margin-top: 0.25rem; }
-
-.example-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
 }
 
 .usage-panel {
@@ -2032,7 +2014,7 @@ th:first-child { width: 28%; }
   main { margin: 0; padding: 0 16px 40px; }
   .topbar { min-height: 44px; }
   #welcome, .brief-heading { margin-top: 20px; }
-  .input-row, .example { flex-direction: column; align-items: stretch; }
+  .input-row { flex-direction: column; align-items: stretch; }
   .view-switch {
     display: flex;
     border-radius: var(--radius-lg);

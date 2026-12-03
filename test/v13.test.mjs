@@ -170,7 +170,7 @@ test('stale limits are withheld and invalid or missing local product knowledge l
   await new Promise(r=>app.listen(0,'127.0.0.1',r));t.after(async()=>{await new Promise(r=>app.close(r));await rm(dir,{recursive:true,force:true});});
   const base='http://127.0.0.1:'+app.address().port;
   assert.deepEqual(await(await fetch(base+'/api/product-knowledge')).json(),[]);
-  assert.ok((await fetch(base+'/api/example',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).ok);
+  assert.ok((await fetch(base+'/api/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(exampleBrief())})).ok);
 });
 
 import {researchJobs} from '../lib/jobs.mjs';

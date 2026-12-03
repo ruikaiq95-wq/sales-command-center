@@ -9,7 +9,7 @@ import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { join, resolve } from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
-import { generateBrief, exampleBrief, validateBrief } from './lib/brief.mjs';
+import { validateBrief } from './lib/brief.mjs';
 import { BriefStore } from './lib/store.mjs';
 import { runResearch } from './lib/research.mjs';
 
@@ -81,12 +81,10 @@ export function createApp(directory = join(fileURLToPath(new URL('.', import.met
       if(req.method==='GET'&&path.startsWith('/api/research/'))return send(200,jobs.get(path.split('/').pop()));
       if(req.method==='POST'&&path==='/api/research'){await recoverRuns;return send(202,jobs.start(body));}
       if(req.method==='POST'&&path.startsWith('/api/research/'))return send(200,jobs.action(path.split('/').pop(),body));
-      if (req.method === 'POST' && ['/api/generate', '/api/example', '/api/import'].includes(path)) {
-        const files={hybrid:'hybrid-equipment.json',lodge:'lodge-retail.json',mismatch:'palletry-mismatch.json'};
-        const exampleFile=Object.hasOwn(files,body?.example)?files[body.example]:null;
-        const brief = path === '/api/example' ? (exampleFile?validateBrief(JSON.parse(await readFile(new URL('examples/'+exampleFile,import.meta.url),'utf8'))):exampleBrief()) : path === '/api/import' ? validateBrief(body) : generateBrief(body);
-        if(path==='/api/example'){brief.mode='example';brief.origin='example';brief.productFacts=await products;}
-        if(path==='/api/import'){brief.origin=brief.origin||(['live','offline','example'].includes(body.mode)?body.mode:'imported');if(brief.identity?.state==='supported')validateAlignment(brief,brief.identity);}
+      if (req.method === 'POST' && path === '/api/import') {
+        const brief = validateBrief(body);
+        brief.origin=brief.origin||(['live','local'].includes(body.mode)?body.mode:'imported');
+        if(brief.identity?.state==='supported')validateAlignment(brief,brief.identity);
         brief.id = randomUUID(); brief.createdAt = new Date().toISOString(); brief.updatedAt = brief.createdAt;
         await store.save(brief); return send(201, brief);
       }

@@ -4,7 +4,7 @@ import {escape,sourceLink,identityInfo,promptList,runDetails,reportMarkup,compet
 import { commercialHypothesis } from '../lib/buyer-profile.mjs';
 
 const $ = selector => document.querySelector(selector);
-const modeLabels = { local:'Local research', live: 'Live research', offline: 'Offline worksheet', example: 'Offline example', imported: 'Imported brief' };
+const modeLabels = { local:'Local research', live: 'Live research', imported: 'Imported brief' };
 const evidenceLabels = { verified: 'Source cited', hypothesis: 'Hypothesis', missing: 'Unknown', provided: 'Supplied context' };
 const drafts = new Map();
 const saving = new Set();
@@ -177,8 +177,6 @@ function showBrief(brief) {
   const banners = {
     local: brief.preparation?.detail || 'Prepared on this computer.',
     live: 'Live research supplied the citations. Check important claims against the linked pages before your call.',
-    offline: 'Prepared offline from supplied context. Prospect facts still need research.',
-    example: 'Dated public-source example for practice. Source access dates appear in Evidence & sources.',
     imported: 'Imported from a file. The app checked the structure and citation references.'
   };
   const synthetic=brief.identity?.reason?.toLowerCase().includes('synthetic')||brief.website.includes('ridgefield.example');
@@ -308,8 +306,6 @@ $('#job-decision').onclick=async event=>{
 $('#model-check').onclick=e=>guarded(e.currentTarget,async()=>{
   const state=await api('/api/local-model');$('#model-state').textContent=state.message;
 });
-$('#welcome').onclick=event=>{const b=event.target.closest('[data-example]');if(b)guarded(b,()=>addBrief('/api/example',{example:b.dataset.example}));};
-$('#example').onclick = event => guarded(event.currentTarget, () => addBrief('/api/example', {}));
 $('#new').onclick = showIntake;
 $('#accounts').onclick = event => {
   const button = event.target.closest('[data-id]');
@@ -422,34 +418,6 @@ $('#enterprise-audit')?.addEventListener('click', async () => {
   } catch { /* Fall back to clipboard copy below. */ } finally { if (btn) btn.disabled = false; }
   try { await navigator.clipboard.writeText(prompt); message('Standalone mode — copied Deep Audit prompt to clipboard. Paste into Antigravity.'); }
   catch { message('Clipboard unavailable.', true); }
-});
-$('#copy-hubspot')?.addEventListener('click', async () => {
-  if (!current) return;
-  const overview = current.sections?.[0]?.items || [];
-  const activity = overview[0]?.text || '';
-  const offerings = overview.slice(1).map(i => i.title).slice(0, 6).join(', ');
-  const channels = Object.entries(current.buyerChannels || {}).filter(([,c]) => c.status === 'confirmed').map(([k,c]) => `${k} (${c.buyers.join(', ')})`).join('; ');
-  const competitors = (current.competitorMap || []).map(r => r.name).join(', ');
-  const deepHub = current.deepAudit?.status === 'complete' ? parseDeepAudit(current.deepAudit.markdown) : null;
-  const questions = deepHub?.aeQuestions?.length
-    ? deepHub.aeQuestions.slice(0, 3).map((q, i) => `${i + 1}. ${q}`).join('\n')
-    : (current.sections?.[3]?.items || []).slice(0, 3).map((q, i) => `${i + 1}. ${q.text}`).join('\n');
-  const notes = ($('#notes')?.value || current.notes || '').trim();
-  const stripHtml = s => String(s || '').replace(/<[^>]+>/g, '').trim();
-  const lines = [
-    `Account: ${current.company} (${current.website})`,
-    `Researched: ${(current.researchedAt || current.createdAt || '').slice(0, 10)}`,
-    activity ? `Overview: ${activity}` : '',
-    offerings ? `Core categories: ${offerings}` : '',
-    channels ? `Buyer channel: ${channels}` : '',
-    competitors ? `Competitors to validate: ${competitors}` : '',
-    deepHub?.verdict ? `\nDeep Audit verdict:\n${stripHtml(deepHub.verdict)}` : '',
-    deepHub?.hooks?.length ? `\nDeep Audit priority hooks:\n${deepHub.hooks.map((h, i) => `${i + 1}. ${stripHtml(h)}`).join('\n')}` : '',
-    questions ? `\nDiscovery questions:\n${questions}` : '',
-    notes ? `\nAE notes:\n${notes}` : ''
-  ].filter(Boolean).join('\n');
-  try { await navigator.clipboard.writeText(lines); message('Copied HubSpot note.'); }
-  catch { message('Clipboard unavailable. Copy from Pre-call summary or notes.', true); }
 });
 $('#delete-brief')?.addEventListener('click', event => {
   if (!current) return;

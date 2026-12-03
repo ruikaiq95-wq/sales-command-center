@@ -7,8 +7,11 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {tmpdir} from 'node:os';
 const project=fileURLToPath(new URL('../',import.meta.url));
 const {createApp}=await import(pathToFileURL(join(project,'server.mjs')));
+const {exampleBrief}=await import(pathToFileURL(join(project,'lib/brief.mjs')));
 const hybrid=JSON.parse(await readFile(join(project,'examples/hybrid-equipment.json')));
 const base=await mkdtemp(join(tmpdir(),'sales-center-browser-'));
+const hubspotFile=join(base,'hubspot-fixture.json');
+await writeFile(hubspotFile,JSON.stringify(exampleBrief()));
 const evidence=process.env.SCC_QA_OUTPUT||base;
 const requests=[],visits=[];
 const inspect=async(url)=>{
@@ -97,9 +100,16 @@ try {
   await cmd('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: base });
   const size=width=>cmd('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<500});
   await size(1440);
+  async function importFixture(filePath, titlePrefix, label) {
+    const {root}=await cmd('DOM.getDocument');
+    const {nodeId}=await cmd('DOM.querySelector',{nodeId:root.nodeId,selector:'#import-file'});
+    await cmd('DOM.setFileInputFiles',{nodeId,files:[filePath]});
+    await wait(`document.title.startsWith(${JSON.stringify(titlePrefix)})`, label);
+  }
   await cmd('Page.navigate',{url});await wait("document.querySelector('#accounts .empty-list')",'empty library');
+  assert.equal(await evaluate("document.querySelectorAll('#example,[data-example],#copy-hubspot').length"),0);
   await click('#model-check');await wait("document.querySelector('#model-state').textContent.includes('Rules ready')",'model readiness');
-  await click('#example');await wait("document.title.startsWith('HubSpot')",'HubSpot example');
+  await importFixture(hubspotFile,'HubSpot','HubSpot fixture');
   assert.equal(await evaluate("document.querySelector('#brief').dataset.view"),'summary');
   assert.ok(await evaluate("document.querySelector('#summary').checkVisibility() && document.querySelector('#summary').textContent.includes('How ChatFeatured wins here')"));
   await screenshot('pre-call-summary.png');
@@ -107,9 +117,9 @@ try {
   assert.ok(await evaluate("document.querySelector('#report').textContent.includes('does not measure AI visibility')"));
   await click('#view-full');assert.equal(await evaluate("document.querySelectorAll('#sections>section').length"),6);
   await screenshot('full-research.png');
-  await click('#new');await click('[data-example=lodge]');await wait("document.title.startsWith('Lodge')",'Lodge example');
+  await click('#new');await importFixture(join(project,'examples/lodge-retail.json'),'Lodge','Lodge fixture');
   assert.ok(await evaluate("document.querySelector('#report .channel.B2C')!==null"));
-  await click('#new');await click('[data-example=hybrid]');await wait("document.title.startsWith('Ridgefield')",'hybrid example');
+  await click('#new');await importFixture(join(project,'examples/hybrid-equipment.json'),'Ridgefield','hybrid fixture');
   await click('#view-report');
   await click('#report [data-channel=B2C]');
   assert.ok(await evaluate("document.querySelector('#report .selected').textContent.includes('Birch Home Fitness') && !document.querySelector('#report .selected').textContent.includes('Cedar Facility Supply')"));
@@ -150,7 +160,7 @@ try {
   await cmd('DOM.setFileInputFiles',{nodeId,files:[join(base,file)]});await wait("document.querySelector('#brief-meta').textContent.includes('Imported brief')",'import');
   await cmd('Page.navigate',{url:bookmark});await wait("document.querySelector('#notes')?.value==='Demo note'",'bookmark');
   assert.equal(requests.length,0);assert.equal(visits.length,0);
-  await click('#new');await click('[data-example=mismatch]');await wait("document.title.startsWith('Palletry')",'mismatch example');
+  await click('#new');await importFixture(join(project,'examples/palletry-mismatch.json'),'Palletry','mismatch fixture');
   await click('#view-report');assert.ok(await evaluate("document.querySelector('#report').textContent.includes('Identity review required')&&!document.querySelector('#report .prompt-row')"));
   await click('#new');await evaluate("document.querySelector('#website').value='wrong-company.com'");await click('#generate');
   await wait("document.querySelector('#candidate-url')",'identity gate');assert.equal(requests.length,0);
