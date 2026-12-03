@@ -28,6 +28,14 @@ A local, zero dependency pre-call prep workspace for **ChatFeatured** Account Ex
 
 ---
 
+## Why This Matters
+
+- **Faster inbound conversion at high volume:** Cuts pre-call research from 30+ minutes to ~2 minutes so AEs walk into back to back inbound discovery calls knowing the prospect's real crawler, schema, and off site blind spots.
+- **Credibility with sharp buyers:** Leading with verified live URLs instead of fabricated "AI visibility scores" builds immediate trust with CMOs and technical leads, and hands off naturally into a live multi engine **ChatFeatured** demo.
+- **Ready for surgical outbound:** Whenever there is bandwidth beyond inbound, the same workflow generates a clean 1 page PDF teardown grounded in real technical and citation gaps rather than generic cold emails.
+
+---
+
 ## Audit Methodology
 
 ### Layer 1: 30 Second Local Scan (`lib/`)
