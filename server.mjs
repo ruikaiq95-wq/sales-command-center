@@ -13,11 +13,9 @@ import { validateBrief } from './lib/brief.mjs';
 import { BriefStore } from './lib/store.mjs';
 import { runResearch } from './lib/research.mjs';
 
-import { validateMarketLibrary } from './lib/market-intelligence.mjs';
-
 export const installId = createHash('sha256').update(fileURLToPath(import.meta.url)).digest('hex');
 
-export function createApp(directory = join(fileURLToPath(new URL('.', import.meta.url)), 'data'), researcher = runResearch, libraryUrl = new URL('./knowledge/market-signals.json', import.meta.url), options={}) {
+export function createApp(directory = join(fileURLToPath(new URL('.', import.meta.url)), 'data'), researcher = runResearch, _unused, options={}) {
   const store = new BriefStore(directory);
   const runs = new BriefStore(directory,'research-runs.json');
   const recoverRuns=runs.read().then(async rows=>{
@@ -26,7 +24,6 @@ export function createApp(directory = join(fileURLToPath(new URL('.', import.met
   const productUrl=options.productUrl||new URL('./knowledge/chatfeatured-product-knowledge.json',import.meta.url);
   const products=readFile(productUrl,'utf8').then(JSON.parse).then(productFacts).catch(()=>[]);
   const jobs=researchJobs({store,runs,directory,researcher,catalogue:()=>products,inspect:options.inspect,prepare:options.prepare,readiness:options.readiness,infer:options.infer});
-  let marketLibrary;
   return http.createServer(async (req, res) => {
     const send = (status, value) => { res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); res.end(JSON.stringify(value)); };
     try {
@@ -47,11 +44,6 @@ export function createApp(directory = join(fileURLToPath(new URL('.', import.met
         try { body = JSON.parse(Buffer.concat(chunks).toString('utf8')); } catch { return send(400, { error: 'Invalid JSON.' }); }
       }
       if (req.method === 'GET' && path === '/api/health') return send(200, { app: 'sales-command-center', installId });
-      if (req.method === 'GET' && path === '/api/market-library') {
-        marketLibrary ??= readFile(libraryUrl, 'utf8').then(JSON.parse).then(validateMarketLibrary).catch(() => null);
-        const library = await marketLibrary;
-        return library ? send(200, library) : send(503, { error: 'Market evidence is unavailable. Check knowledge/market-signals.json and restart the app.' });
-      }
       if (req.method === 'GET' && path === '/api/briefs') {
         let list = await store.read();
         const brainRoot = options.brainDir || join(homedir(), '.gemini', 'antigravity', 'brain');
@@ -151,8 +143,7 @@ export function createApp(directory = join(fileURLToPath(new URL('.', import.met
         '/lib/opportunity-report.mjs':['lib/opportunity-report.mjs','text/javascript'],
         '/lib/metadata.mjs':['lib/metadata.mjs','text/javascript'],
         '/report-view.js':['public/report-view.js','text/javascript'],
-        '/lib/buyer-profile.mjs': ['lib/buyer-profile.mjs', 'text/javascript'],
-        '/lib/market-intelligence.mjs': ['lib/market-intelligence.mjs', 'text/javascript']
+        '/lib/buyer-profile.mjs': ['lib/buyer-profile.mjs', 'text/javascript']
       };
       if (req.method !== 'GET' || !Object.hasOwn(files,path)) return send(404, { error: 'Not found.' });
       const [file, type] = files[path];

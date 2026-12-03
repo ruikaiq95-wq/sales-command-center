@@ -51,14 +51,14 @@ Triggered from inside any brief, the Deep Audit runs three concurrent investigat
 
 ---
 
-## Knowledge Base & Freshness Guardrails (`knowledge/`)
+## Knowledge Base & Freshness Guardrails
 
-Instead of hardcoding product claims or industry stats into prompt text, the workspace loads three structured, cited JSON registries with built in staleness checks:
+The audit engine combines the **OpenAEO Reference Library** (adapted under MIT license from [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)) with two dated, structured JSON registries:
 
-| File | Contents | Guardrail |
+| Source | Contents | How It Works |
 | :--- | :--- | :--- |
+| [`skills/enterprise-aeo-audit/references/`](skills/enterprise-aeo-audit/references/) | **35 OpenAEO reference files**: 10 methodology guides (`method/`), 8 fix playbooks (`playbooks/`), 12 vertical case studies (`case-studies/`), and audit templates, paired with [`SKILL.md`](skills/enterprise-aeo-audit/SKILL.md) and [`scripts/quick_crawl.mjs`](skills/enterprise-aeo-audit/scripts/quick_crawl.mjs) | Loaded progressively on demand during every Deep Audit so only the 1 or 2 playbooks and case studies matching the prospect's vertical or finding are pulled into context. |
 | [`knowledge/chatfeatured-product-knowledge.json`](knowledge/chatfeatured-product-knowledge.json) | **8 verified ChatFeatured capability and plan limit records** cited directly to `docs.chatfeatured.com` and `chatfeatured.com/pricing` | Every entry carries a `verified` date, explicit `scope` caveat, and hard **`reviewBy` expiry**. Expired plan limits are automatically withheld rather than misquoted. |
-| [`knowledge/market-signals.json`](knowledge/market-signals.json) | **20 primary research studies** and **45 structured market signals** (`G2`, `Gartner`, `McKinsey`, `6sense`, `Wynter`, `Adobe`, `Pew`, `Semrush`, `Similarweb`, `Ahrefs`, `HubSpot`, `Usermaven`) | Tagged with sample size, fieldwork dates, study population, and limitations; matched strictly to the prospect's confirmed channel (`B2B`/`B2C`/`Hybrid`) under a 180 day review clock and never mixed with prospect audit data. |
 | [`knowledge/reviewed-account-sources.json`](knowledge/reviewed-account-sources.json) | **6 curated competitor and category overlap sets** | Scoped with strict `offeringPattern` regexes, explicit `exclusionNote` boundaries, and `reviewBy` dates so unrelated categories never misfire. |
 
 ---
@@ -70,8 +70,8 @@ Instead of hardcoding product claims or industry stats into prompt text, the wor
   - Deterministic code first fetches and validates public website signals (`robots.txt` per AI bot, `sitemap.xml`, `JSON-LD`, plain HTML pricing, B2B/B2C checkout evidence, and clean category extraction that filters out nav junk, spare parts, and sub brand studios).
   - Local **Ollama (`qwen3.5:9b`)** refines summaries, discovery angles, and prompts. Every model row is validated against source passages so hallucinated numbers or branded leaks into unbranded discovery prompts are automatically rejected.
   - If Ollama is stopped or unavailable, the **deterministic rules engine** produces a complete, cited brief immediately.
-- **Agentic Deep Audit (Antigravity Extension):** Runs 3 parallel investigation tracks (multi page technical probe, branded accuracy and domain split checks, and off site editorial roundup vs. Reddit/YouTube gap analysis) and writes `deep-audit.md` back to the conversation artifact folder, where `server.mjs` automatically ingests it within 5 seconds.
-- **Automated Verification:** 78 unit tests (`node --test`) plus a headless Chrome verification suite (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid B2B/B2C channel switching, print PDF, and export/import.
+- **Agentic Deep Audit (Antigravity Extension):** Runs 3 parallel investigation tracks using the bundled OpenAEO playbooks and `quick_crawl.mjs`, then writes `deep-audit.md` back to the conversation artifact folder, where `server.mjs` automatically ingests it within 5 seconds.
+- **Automated Verification:** 72 unit tests (`node --test`) plus a headless Chrome verification suite (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid B2B/B2C channel switching, print PDF, and export/import.
 
 ---
 
