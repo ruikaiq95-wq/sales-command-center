@@ -30,6 +30,39 @@ A local-first, zero-dependency pre-call preparation workspace built for Account 
 
 ---
 
+## Audit Methodology
+
+The workspace uses a **two-layer AEO research pipeline** designed to turn public web evidence into credible discovery conversations—never synthetic scores.
+
+### Layer 1: 30-Second Local Pre-Call Reconnaissance (`lib/`)
+- **Per-bot AI crawlability & signal extraction:** Evaluates `robots.txt` using longest-path rules per crawler (`OAI-SearchBot`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`), plus `sitemap.xml`, `JSON-LD` (`Product`, `Offer`, `Organization`), plain-HTML pricing visibility, and SSRF-safe canonical host checks.
+- **Cross-industry channel & offering classification:** Separates **B2B**, **B2C**, and **Hybrid** sales motions using explicit buyer and enabler signals (for example, distinguishing 3PL/fulfillment providers referencing *"your direct-to-consumer orders"* from DTC retailers), while filtering navigation noise, integration homonyms, and marketing taglines.
+- **Passage-grounded local AI validation:** When on-device `qwen3.5:9b` refines summaries, discovery openers, and prompts, deterministic validators reject hallucinated numbers absent from the cited passage and prevent brand names from leaking into unbranded discovery prompts.
+
+### Layer 2: 3-Track Agentic Deep Audit (Adapted from MIT-Licensed OpenAEO)
+Triggered from inside any brief, the Deep Audit runs three concurrent investigation tracks and merges findings back into **Pre-call summary** and **AEO Opportunity Report**:
+1. **Track A — Technical & Crawlability:** Probes the homepage, at least **2 sampled product pages** (preventing false single-SKU attribution on template-wide schema), and policy/pricing paths for `403`/`404`/`429` limits, Cloudflare challenges, `noindex`, structured data, and `llms.txt` (weighted honestly as a minor signal).
+2. **Track B — Off-Site Authority & Social:** Evaluates third-party roundup omissions (`best <category>`, `<competitor> alternatives`) and `<18-month` Reddit/YouTube discussions—distinguishing accurately between **niche/enthusiast unbranded discovery** (Reddit/YouTube) and **mainstream buyer consensus** (editorial roundups, G2/Capterra, and comparison pages).
+3. **Track C — Branded Accuracy & Entity Integrity:** Cross-checks live pricing, specifications, and warranty terms against public search/review snippets to trace outdated facts, name collisions, and lookalike/clone domains back to their source URLs.
+
+### Prompt Design & Commercial Translation
+- **Buyer-words vs. category-words prompt pack:** Separates every demo prompt pack into **Buyer-Problem prompts** (plain-English pain, zero vendor jargon), **Late-Stage Comparison prompts** (unbranded persona/budget constraints), and **Branded Accuracy checks** (*explicitly excluded from discovery scores*).
+- **Plain-English commercial outcomes:** Every Scorecard finding pairs technical proof with concise **Why it helps / Impact** and **Why fix / Risk** lines—translating engineering signals into broad, non-jargon AE discovery questions and a concrete handoff into **ChatFeatured** (8-engine scheduled tracking, ChatFeatured Social, human-approved MCP/CMS execution, and GA4/GSC/Bing attribution).
+
+---
+
+## Knowledge Base & Freshness Guardrails (`knowledge/`)
+
+Instead of hardcoding product claims or industry stats into prompt text, the workspace loads three structured, source-cited JSON registries with built-in staleness checks:
+
+| File | Contents | Built-In Guardrail |
+| :--- | :--- | :--- |
+| [`knowledge/chatfeatured-product-knowledge.json`](knowledge/chatfeatured-product-knowledge.json) | **8 verified ChatFeatured capability & plan-limit records** cited directly to `docs.chatfeatured.com` and `chatfeatured.com/pricing` | Every entry carries a `verified` date, explicit `scope` caveat, and hard **`reviewBy` expiry**—expired plan limits are automatically withheld rather than misquoted |
+| [`knowledge/market-signals.json`](knowledge/market-signals.json) | **20 primary research studies** and **45 structured market signals** (`G2`, `Gartner`, `McKinsey`, `6sense`, `Wynter`, `Adobe`, `Pew`, `Semrush`, `Similarweb`, `Ahrefs`, `HubSpot`, `Usermaven`) | Tagged with sample size, fieldwork dates, study population, and limitations; matched strictly to the prospect's confirmed channel (`B2B`/`B2C`/`Hybrid`) under a 180-day review clock and never mixed with prospect audit data |
+| [`knowledge/reviewed-account-sources.json`](knowledge/reviewed-account-sources.json) | **6 curated competitor & category overlap sets** | Scoped with strict `offeringPattern` regexes, explicit `exclusionNote` boundaries, and `reviewBy` dates so unrelated categories never false-match |
+
+---
+
 ## Architecture
 
 - **Zero-build stack:** Pure Node.js 22+ (`http` server with strict `Content-Security-Policy`, self-hosted `Geist` / `Geist Mono` fonts, zero `npm install` required).
