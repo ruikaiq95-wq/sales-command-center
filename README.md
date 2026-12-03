@@ -1,4 +1,4 @@
-# Sales Command Center — Pre-Call AEO Workspace for ChatFeatured AEs
+# Sales Command Center Pre-Call AEO Workspace for ChatFeatured AEs
 
 A local-first, zero-dependency pre-call preparation workspace built for Account Executives selling **ChatFeatured**. Drop in a prospect's URL to inspect real AI crawler rules, schema, pricing crawlability, verified rivals, and community signals—then turn those verified findings into broad discovery openers, a chronological opportunity report, and a ready-to-paste ChatFeatured demo prompt pack.
 
