@@ -2037,19 +2037,89 @@ th:first-child { width: 28%; }
 }
 
 /* ── Print / PDF Export ── */
+@page {
+  size: letter portrait;
+  margin: 0.45in 0.5in;
+}
+
 @media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
   .sidebar, .topbar, .actions, .brief-aside, .view-switch,
   #message, #research-progress, .channel-bar, .copy, .provenance,
   .usage-panel, .market-control, #report [data-channel],
-  .gap-finder, [data-gap-preview], #gap-offering {
+  .gap-finder, [data-gap-preview], #gap-offering,
+  [data-open-deep], [data-copy-deep], .deep-upsell, .deep-running,
+  .summary-sheet footer, .no-print,
+  details.more-prompts:not([open]), details.more-proof:not([open]),
+  details.appendix-panel:not([open]) {
     display: none !important;
   }
-  main { margin: 0; max-width: none; padding: 0; }
-  body, .panel, .panel.insight, .dark-panel, .summary-sheet, .market-panel, .report-title, .summary-grid section, .chart-block { background: #ffffff !important; color: #111111 !important; }
+
+  html, body {
+    font-size: 9.5pt;
+    line-height: 1.42;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  main {
+    margin: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .panel, .panel.insight, .dark-panel, .summary-sheet,
+  .market-panel, .report-title, .summary-grid section, .chart-block {
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+  }
+
   .panel.insight *, .dark-panel * { color: #111111 !important; }
-  .brief-layout, #prep, #full, #sections { display: block; }
-  .panel { border: 0; border-top: 1px solid #cccccc; border-radius: 0; padding: 12px 0; box-shadow: none; }
-  .claim, .prompt-row, .table-row, tr, .overview-tiles, .commercial-hypothesis { break-inside: avoid; }
+  .identity-state.supported {
+    background: #eaf6ee !important;
+    color: #166534 !important;
+    border: 1px solid #9fd4b0 !important;
+  }
+  .identity-state.caution {
+    background: #fff3ea !important;
+    color: #9a3412 !important;
+    border: 1px solid #f0b894 !important;
+  }
+  .opener-list li { color: #111111 !important; }
+  .brief-layout { display: block !important; }
+  #full:not([hidden]), #sections { display: block !important; }
+  body, main, .summary-sheet, .summary-charts, .summary-grid, .impact-card, .summary-grid section {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .panel {
+    border: 0 !important;
+    border-top: 1px solid #d5d4c5 !important;
+    border-radius: 0 !important;
+    padding: 8px 0 !important;
+    margin: 0 0 6px !important;
+  }
+
+  .panel.insight, .dark-panel {
+    border: 1.25px solid #111111 !important;
+    border-left: 4px solid #111111 !important;
+    border-radius: 6px !important;
+    padding: 10px 12px !important;
+    margin: 0 0 10px !important;
+    break-inside: avoid;
+  }
+
+  .claim, .prompt-row, .table-row, tr, .overview-tiles, .commercial-hypothesis, .impact-card, .market-panel, .opportunity-panel {
+    break-inside: avoid;
+  }
+
   h2, h3, dt { break-after: avoid; }
   a { color: inherit; text-decoration: none; }
 
@@ -2057,24 +2127,193 @@ th:first-child { width: 28%; }
   .report-channel,
   .report-channel.print-only,
   .report-channel.selected {
-    display: block;
+    display: block !important;
   }
-  .report-title { display: block; border: 0; border-bottom: 1.5px solid #111111; border-radius: 0; padding: 0 0 12px; margin-bottom: 12px; }
+
+  .report-title {
+    display: block;
+    border: 0 !important;
+    border-bottom: 1.5px solid #111111 !important;
+    border-radius: 0 !important;
+    padding: 0 0 8px !important;
+    margin: 0 0 10px !important;
+  }
+
+  .report-title h2, .summary-sheet header h2 {
+    font-size: 16pt !important;
+    line-height: 1.15 !important;
+    margin: 2px 0 4px !important;
+  }
+
   #brief[data-view="report"] .brief-heading,
   #brief[data-view="report"] #brief-banner,
+  #brief[data-view="report"] #summary,
+  #brief[data-view="report"] #full,
   #brief[data-view="summary"] #prep,
   #brief[data-view="summary"] #full,
   #brief[data-view="summary"] #report,
   #brief[data-view="summary"] .brief-heading,
-  #brief[data-view="summary"] #brief-banner {
+  #brief[data-view="summary"] #brief-banner,
+  #brief[data-view="full"] #summary,
+  #brief[data-view="full"] #report {
     display: none !important;
   }
+
   #brief[data-view="summary"] #summary { display: block !important; }
-  .overview-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .overview-tiles > div { padding: 8px; border-color: #cccccc; }
-  .summary-sheet { border: 0; padding: 0; box-shadow: none; max-width: none; }
-  .summary-grid { grid-template-columns: 1fr 1fr; gap: 14px 22px; }
-  .summary-grid section { break-inside: avoid; }
-  .summary-grid p, .summary-grid li { font-size: 9.5pt; }
-  .print-only { display: block; }
+
+  /* Pre-Call Summary: crisp 2-column Letter layout */
+  .summary-sheet {
+    border: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+
+  .summary-sheet header {
+    padding-bottom: 8px !important;
+    margin-bottom: 10px !important;
+    border-bottom: 1.5px solid #111111 !important;
+  }
+
+  .flag-row { gap: 4px !important; margin-top: 4px !important; }
+  .pill { font-size: 7.5pt !important; padding: 2px 7px !important; }
+
+  .deep-highlight h3 { font-size: 10pt !important; margin-bottom: 4px !important; }
+  .deep-highlight p, .deep-highlight li {
+    font-size: 8.6pt !important;
+    line-height: 1.38 !important;
+    margin: 3px 0 !important;
+    max-width: none !important;
+  }
+  .deep-highlight ol { margin: 4px 0 0 !important; padding-left: 1.15rem !important; }
+
+  .summary-charts {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin: 0 0 8px !important;
+  }
+
+  .summary-charts > .impact-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1 !important;
+  }
+
+  .summary-charts > .impact-card:last-child:nth-child(odd) .bot-matrix {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 2px 20px !important;
+  }
+
+  .impact-card {
+    padding: 8px 10px !important;
+    gap: 5px !important;
+    border: 1px solid #d5d4c5 !important;
+    border-top-width: 2.5px !important;
+    border-radius: 6px !important;
+    overflow: hidden !important;
+  }
+
+  .pillar-list { gap: 4px !important; }
+  .pillar-link {
+    margin: 0 !important;
+    width: 100% !important;
+    padding: 2px 0 !important;
+    gap: 3px !important;
+  }
+  .pillar-link .pillar-head em { display: none !important; }
+  .pillar-head { font-size: 7.8pt !important; gap: 6px !important; }
+  .pillar-head span { font-size: 7pt !important; }
+
+  .donut-row { gap: 10px !important; }
+  .donut-wrap, .donut-wrap svg { width: 68px !important; height: 68px !important; }
+  .donut-center strong { font-size: 9.5pt !important; line-height: 1.05 !important; }
+  .donut-center span { font-size: 5pt !important; margin-top: 1px !important; }
+  .impact-lead { font-size: 8pt !important; line-height: 1.32 !important; }
+  .bot-row { padding: 2px 0 !important; font-size: 7.8pt !important; }
+
+  .summary-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .summary-grid section {
+    border: 1px solid #d5d4c5 !important;
+    border-radius: 6px !important;
+    padding: 8px 10px !important;
+    break-inside: avoid;
+  }
+
+  .summary-grid h3 {
+    font-size: 9pt !important;
+    padding-bottom: 4px !important;
+    margin: 0 0 5px !important;
+  }
+
+  .summary-grid p, .summary-grid li {
+    font-size: 8.1pt !important;
+    line-height: 1.34 !important;
+    margin: 2.5px 0 !important;
+  }
+
+  .summary-grid ul, .summary-grid ol {
+    padding-left: 1.05rem !important;
+    margin: 3px 0 !important;
+  }
+
+  .comp-overlap {
+    padding: 4px 7px !important;
+    margin-bottom: 6px !important;
+    font-size: 7.9pt !important;
+  }
+
+  /* AEO Opportunity Report & 3-Column Scorecard */
+  .overview-tiles {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    margin: 8px 0 10px !important;
+  }
+
+  .overview-tiles > div {
+    padding: 6px 8px !important;
+    border: 1px solid #d5d4c5 !important;
+    border-radius: 5px !important;
+  }
+
+  .panel h2 { font-size: 11pt !important; margin: 0 0 5px !important; }
+  .panel h3 { font-size: 9.5pt !important; margin: 8px 0 4px !important; }
+  .panel p, .panel li { font-size: 8.6pt !important; line-height: 1.4 !important; margin: 3px 0 !important; }
+  #deep-teardown { break-before: page; }
+
+  .deep-body table {
+    width: 100% !important;
+    table-layout: fixed !important;
+    border-collapse: collapse !important;
+    margin: 6px 0 10px !important;
+    font-size: 8.2pt !important;
+  }
+
+  .deep-body thead { display: table-header-group; }
+
+  .deep-body th, .deep-body td {
+    padding: 5px 7px !important;
+    word-wrap: break-word !important;
+    overflow-wrap: anywhere !important;
+    vertical-align: top !important;
+  }
+
+  .deep-body .scorecard-table th:nth-child(1),
+  .deep-body .scorecard-table td:nth-child(1) { width: 18% !important; }
+  .deep-body .scorecard-table th:nth-child(2),
+  .deep-body .scorecard-table td:nth-child(2) { width: 38% !important; }
+  .deep-body .scorecard-table th:nth-child(3),
+  .deep-body .scorecard-table td:nth-child(3) { width: 44% !important; }
+
+  .cell-outcome {
+    margin-top: 4px !important;
+    padding: 4px 6px !important;
+    font-size: 7.8pt !important;
+    line-height: 1.34 !important;
+  }
+
+  .print-only { display: block !important; }
 }

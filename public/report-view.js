@@ -362,7 +362,7 @@ export function summaryImpactGraphs(b, deep) {
         return `<button type="button" class="pillar-row pillar-link" data-jump-pillar="${e(slug)}"><div class="pillar-head"><b>${e(r.area)}</b><span>${r.gaps} gap${r.gaps > 1 ? 's' : ''} · ${r.working} working <em aria-hidden="true">→</em></span></div>` +
           `<div class="chart-track"><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="${wGap.toFixed(1)}" height="10" class="seg-orange"/><rect x="${wGap.toFixed(1)}" y="0" width="${wOk.toFixed(1)}" height="10" class="seg-green"/></svg></div></button>`;
       }).join('');
-      cards.push(`<article class="impact-card"><div class="chart-head"><span class="chart-title">Deep Audit · Gap vs. Strength by Pillar</span><span class="chart-total">Click to view gaps</span></div>` +
+      cards.push(`<article class="impact-card"><div class="chart-head"><span class="chart-title">Deep Audit · Gap vs. Strength by Pillar</span><span class="chart-total no-print">Click to view gaps</span></div>` +
         `<div class="pillar-list">${bars}</div>` +
         `<div class="chart-legend"><span class="chart-key"><i class="dot seg-orange" aria-hidden="true"></i>Verified gaps to pitch</span><span class="chart-key"><i class="dot seg-green" aria-hidden="true"></i>Working today</span></div></article>`);
     } else {
@@ -374,7 +374,7 @@ export function summaryImpactGraphs(b, deep) {
         return `<button type="button" class="pillar-row pillar-link" data-jump-pillar="${e(slug)}"><div class="pillar-head"><b>${e(r.area)}</b><span>${r.findings} verified finding${r.findings > 1 ? 's' : ''} <em aria-hidden="true">→</em></span></div>` +
           `<div class="chart-track"><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="${w.toFixed(1)}" height="10" class="${cls}"/></svg></div></button>`;
       }).join('');
-      cards.push(`<article class="impact-card"><div class="chart-head"><span class="chart-title">Deep Audit · Verified Findings by Pillar</span><span class="chart-total">Click to view gaps</span></div><div class="pillar-list">${bars}</div></article>`);
+      cards.push(`<article class="impact-card"><div class="chart-head"><span class="chart-title">Deep Audit · Verified Findings by Pillar</span><span class="chart-total no-print">Click to view gaps</span></div><div class="pillar-list">${bars}</div></article>`);
     }
   }
 
@@ -607,8 +607,12 @@ export function reportMarkup(b,r,selected,library,products,marketCard,hypothesis
       panel('AEO relevance & call angle', aeoRelevance, 'market-panel') +
       panel('Competitive context',(c.competitors.length ? competitorTable(b,c.competitors) : '') +
         (deepReport?.competitors?.length
-          ? (c.competitors.length ? '<h3>Additional live rivals observed in Deep Audit</h3>' : '<p class="hint">Live rivals discovered from current search roundups and Reddit/YouTube discussions during Deep Audit:</p>') +
-            '<ul>' + deepReport.competitors.filter(dc => !c.competitors.some(lc => lc.name.toLowerCase() === dc.name.toLowerCase())).map(dc => '<li><b>' + e(dc.name) + '</b>' + (dc.reasonHtml ? ' — ' + dc.reasonHtml : '') + '</li>').join('') + '</ul>'
+          ? (() => {
+              const baseComp = s => s.toLowerCase().replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+              const extra = deepReport.competitors.filter(dc => !c.competitors.some(lc => baseComp(lc.name) === baseComp(dc.name)));
+              return extra.length ? (c.competitors.length ? '<h3>Additional live rivals observed in Deep Audit</h3>' : '<p class="hint">Live rivals discovered from current search roundups and Reddit/YouTube discussions during Deep Audit:</p>') +
+                '<ul>' + extra.map(dc => '<li><b>' + e(dc.name) + '</b>' + (dc.reasonHtml ? ' — ' + dc.reasonHtml : '') + '</li>').join('') + '</ul>' : '';
+            })()
           : (!c.competitors.length ? '<p class="hint">Initial local scan stays rules-based and did not verify category rivals yet. Click <b>Deep Audit</b> above to discover live competitors from search roundups and Reddit/YouTube discussions.</p>' : '')) +
         ((b.sections?.[1]?.items || []).find(i => i.title === 'Unverified rivals (bot-protected sites)')
           ? '<p class="hint"><b>' + e('Unverified rivals (bot-protected sites)') + ':</b> ' + e(b.sections[1].items.find(i => i.title === 'Unverified rivals (bot-protected sites)').text) + '</p>' : '') +
@@ -769,7 +773,8 @@ export function summaryMarkup(b) {
   const consensus=section(2).find(i=>i.title==='Reddit user consensus');
   const reddit=section(2).filter(i=>i.title.startsWith('Reddit buyer question')).slice(0,2);
   const deep = b.deepAudit?.status === 'complete' ? parseDeepAudit(b.deepAudit.markdown) : null;
-  const deepComps = (deep?.competitors || []).filter(dc => !competitors.some(c => c.name.toLowerCase() === dc.name.toLowerCase())).slice(0, 4);
+  const baseComp = s => s.toLowerCase().replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  const deepComps = (deep?.competitors || []).filter(dc => !competitors.some(c => baseComp(c.name) === baseComp(dc.name))).slice(0, 4);
   const checks=b.websiteChecks||[];
   const flag=(kind)=>{const s=checks.find(c=>c.kind===kind)?.status;return s?kind+': '+s:null;};
   const aiBotCheck=checks.find(c=>c.kind==='AI crawlers');
