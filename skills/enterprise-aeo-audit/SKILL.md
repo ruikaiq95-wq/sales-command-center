@@ -43,7 +43,8 @@ Run these concurrently (keep tool calls tight 窶・aim to finish in 1窶・ min
     `node skills/enterprise-aeo-audit/scripts/quick_crawl.mjs <prospect-url>`
   - That single fast pass checks:
     1. Per-bot `robots.txt` (`OAI-SearchBot`, `GPTBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`).
-    2. Homepage + at least 2 sampled product pages + common policy/pricing paths for `200`/`403`/`404`/`429`, Cloudflare `cf-mitigated`, `noindex`, `Product`/`Offer`/`Organization` JSON-LD, plain-HTML pricing, sitemap count, and `llms.txt` (minor ~0.2% signal).
+    2. Homepage + at least 2 sampled product pages + common policy/pricing paths for `200`/`403`/`404`/`429`, Cloudflare `cf-mitigated`, `noindex`, `jsOnlyShell` (client-side JS shell with `< 150` visible raw HTML chars), `Product`/`Offer`/`Organization` JSON-LD, plain-HTML pricing, sitemap XML validity/count, and `llms.txt` (minor ~0.2% signal).
+    3. **Conditional JS-SPA Browser Fallback (`jsOnlyShell: true` ONLY):** If `quick_crawl.mjs` returns `"jsOnlyShell": true` on the homepage, launch **one `browser` subagent** (`Model: "flash"`) in parallel with Tracks B and C to load the live homepage (and its pricing/fees page if linked) and extract the rendered core offerings, pricing/fees, and navigation links窶背hile explicitly flagging the empty raw-HTML shell as a top Technical & Crawlability gap in the Scorecard. Never invoke a browser subagent on normal server-rendered sites (`jsOnlyShell` absent/false).
 - **Track B 窶・Off-Site Authority, Cited Roundups & Social Gaps**
   - Run 3窶・ targeted `search_web` queries on the prospect's top 3 revenue categories (`"best <category>"`, `"<competitor> alternatives"`, Reddit/YouTube `<18 months`, G2/Capterra).
   - Identify which third-party roundups and threads name competitors while omitting the prospect, plus any **brand name collisions** or multi-domain splits.

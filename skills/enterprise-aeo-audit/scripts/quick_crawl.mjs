@@ -18,8 +18,14 @@ async function probe(url, timeoutMs = 9000) {
       catch { return []; }
     });
     const noindex = /noindex/i.test(xRobots) || /<meta[^>]*robots[^>]*noindex/i.test(text);
-    const hasPrice = /[$€£]\s?\d{1,4}(?:,\d{3})*(?:\.\d{2})?/.test(text.replace(/<script[\s\S]*?<\/script>/gi, ''));
-    return { url, finalUrl: res.url, status: res.status, cf, noindex, ld: [...new Set(ld)], hasPrice, bytes: text.length, text };
+    const bodyText = text
+      .replace(/<(script|style|noscript|svg|head)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const jsOnlyShell = res.status === 200 && bodyText.length < 150 && /<script\b/i.test(text);
+    const hasPrice = /[$€£]\s?\d{1,4}(?:,\d{3})*(?:\.\d{2})?/.test(bodyText);
+    return { url, finalUrl: res.url, status: res.status, cf, noindex, ld: [...new Set(ld)], hasPrice, visibleChars: bodyText.length, jsOnlyShell, bytes: text.length, text };
   } catch (e) {
     return { url, status: 0, error: e.message };
   }
@@ -33,7 +39,7 @@ const [home, robots, sitemap, llms] = await Promise.all([
 ]);
 
 const bots = ['OAI-SearchBot', 'GPTBot', 'PerplexityBot', 'ClaudeBot', 'Google-Extended'];
-const robotsText = robots.status === 200 ? robots.text : '';
+const robotsText = robots.status === 200 ? (robots.text || '').replace(/<(?:!doctype|html)\b[\s\S]*$/i, '') : '';
 const blockedBots = bots.filter(bot => {
   const sec = robotsText.match(new RegExp(`User-agent:\\s*${bot}[\\s\\S]*?(?=\\nUser-agent:|$)`, 'i'))?.[0] || '';
   return /Disallow:\s*\/\s*(?:\r?\n|$)/i.test(sec);
@@ -59,13 +65,13 @@ const extraPaths = [...new Set([
 ])].slice(0, 6);
 
 const sampled = await Promise.all(extraPaths.map(u => probe(u)));
-const slim = r => ({ url: r.url, finalUrl: r.finalUrl, status: r.status, cf: r.cf || undefined, noindex: r.noindex || undefined, ld: r.ld, hasPrice: r.hasPrice, error: r.error });
+const slim = r => ({ url: r.url, finalUrl: r.finalUrl, status: r.status, cf: r.cf || undefined, noindex: r.noindex || undefined, jsOnlyShell: r.jsOnlyShell || undefined, visibleChars: r.visibleChars, ld: r.ld, hasPrice: r.hasPrice, error: r.error });
 
 console.log(JSON.stringify({
   origin,
   homepage: slim(home),
   robots: { status: robots.status, blockedBots },
-  sitemap: { status: sitemap.status, childCount: locs.length },
-  llmsTxt: { status: llms.status },
+  sitemap: { status: sitemap.status, validXml: locs.length > 0, childCount: locs.length },
+  llmsTxt: { status: llms.status, validText: llms.status === 200 && !/<(?:!doctype|html)\b/i.test(llms.text || '') && (llms.text || '').trim().length >= 20 },
   sampledPages: sampled.map(slim)
 }, null, 2));
