@@ -24,3 +24,22 @@ test('access refusal explains the blocker without fabricating identity or approv
     assert.match(identity.reason,/before brief preparation/);
   }
 });
+test('Cloudflare managed robots.txt with trailing SPA HTML and JS-only shells are parsed accurately', async () => {
+  const cfRobots = '# BEGIN Cloudflare Managed content\nUser-agent: *\nAllow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\n# END Cloudflare Managed Content\n<!DOCTYPE html><html lang="en"><body><div id="app"></div></body></html>';
+  const spaHtml = '<!DOCTYPE html><html lang="en"><head><meta property="og:site_name" content="shifubuy.com"><meta property="og:title" content="ShifuBuy - China Shopping Agent"><meta name="description" content="Taobao and 1688 shopping agent helping international shoppers buy and ship from China."><script type="module" src="/app.js"></script></head><body><div id="app"></div></body></html>';
+  const read = async u => {
+    if (u.endsWith('/robots.txt')) return {url:u,chain:[u],status:200,headers:{'content-type':'text/plain'},text:cfRobots};
+    if (u.endsWith('/sitemap.xml') || u.endsWith('/llms.txt')) return {url:u,chain:[u],status:200,headers:{'content-type':'text/html'},text:spaHtml};
+    return {url:u,chain:[u],status:200,headers:{'content-type':'text/html',server:'cloudflare'},text:spaHtml};
+  };
+  const {identity, checks} = await inspectSite('https://www.shifubuy.com/', {read});
+  assert.equal(identity.state, 'supported');
+  assert.equal(identity.name, 'shifubuy.com');
+  assert.match(identity.activity, /shopping agent/i);
+  const botCheck = checks.find(c => c.kind === 'AI crawlers');
+  assert.equal(botCheck?.status, 'inconclusive');
+  assert.match(botCheck?.detail, /Blocked in robots\.txt: GPTBot, ClaudeBot/);
+  const crawlCheck = checks.find(c => c.kind === 'Pricing & crawlability');
+  assert.match(crawlCheck?.detail, /JS-only shell/);
+  assert.doesNotMatch(crawlCheck?.detail, /Cloudflare challenge/);
+});
