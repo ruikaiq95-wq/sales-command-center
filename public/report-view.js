@@ -605,10 +605,14 @@ export function reportMarkup(b,r,selected,library,products,marketCard,hypothesis
       panel(c.channel + ' opportunity', '<p>' + e(whyOpportunity) + '</p>' +
         '<p><b>Core categories:</b> ' + e(offeringsList || 'Confirm in discovery') + '</p>' + evidenceDetails, 'opportunity-panel panel-wide') +
       panel('AEO relevance & call angle', aeoRelevance, 'market-panel') +
-      panel('Competitive context',competitorTable(b,c.competitors) +
+      panel('Competitive context',(c.competitors.length ? competitorTable(b,c.competitors) : '') +
+        (deepReport?.competitors?.length
+          ? (c.competitors.length ? '<h3>Additional live rivals observed in Deep Audit</h3>' : '<p class="hint">Live rivals discovered from current search roundups and Reddit/YouTube discussions during Deep Audit:</p>') +
+            '<ul>' + deepReport.competitors.filter(dc => !c.competitors.some(lc => lc.name.toLowerCase() === dc.name.toLowerCase())).map(dc => '<li><b>' + e(dc.name) + '</b>' + (dc.reasonHtml ? ' — ' + dc.reasonHtml : '') + '</li>').join('') + '</ul>'
+          : (!c.competitors.length ? '<p class="hint">Initial local scan stays rules-based and did not verify category rivals yet. Click <b>Deep Audit</b> above to discover live competitors from search roundups and Reddit/YouTube discussions.</p>' : '')) +
         ((b.sections?.[1]?.items || []).find(i => i.title === 'Unverified rivals (bot-protected sites)')
           ? '<p class="hint"><b>' + e('Unverified rivals (bot-protected sites)') + ':</b> ' + e(b.sections[1].items.find(i => i.title === 'Unverified rivals (bot-protected sites)').text) + '</p>' : '') +
-        (!b.competitorMap && b.sections[1].items.some(i=>i.sources.length) ? '<p>Evidence &amp; sources contains the original competitive notes. Their category and channel scope still need review.</p>' : ''), 'competitor-panel') +
+        (!b.competitorMap && !deepReport?.competitors?.length && b.sections[1].items.some(i=>i.sources.length) ? '<p>Evidence &amp; sources contains the original competitive notes. Their category and channel scope still need review.</p>' : ''), 'competitor-panel') +
       hypothesisMarkup(c.profile,c) +
       panel('Demo prompt pack','<div class="row-head"><p>' +
         (deepReport?.prompts?.length ? 'Showing 1 prompt per category from your Deep Audit (expand below for the full pack).' : 'Showing 1 sample prompt per category (expand below for all).') + '</p>' +
@@ -617,6 +621,25 @@ export function reportMarkup(b,r,selected,library,products,marketCard,hypothesis
       panel('Demonstration and discovery',demoMarkup(b,c,products) + deepBridgeHtml + '<h3>Confirm before proposing</h3><ul>' +
         c.unknowns.map(u=>'<li>'+e(u)+'</li>').join('')+'</ul>', 'demo-panel panel-wide') +
       (c.warnings.length ? panel('Coverage limits','<ul>'+c.warnings.map(w=>'<li>'+e(w)+'</li>').join('')+'</ul>', 'panel-wide') : '') + '</div>';
+  }
+  if (!r.visible.length && deepReport) {
+    if (deepReport.competitors?.length) {
+      out += panel('Competitive context (Deep Audit)',
+        '<p class="hint">Live rivals discovered from current search roundups and community threads during Deep Audit:</p><ul>' +
+        deepReport.competitors.map(dc => '<li><b>' + e(dc.name) + '</b>' + (dc.reasonHtml ? ' — ' + dc.reasonHtml : '') + '</li>').join('') + '</ul>', 'competitor-panel');
+    }
+    if (deepReport.prompts?.length) {
+      const spaPrompts = deepReport.prompts.map(dp => ({
+        channel: 'Discovery', stage: dp.stage, text: dp.text, branded: dp.branded,
+        buyer: 'prospective buyers', offering: b.company, geography: '',
+        rationale: dp.branded ? 'Accuracy check only — keep out of discovery score.' : 'Deep Audit call-ready buyer prompt (unbranded).',
+        priority: dp.branded ? 'Branded fact-check' : 'Deep Audit prompt', sources: []
+      }));
+      out += panel('Demo prompt pack',
+        '<div class="row-head"><p>Showing 1 prompt per category from your Deep Audit (expand below for the full pack).</p>' +
+        '<button class="copy" data-copy="' + e(spaPrompts.map((p,i)=>(i+1)+'. ['+p.stage+'] '+p.text).join('\n')) + '" type="button">Copy all ' + spaPrompts.length + ' prompts</button></div>' +
+        promptMixChart(spaPrompts) + compactPromptList(b, { prompts: spaPrompts }, products), 'prompt-panel');
+    }
   }
   if (deepReport?.technicalMarkdown) {
     out += '<section id="deep-teardown" class="panel deep-teardown"><div class="row-head"><div><h2>Technical Deep Audit Tear-Down</h2><p class="hint">Non-overlapping technical scorecard, crawler proof, clone-domain findings &amp; off-site authority gaps · Completed ' + e(new Date(da.updatedAt).toLocaleString()) + '</p></div><button type="button" class="copy" data-copy-deep>Copy full Deep Audit Markdown</button></div><div class="deep-body">' + markdownToHtml(deepReport.technicalMarkdown) + '</div></section>';
@@ -701,11 +724,21 @@ export function parseDeepAudit(md) {
     }
   }
   const prompts = [...buckets.problem.slice(0, 3), ...buckets.comparison.slice(0, 3), ...buckets.branded.slice(0, 2)];
+  const compBody = sectionBody('Competitors Observed|Observed Competitors|Live Competitors|Competitive Context');
+  const competitors = [];
+  for (const m of compBody.matchAll(/^\s*(?:[-*]|\d+\.)\s+\*\*([^*]{2,80})\*\*(.*)$/gm)) {
+    const name = m[1].replace(/[:\s—–-]+$/, '').trim();
+    const rest = (m[2] || '').replace(/^[:\s—–-]+/, '').trim();
+    if (name && !competitors.some(c => c.name.toLowerCase() === name.toLowerCase())) {
+      competitors.push({ name, reasonHtml: rest ? inlineMd(clipMd(rest, 180)) : '', rawReason: rest });
+    }
+    if (competitors.length >= 5) break;
+  }
   const bridgeBody = sectionBody('How ChatFeatured Closes the Loop');
   const bridge = [...bridgeBody.matchAll(/^\s*[-*]\s+(.+)$/gm)]
     .map(m => inlineMd(clipMd(m[1].trim(), 220)))
     .slice(0, 5);
-  const overlapHeadings = /^##\s+(?:\d+\.\s*)?(?:Executive Verdict|Top \d+ Ranked Pre-Call Talk Tracks|Ranked Pre-Call Talk Tracks|Demo Prompt Pack|Buyer-Words vs\. Category-Words Demo Prompt Pack|How ChatFeatured Closes the Loop)/i;
+  const overlapHeadings = /^##\s+(?:\d+\.\s*)?(?:Executive Verdict|Competitors Observed|Observed Competitors|Live Competitors|Competitive Context|Top \d+ Ranked Pre-Call Talk Tracks|Ranked Pre-Call Talk Tracks|Demo Prompt Pack|Buyer-Words vs\. Category-Words Demo Prompt Pack|How ChatFeatured Closes the Loop)/i;
   const technicalSections = md
     .split(/(?=(?:^|\n)##\s+)/)
     .map(s => s.trim())
@@ -716,6 +749,7 @@ export function parseDeepAudit(md) {
     verdict: verdictClip ? inlineMd(verdictClip) : '',
     hooks: hooks.map(h => '<b>' + escape(h.title) + '</b>' + (h.rest ? ' — ' + inlineMd(h.rest) : '')),
     aeQuestions,
+    competitors,
     prompts,
     bridge,
     technicalMarkdown
@@ -735,6 +769,7 @@ export function summaryMarkup(b) {
   const consensus=section(2).find(i=>i.title==='Reddit user consensus');
   const reddit=section(2).filter(i=>i.title.startsWith('Reddit buyer question')).slice(0,2);
   const deep = b.deepAudit?.status === 'complete' ? parseDeepAudit(b.deepAudit.markdown) : null;
+  const deepComps = (deep?.competitors || []).filter(dc => !competitors.some(c => c.name.toLowerCase() === dc.name.toLowerCase())).slice(0, 4);
   const checks=b.websiteChecks||[];
   const flag=(kind)=>{const s=checks.find(c=>c.kind===kind)?.status;return s?kind+': '+s:null;};
   const aiBotCheck=checks.find(c=>c.kind==='AI crawlers');
@@ -746,7 +781,7 @@ export function summaryMarkup(b) {
   const missingTech=['JSON-LD','Sitemap'].filter(k=>checks.find(c=>c.kind===k)?.status==='missing');
   const blockedBots=aiBotCheck?.status==='inconclusive'?aiBotCheck.detail.match(/Blocked in robots\.txt:\s*([^.]+)/i)?.[1]:null;
   const primaryOffer=families[0]||'their core offering';
-  const rivalNames=competitors.slice(0,2).map(r=>r.name).join(' & ')||'category rivals';
+  const rivalNames=[...competitors.map(r=>r.name),...deepComps.map(r=>r.name)].slice(0,2).join(' & ')||'category rivals';
   const blockedRivals=section(1).find(i=>i.title==='Unverified rivals (bot-protected sites)');
   const step2Text=blockedBots
     ?'Unblock '+blockedBots+' in robots.txt'+(missingTech.length?' and fix missing '+missingTech.join(' & '):'')+', then close Reddit and citation gaps with ChatFeatured content (or MCP workflows).'
@@ -784,12 +819,18 @@ export function summaryMarkup(b) {
     ? overlapTerms.slice(0, 4).join(', ') + (audiencePhrase ? ` (${audiencePhrase})` : '')
     : activityPhrase || 'Core category offerings (confirm rival overlap on the call)';
   const summaryCharts = summaryImpactGraphs(b, deep);
+  const compCardBody = (competitors.length || deepComps.length)
+    ? '<p class="comp-overlap"><b>Category overlap:</b> '+escape(overlapDetail)+'</p><ul>'+
+        competitors.map(r=>'<li><b>'+escape(r.name)+'</b> · '+escape(r.overlaps.flatMap(o=>o.offerings).join(', '))+' '+refs(r.sources.slice(-1))+'</li>').join('')+
+        deepComps.map(r=>'<li><b>'+escape(r.name)+'</b>'+(r.reasonHtml?' — '+r.reasonHtml:'')+'</li>').join('')+
+      '</ul><small>Confirm which of these rivals show up alongside '+escape(b.company)+' in AI recommendations.</small>'
+    : '<p class="hint">Initial local scan stays rules-based and did not verify category rivals yet. Click <b>Deep Audit</b> above to discover live competitors from search roundups and Reddit/YouTube discussions.</p>';
   return '<div class="summary-sheet"><header><span class="eyebrow">PRE-CALL SUMMARY</span><h2>'+escape(b.company)+'</h2><p class="hint">Saved evidence · '+escape(b.researchedAt?.slice(0,10)||b.createdAt?.slice(0,10)||'Date unknown')+' · Confirm priorities with the prospect</p>'+(aeoFlags.length?'<p class="hint flag-row"><b>AEO readiness:</b> '+aeoFlags.map(f=>'<span class="pill'+(f.startsWith('Deep Audit')?' pill-yellow':f.includes('missing')||f.includes('blocked')?' pill-orange':f.includes('open')||f.includes('observed')||f.includes('visible')?' pill-green':'')+'">'+escape(f)+'</span>').join(' ')+'</p>':'')+'</header>' +
     (deepBlock ? '<div class="panel dark-panel">' + deepBlock + '</div>' : '') +
     summaryCharts +
     '<div class="summary-grid">'+
     '<section class="card-blue"><h3>Account snapshot</h3>'+claim(section(0)[0])+'<p><b>Offerings:</b> '+escape(families.join(' · ')||'Not established')+'</p><p><b>Buyers:</b> '+escape(buyers.join('; ')||'Channel and paying buyer need confirmation')+'</p></section>'+
-    '<section class="card-ink"><h3>Competitive context</h3>'+(competitors.length?'<p class="comp-overlap"><b>Category overlap:</b> '+escape(overlapDetail)+'</p><ul>'+competitors.map(r=>'<li><b>'+escape(r.name)+'</b> · '+escape(r.overlaps.flatMap(o=>o.offerings).join(', '))+' '+refs(r.sources.slice(-1))+'</li>').join('')+'</ul><small>Confirm which of these rivals show up alongside '+escape(b.company)+' in AI recommendations.</small>':claim(section(1)[0]))+(blockedRivals?'<p class="hint"><small>'+escape(blockedRivals.text)+'</small></p>':'')+'</section>'+
+    '<section class="card-ink"><h3>Competitive context</h3>'+compCardBody+(blockedRivals?'<p class="hint"><small>'+escape(blockedRivals.text)+'</small></p>':'')+'</section>'+
     '<section class="card-yellow"><h3>Three questions to open the call</h3><ol>'+openersList+'</ol></section>'+
     '<section class="card-green"><h3>How ChatFeatured wins here</h3>'+actionPlan+'</section></div><footer>Condensed from this saved brief. Evidence &amp; sources contains the full research and limitations; no new research or AI calls are run for this view.</footer></div>';
 }

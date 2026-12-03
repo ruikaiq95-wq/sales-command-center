@@ -392,13 +392,13 @@ $('#enterprise-audit')?.addEventListener('click', async () => {
     activity ? `Snapshot: ${activity}` : '',
     channels ? `Confirmed channels: ${channels}` : '',
     families ? `Core categories: ${families}` : '',
-    rivals ? `Verified competitors: ${rivals}` : '',
+    rivals ? `Verified competitors: ${rivals}` : 'Verified competitors: None verified locally — discover 3–5 live rivals in Track B and list them under "## Competitors Observed".',
     blocked ? `Blocked competitors note: ${blocked}` : '',
     consensus ? `Reddit baseline: ${consensus}` : '',
     checks ? `\nCurrent website signals:\n${checks}` : '',
     notes ? `\nInbound / AE context:\n${notes}` : '',
     '',
-    'Run the 3 parallel tracks (deep per-path crawler/sitemap check via site_check.py, off-site roundup & Reddit/YouTube gap check, and branded accuracy / comparison-page check), output the Enterprise Pre-Call Dossier with a ChatFeatured AE Demo & Pilot Plan, and save the finished markdown dossier to your conversation artifact directory as `deep-audit.md` using write_file so Sales Command Center ingests it automatically without needing an HTTP POST.'
+    'Run the 3 parallel tracks (deep per-path crawler/sitemap check via quick_crawl.mjs, off-site roundup & Reddit/YouTube gap check, and branded accuracy / comparison-page check), include a "## Competitors Observed" bullet list of 3–5 live rivals with sources so Competitive context upgrades automatically, output the Enterprise Pre-Call Dossier with a ChatFeatured AE Demo & Pilot Plan, and save the finished markdown dossier to your conversation artifact directory as `deep-audit.md` using write_file so Sales Command Center ingests it automatically without needing an HTTP POST.'
   ].filter(v => v !== '').join('\n');
   const btn = $('#enterprise-audit');
   if (btn) btn.disabled = true;

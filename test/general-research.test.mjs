@@ -4,7 +4,7 @@ import {offeringKey,parsePage,collectEvidence,cleanCategory} from '../lib/eviden
 import {rulesBrief,prepareLocal} from '../lib/local-brief.mjs';
 import {opportunityReport} from '../lib/opportunity-report.mjs';
 import {verifyCandidate} from '../lib/enrichment.mjs';
-import {demoMarkup,reportMarkup,isTrueCategory,markdownToHtml} from '../public/report-view.js';
+import {demoMarkup,reportMarkup,summaryMarkup,parseDeepAudit,isTrueCategory,markdownToHtml} from '../public/report-view.js';
 import {searchRedditQuestions,summarizeRedditConsensus} from '../lib/reddit-search.mjs';
 import {aiCrawlerAccess,inspectSite} from '../lib/identity.mjs';
 
@@ -177,4 +177,27 @@ test('B2B 3PL fulfillment, DevTools feature pages, integration mentions, and tag
   assert.equal(finNoise.families.some(f=>f.toLowerCase()===bad.toLowerCase()),false,bad);
  }
  assert.equal(offeringKey('Corporate Cards'),offeringKey('corporate card'));
+});
+
+test('Competitive context stays rules-based initially and upgrades fluidly from Deep Audit rivals',()=>{
+ const identity={name:'shifubuy.com',activity:'Taobao and 1688 China shopping agent service.',approved:'https://www.shifubuy.com/'};
+ const pages=[{id:'web1',url:'https://www.shifubuy.com/',title:'shifubuy',accessed:'2026-12-03',families:[],excerpts:['Taobao and 1688 China shopping agent service.']}];
+ const b=rulesBrief(identity,{pages,gaps:[]});
+ const beforeSummary=summaryMarkup(b);
+ assert.match(beforeSummary,/Initial local scan stays rules-based/);
+ assert.match(beforeSummary,/Deep Audit/);
+ const md=`## Executive Verdict\nShifuBuy loses unbranded China shopping agent discovery to Superbuy and Sugargoo because its JS-only shell hides content from AI crawlers.\n\n## Audit Scorecard\n| Area | What's Working Well | Needs Improvement & Proof |\n| :--- | :--- | :--- |\n| **Technical & Crawlability** | OAI-SearchBot allowed. | JS-only shell hides body copy. |\n\n## Competitors Observed\n- **Superbuy** — Dominates "best Taobao agent" roundups and Reddit guides ([Reddit](https://reddit.com/r/taobao)).\n- **Sugargoo** — Frequently recommended for 1688 parcel consolidation ([Guide](https://example.com/guide)).\n- **CSSBuy** — Cited in shipping fee comparison tables.\n\n## Demo Prompt Pack\n### Buyer-Problem Prompts\n1. What is the safest shopping agent to buy from Taobao and ship to the US?\n`;
+ const parsed=parseDeepAudit(md);
+ assert.equal(parsed.competitors.length,3);
+ assert.equal(parsed.competitors[0].name,'Superbuy');
+ assert.doesNotMatch(parsed.technicalMarkdown,/Competitors Observed/);
+ b.deepAudit={status:'complete',markdown:md,updatedAt:'2026-12-03T05:00:00Z'};
+ const afterSummary=summaryMarkup(b);
+ assert.match(afterSummary,/Superbuy/);
+ assert.match(afterSummary,/Sugargoo/);
+ assert.match(afterSummary,/vs\. Superbuy &amp; Sugargoo/);
+ const afterReport=reportMarkup(b,opportunityReport(b),'',null,[],()=>'',()=>'');
+ assert.match(afterReport,/Competitive context \(Deep Audit\)/);
+ assert.match(afterReport,/Superbuy/);
+ assert.match(afterReport,/safest shopping agent to buy from Taobao/);
 });

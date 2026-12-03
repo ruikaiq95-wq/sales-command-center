@@ -71,7 +71,7 @@ The audit engine combines the **OpenAEO Reference Library** (adapted under MIT l
   - Local **Ollama (`qwen3.5:9b`)** refines summaries, discovery angles, and prompts. Every model row is validated against source passages so hallucinated numbers or branded leaks into unbranded discovery prompts are automatically rejected.
   - If Ollama is stopped or unavailable, the **deterministic rules engine** produces a complete, cited brief immediately.
 - **Agentic Deep Audit (Antigravity Extension):** Runs 3 parallel investigation tracks using the bundled OpenAEO playbooks and `quick_crawl.mjs`, then writes `deep-audit.md` back to the conversation artifact folder, where `server.mjs` automatically ingests it within 5 seconds.
-- **Automated Verification:** 73 unit tests (`node --test`) plus a headless Chrome verification suite (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid B2B/B2C channel switching, print PDF, and export/import.
+- **Automated Verification:** 74 unit tests (`node --test`) plus a headless Chrome verification suite (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid B2B/B2C channel switching, print PDF, and export/import.
 
 ---
 
