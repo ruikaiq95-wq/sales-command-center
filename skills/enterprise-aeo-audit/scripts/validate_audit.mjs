@@ -69,11 +69,42 @@ export function validateAuditMarkdown(md) {
     if (questions.length < trackRows.length) errors.push(`Each Talk Track needs an "**AE question:**" line (${questions.length}/${trackRows.length}).`);
   }
 
-  // 6. Demo Prompt Pack count
+  // 6. Demo Prompt Pack count + Buyer-Problem banned-word gate
   if (prompts) {
     const promptLines = [...prompts.matchAll(/^\s*(?:[-*]|\d+\.)\s+.{18,}$/gm)];
     if (promptLines.length < 6) errors.push(`Demo Prompt Pack needs 6-8 prompts (found ${promptLines.length}).`);
     if (!/branded/i.test(prompts)) errors.push('Demo Prompt Pack must separate Branded Accuracy checks from unbranded discovery prompts.');
+
+    const titleBrand = text.match(/^#\s+(?:Enterprise AEO Deep Audit:\s*)?([^\n(|—–-]{2,50})/m)?.[1]?.trim() || '';
+    const compNames = [...(competitors || '').matchAll(/^\s*(?:[-*]|\d+\.)\s+\*\*([^*]{2,60})\*\*/gm)]
+      .map(m => m[1].replace(/\s*\([^)]*\)\s*/g, ' ').replace(/[:\s—–-]+$/, '').trim())
+      .filter(n => n.length >= 3);
+    const bannedTerms = [titleBrand, ...compNames].filter(n => n.length >= 3);
+    const jargonRe = /\b(?:AEO|SEO|CRM software|ERP platform|B2B SaaS software|AI search optimization)\b/i;
+
+    let inProblem = false;
+    for (const raw of prompts.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (/^(?:#{2,4}|\*\*)/.test(line)) {
+        if (/problem|buyer-words/i.test(line)) inProblem = true;
+        else if (/comparison|late-stage|branded|accuracy/i.test(line)) inProblem = false;
+        continue;
+      }
+      if (!inProblem) continue;
+      const pm = line.match(/^(?:[-*]|\d+\.)\s+(.{18,})$/);
+      if (!pm) continue;
+      const q = pm[1];
+      for (const term of bannedTerms) {
+        const re = new RegExp(`\\b${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+        if (re.test(q)) {
+          errors.push(`Buyer-Problem prompt leaks brand/rival name "${term}": ${q.slice(0, 80)}`);
+          break;
+        }
+      }
+      const j = q.match(jargonRe);
+      if (j) errors.push(`Buyer-Problem prompt contains vendor jargon ("${j[0]}"): ${q.slice(0, 80)}`);
+    }
   }
 
   // 7. Guardrails: no bare URL walls, no competitor tool promotion, no fabricated visibility %

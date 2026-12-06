@@ -82,4 +82,20 @@ test('validateAuditMarkdown accepts a clean dossier and rejects mechanical viola
   const r5 = validateAuditMarkdown(jamLeak);
   assert.equal(r5.ok, false);
   assert.ok(r5.errors.some(e => /competitor branding/i.test(e)));
+
+  // Buyer-Problem banned-word gate catches brand names, rival names, and vendor jargon
+  const brandInProblem = validDossier.replace('How can a 200-person team', 'How can Acme help a 200-person team');
+  const r6 = validateAuditMarkdown(brandInProblem);
+  assert.equal(r6.ok, false);
+  assert.ok(r6.errors.some(e => /leaks brand\/rival name "Acme"/i.test(e)));
+
+  const rivalInProblem = validDossier.replace('How do finance teams stop duplicate', 'How do finance teams replace RivalOne to stop duplicate');
+  const r7 = validateAuditMarkdown(rivalInProblem);
+  assert.equal(r7.ok, false);
+  assert.ok(r7.errors.some(e => /leaks brand\/rival name "RivalOne"/i.test(e)));
+
+  const jargonInProblem = validDossier.replace('consolidate vendor approvals', 'improve AEO and CRM software approvals');
+  const r8 = validateAuditMarkdown(jargonInProblem);
+  assert.equal(r8.ok, false);
+  assert.ok(r8.errors.some(e => /vendor jargon/i.test(e)));
 });

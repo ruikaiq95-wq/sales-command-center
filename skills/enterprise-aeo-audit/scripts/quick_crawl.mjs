@@ -39,11 +39,33 @@ const [home, robots, sitemap, llms] = await Promise.all([
 ]);
 
 const bots = ['OAI-SearchBot', 'GPTBot', 'PerplexityBot', 'ClaudeBot', 'Google-Extended'];
-const robotsText = robots.status === 200 ? (robots.text || '').replace(/<(?:!doctype|html)\b[\s\S]*$/i, '') : '';
-const blockedBots = bots.filter(bot => {
-  const sec = robotsText.match(new RegExp(`User-agent:\\s*${bot}[\\s\\S]*?(?=\\nUser-agent:|$)`, 'i'))?.[0] || '';
-  return /Disallow:\s*\/\s*(?:\r?\n|$)/i.test(sec);
-});
+const parseBlocked = txt => {
+  const clean = (txt || '').replace(/<(?:!doctype|html)\b[\s\S]*$/i, '');
+  return bots.filter(bot => {
+    const sec = clean.match(new RegExp(`User-agent:\\s*${bot}[\\s\\S]*?(?=\\nUser-agent:|$)`, 'i'))?.[0] || '';
+    return /Disallow:\s*\/\s*(?:\r?\n|$)/i.test(sec);
+  });
+};
+const blockedBots = robots.status === 200 ? parseBlocked(robots.text) : [];
+
+// Check docs./help. subdomains for crawler or noindex mismatches against the main marketing site.
+const host = new URL(origin).hostname;
+const rootDomain = host.replace(/^www\./i, '');
+const subChecks = (!/^(?:docs|help)\./i.test(rootDomain) && rootDomain.includes('.'))
+  ? (await Promise.all(['docs', 'help'].map(async sub => {
+      const subHost = `${sub}.${rootDomain}`;
+      const r = await probe(`https://${subHost}/robots.txt`, 4500);
+      if (!r.status) return null;
+      const p = await probe(`https://${subHost}/`, 4500);
+      return {
+        host: subHost,
+        robotsStatus: r.status,
+        blockedBots: r.status === 200 ? parseBlocked(r.text) : [],
+        rootStatus: p.status,
+        noindex: p.noindex || undefined
+      };
+    }))).filter(Boolean)
+  : [];
 
 const locs = sitemap.status === 200 ? [...sitemap.text.matchAll(/<loc>([^<]+)<\/loc>/gi)].map(m => m[1]) : [];
 const productSitemap = locs.find(u => /sitemap_products|product-sitemap/i.test(u));
@@ -73,5 +95,6 @@ console.log(JSON.stringify({
   robots: { status: robots.status, blockedBots },
   sitemap: { status: sitemap.status, validXml: locs.length > 0, childCount: locs.length },
   llmsTxt: { status: llms.status, validText: llms.status === 200 && !/<(?:!doctype|html)\b/i.test(llms.text || '') && (llms.text || '').trim().length >= 20 },
+  ...(subChecks.length ? { subdomains: subChecks } : {}),
   sampledPages: sampled.map(slim)
 }, null, 2));
