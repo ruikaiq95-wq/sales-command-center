@@ -57,7 +57,7 @@ Every demo pack splits **Buyer Problem prompts** (plain English pain), **Late St
 
 | Source | Contents | Role |
 | :--- | :--- | :--- |
-| [`skills/enterprise-aeo-audit/`](skills/enterprise-aeo-audit/) | **35 OpenAEO reference files** (10 methodology guides, 8 playbooks, 12 case studies, templates; MIT licensed from [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)) + `SKILL.md` & `quick_crawl.mjs` | Loaded selectively on demand during Deep Audits to match the prospect's vertical and findings. |
+| [`skills/enterprise-aeo-audit/`](skills/enterprise-aeo-audit/) | **15 active OpenAEO playbooks, method guides & case studies** (MIT licensed from [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo)) + `SKILL.md`, `quick_crawl.mjs`, and `validate_audit.mjs` | Loaded selectively on demand during Deep Audits; mechanical formatting and guardrail rules are enforced in code by `validate_audit.mjs`. |
 | [`knowledge/chatfeatured-product-knowledge.json`](knowledge/chatfeatured-product-knowledge.json) | **8 dated ChatFeatured capability & plan limit records** (`docs.chatfeatured.com`) | Hard `reviewBy` expiry automatically withholds stale limits. |
 | [`knowledge/reviewed-account-sources.json`](knowledge/reviewed-account-sources.json) | **6 scoped category competitor sets** | Regex guarded overlaps with explicit exclusions and review dates. |
 
@@ -67,7 +67,7 @@ Every demo pack splits **Buyer Problem prompts** (plain English pain), **Late St
 
 - **Zero dependencies:** Pure Node.js 22+ (`http` server, strict CSP, self hosted `Geist` / `Geist Mono` fonts, zero `npm install`).
 - **Local AI + Rules fallback:** Works out of the box in **Rules only** mode; optional **Ollama (`qwen3.5:9b`)** enhances synthesis locally.
-- **Tests:** 74 unit tests (`node --test`) + headless Chrome E2E (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid channel switching, print PDF, and export/import.
+- **Tests:** 75 unit tests (`node --test`) + headless Chrome E2E (`scripts/browser-check.mjs`) covering WCAG AA contrast, responsive widths (`1440 / 1024 / 768 / 375`), hybrid channel switching, print PDF, and export/import.
 
 ---
 
